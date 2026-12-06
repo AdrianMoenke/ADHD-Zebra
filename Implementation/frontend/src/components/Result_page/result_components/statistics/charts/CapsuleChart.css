@@ -1,0 +1,361 @@
+/* ===== Capsule Chart — Thermometer-Style Bar Chart ===== */
+
+.capsule-chart-container {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: visible;
+}
+
+.capsule-chart-container.compact {
+    padding: 16px;
+    cursor: pointer;
+    transition: box-shadow 0.2s ease, transform 0.15s ease;
+}
+
+.capsule-chart-container.compact:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    transform: translateY(-1px);
+}
+
+/* Header */
+.capsule-chart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.capsule-chart-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #334155;
+    margin: 0;
+}
+
+.capsule-chart-subtitle {
+    font-size: 12px;
+    color: #94a3b8;
+    margin: 2px 0 0;
+}
+
+/* Toggle Button */
+.capsule-toggle {
+    display: flex;
+    background: #f1f5f9;
+    border-radius: 8px;
+    padding: 3px;
+    gap: 2px;
+}
+
+.capsule-toggle-btn {
+    padding: 5px 12px;
+    border: none;
+    background: transparent;
+    font-size: 12px;
+    font-weight: 500;
+    color: #64748b;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    white-space: nowrap;
+}
+
+.capsule-toggle-btn.active {
+    background: #ffffff;
+    color: #1e293b;
+    font-weight: 600;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.capsule-toggle-btn:hover:not(.active) {
+    color: #334155;
+}
+
+/* Chart Area */
+.capsule-chart-area {
+    position: relative;
+    padding-left: 40px;
+    padding-bottom: 28px;
+    min-height: 180px;
+    flex: 1;
+    display: flex;
+    overflow: visible;
+}
+
+.capsule-chart-container.compact .capsule-chart-area {
+    min-height: 120px;
+    padding-left: 32px;
+}
+
+/* Y-Axis */
+.capsule-y-axis {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 28px;
+    width: 36px;
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: space-between;
+    padding: 8px 0;
+}
+
+.capsule-y-tick {
+    font-size: 11px;
+    color: #94a3b8;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Cut-off line */
+.capsule-cutoff-line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    border-top: 2px dashed #ef4444;
+    z-index: 10;
+    cursor: help;
+    overflow: visible;
+}
+
+.capsule-cutoff-label {
+    position: absolute;
+    right: 0;
+    top: 4px;
+    font-size: 10px;
+    font-weight: 600;
+    color: #ef4444;
+    background: #fff;
+    padding: 0 4px;
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Bars Grid */
+.capsule-bars {
+    position: absolute;
+    left: 40px;
+    right: 0;
+    top: 0;
+    bottom: 28px;
+    display: flex;
+    align-items: stretch;
+    justify-content: space-evenly;
+    gap: 8px;
+    z-index: 1;
+}
+
+/* Single Bar */
+.capsule-bar-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    max-width: 56px;
+    position: relative;
+}
+
+.capsule-chart-container.compact .capsule-bars {
+    left: 32px;
+}
+
+.capsule-chart-container.compact .capsule-bar-wrapper {
+    max-width: 40px;
+}
+
+.capsule-bar-track {
+    width: 100%;
+    flex: 1;
+    border-radius: 999px;
+    background: #f1f5f9;
+    position: relative;
+    overflow: hidden;
+    transition: box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.capsule-bar-track:hover {
+    box-shadow: 0 0 0 3px rgba(100, 116, 139, 0.12);
+}
+
+.capsule-bar-track.selected {
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.45);
+}
+
+.capsule-bar-track.dimmed {
+    opacity: 0.3;
+    transition: opacity 0.2s ease;
+}
+
+.capsule-bar-fill {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    border-radius: 999px;
+    transition: height 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.capsule-bar-fill.green {
+    background: linear-gradient(180deg, #86efac 0%, #22c55e 100%);
+}
+
+.capsule-bar-fill.red {
+    background: linear-gradient(180deg, #fca5a5 0%, #ef4444 100%);
+}
+
+/* Hatched pattern overlay */
+.capsule-bar-hatch {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    border-radius: 999px;
+    opacity: 0.18;
+    pointer-events: none;
+    background-image: repeating-linear-gradient(-45deg,
+            transparent,
+            transparent 3px,
+            rgba(255, 255, 255, 0.9) 3px,
+            rgba(255, 255, 255, 0.9) 5px);
+}
+
+/* Value dot on top of fill */
+.capsule-bar-dot {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+    z-index: 3;
+    transition: top 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.capsule-bar-dot.green {
+    background: #16a34a;
+}
+
+.capsule-bar-dot.red {
+    background: #dc2626;
+}
+
+/* X-axis labels */
+.capsule-bar-label {
+    position: absolute;
+    bottom: -24px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 11px;
+    color: #64748b;
+    text-align: center;
+    white-space: nowrap;
+    font-weight: 500;
+}
+
+.capsule-chart-container.compact .capsule-bar-label {
+    font-size: 10px;
+}
+
+/* Tooltip */
+.capsule-tooltip {
+    position: absolute;
+    z-index: 10;
+    background: #1e293b;
+    color: #ffffff;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 12px;
+    line-height: 1.5;
+    pointer-events: none;
+    transform: translateX(-50%);
+    left: 50%;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    white-space: nowrap;
+    opacity: 0;
+    transition: opacity 0.15s ease;
+}
+
+.capsule-tooltip.visible {
+    opacity: 1;
+}
+
+.capsule-tooltip-title {
+    font-weight: 600;
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+.capsule-tooltip-value {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.capsule-tooltip-status {
+    font-size: 11px;
+    margin-top: 2px;
+    opacity: 0.8;
+}
+
+.capsule-tooltip-arrow {
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%) rotate(45deg);
+    width: 10px;
+    height: 10px;
+    background: #1e293b;
+}
+
+/* Click hint for compact mode */
+.capsule-click-hint {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    margin-top: 12px;
+    font-size: 11px;
+    color: #94a3b8;
+    transition: color 0.15s ease;
+}
+
+.capsule-chart-container.compact:hover .capsule-click-hint {
+    color: #64748b;
+}
+
+/* No data state */
+.capsule-no-data {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 120px;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* Grid lines */
+.capsule-grid-lines {
+    position: absolute;
+    left: 36px;
+    right: 0;
+    top: 0;
+    bottom: 28px;
+    z-index: 0;
+    overflow: visible;
+}
+
+.capsule-grid-line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    border-top: 1px solid #f1f5f9;
+    pointer-events: none;
+}

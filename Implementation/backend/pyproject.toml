@@ -1,0 +1,35 @@
+[project]
+name = "adhd-tool-backend"
+version = "0.1.0"
+description = "FastAPI backend for ADHD symptom detection from German school reports"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic",
+    "openai",
+    "huggingface-hub",
+    "datasets",
+    "python-dotenv",
+    "reportlab",
+    "python-multipart",
+    "pymupdf",
+    # Image processing & OCR
+    "pillow",
+    "pytesseract",
+    "pdf2image",
+    # Deep learning models (encoder predictor, TrOCR, Qwen-VL, Hybrid OCR)
+    "numpy",
+    "torch",
+    "transformers",
+    "sentencepiece",
+    "accelerate",
+    # Qwen GGUF inference (CPU)
+    "llama-cpp-python",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "httpx",
+]

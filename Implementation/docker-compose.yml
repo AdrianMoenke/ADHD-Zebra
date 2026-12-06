@@ -1,0 +1,70 @@
+name: adhs-demo
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    env_file:
+      - ./backend/.env
+    environment:
+      OCR_LANG: "deu+eng"
+      OCR_DPI: "150"
+      MAX_TEXT_CHARS: "50000"
+      MAX_IMAGE_PIXELS: "20000000"
+      KI_TOOLBOX_MAX_WORKERS: "1"
+      KI_TOOLBOX_BATCH_SIZE: "8"
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      NUMEXPR_NUM_THREADS: "1"
+      MALLOC_ARENA_MAX: "2"
+    expose:
+      - "8000"
+    volumes:
+      - ./evaluation_data:/code/evaluation_data
+      - ./evaluation_results:/code/evaluation_results
+    init: true
+    restart: unless-stopped
+    mem_limit: 640m
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - >-
+          python -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    expose:
+      - "80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+    mem_limit: 64m
+
+  caddy:
+    image: caddy:2-alpine
+    env_file:
+      - ./deploy.env
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - frontend
+    restart: unless-stopped
+    mem_limit: 64m
+
+volumes:
+  caddy_data:
+  caddy_config:

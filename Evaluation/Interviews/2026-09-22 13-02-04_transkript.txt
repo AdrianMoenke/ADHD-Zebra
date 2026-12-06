@@ -1,0 +1,509 @@
+[00:00:00.000 - 00:00:31.280] SPRECHER_03
+Dann noch so eine Wahl, also nicht das so zu machen, dass oben steht, also bitte ordnen Sie jedem Zeugnis die entsprechende Klasse zu und die Angabe, ob Halbjahreszeugnis oder Ganzjahreszeugnis. Und dann würde ich den Button Halbjahr und Ganzjahr wählen. Also würde ich den benennen in diesem Feld.
+
+[00:00:33.280 - 00:01:03.120] SPRECHER_01
+Wenn wir auf Analyse starten drücken, kommen dann diese, also es läuft das Modell natürlich durch und es dauert ein bisschen und wir wollten jetzt nicht eine Wartezeit mit Ihnen haben. Dann ist dieses Screen, der nächste, der kommt. Wie würden Sie jetzt weitermachen?
+
+[00:01:03.920 - 00:01:08.760] SPRECHER_03
+Also jetzt sind sozusagen schon, ah ja, jetzt hat man sozusagen schon mal so ein vorläufiges Ergebnis bekommen.
+
+[00:01:10.720 - 00:01:27.400] SPRECHER_03
+Okay, lese ich mal Verdacht, ADHS-Risiko, okay. Dann genau diese drei Indizes, ja, kapiert. Und durchschnittliche Modellsicherheit, was heißt das jetzt? Also sozusagen eine 47-prozentige Sicherheit für ADHS, oder?
+
+[00:01:29.640 - 00:01:39.440] SPRECHER_01
+Also wie sicher das Modell bei den Entscheidungen, die es getroffen ist, also ja. Okay.
+
+[00:01:41.940 - 00:02:09.540] SPRECHER_03
+Ja, ich glaube, da ist aus Anwendersicht eine andere Zahl nochmal, also die ist auch interessant, also dass man jetzt weiß, mit einer 74-prozentigen Sicherheit sozusagen ist das Ergebnis. Aber was ja eigentlich interessiert, ist sozusagen nochmal das eigentliche Ergebnis in Zahlen. Also Sie haben ja jetzt hier stehen, Sie schreiben, Verdacht, ADHS-Risiko. Und dann sind da sozusagen diese Indizes.
+
+[00:02:11.260 - 00:02:47.520] SPRECHER_03
+Jetzt ist aber die Frage sozusagen, wie sicher im Hinblick auf Sensitivität und Spezifität sozusagen sprechen diese Messwerte in Abweichung sozusagen von den Cut-off-Werten für ein bestimmtes Ergebnis, also wie stark, also ADHS-Risiko kann ja alles sein, von bisschen Risiko bis eigentlich total sicher, ja. Und was mich jetzt als Kliniker eigentlich interessiert, ist sozusagen so eine Einordnung der Zahlen,
+
+[00:02:49.200 - 00:04:03.320] SPRECHER_03
+wie sehr das sozusagen jetzt für diesen Befund spricht oder für diese Interpretation. Und ich gebe Ihnen vielleicht nochmal ein anderes Beispiel, was Sie vielleicht auch aus eigener Anschauung kennen. Wenn Sie Laborwerte, also Ihnen ist bestimmt auch schon mal Blut abgenommen worden und dann gibt es so Laborwerte, ja. Und Sie haben bestimmt auch schon mal so einen Laborausdruck gesehen, ja. Da stehen dann sozusagen bestimmte Messwerte, die hätten wir auch hier. Und dann steht sozusagen so der Range des Normalen, ja. Also sozusagen so ein 95-prozentiges Konfidenzintervall typischerweise. Und dann kann man sozusagen anhand der Gegenüberstellung von Messwert und kann man und gleichzeitig aber auch so einer statistischen Einordnung, also wo im Bereich dieses 95-prozentigen Konfidenzintervalls befinde ich mich, weil ich muss natürlich jetzt als Kliniker diese Aussage irgendwie einordnen. Und in gewisser Weise möchte ich auch so etwas wie so eine mathematisch-statistische Auswertung sehen. Verstehen Sie, wie ich das meine?
+
+[00:04:05.500 - 00:04:17.480] SPRECHER_01
+Ja, also wir dachten beispielsweise, also zu den Fragen kommen wir später noch, aber beispielsweise, wenn die Modellsicherheit sehr hoch ist, beispielsweise bei 95 Prozent,
+
+[00:04:19.220 - 00:04:32.660] SPRECHER_01
+dass dann Kliniker wahrscheinlich eher dem Modell vertrauen würden. Und wenn es ebenso wie jetzt mit 64 Prozent, dass es unsicher ist, dass man sich dann beispielsweise für ein vollständiges oder priorisiertes Review entscheiden würde.
+
+[00:04:33.840 - 00:05:03.980] SPRECHER_03
+Also praktisch dieser Messwert bedeutet, wenn ich das richtig verstehe, ich habe meinetwegen jetzt hier 20 Zeugnisse. Anhand von 20 Zeugnissen hat das System gelernt. Deswegen habe ich jetzt so eine Sicherheit irgendwie von 74 Prozent. Aber die ist sozusagen bezogen auf den Lerngrad der KI. Wenn ich da 2000 Zeugnisse hätte, wäre es auch entsprechend höher. Ist das richtig?
+
+[00:05:06.660 - 00:05:09.580] SPRECHER_01
+Nee, nee. Oder nicht? Nein. Ich glaube nicht.
+
+[00:05:10.200 - 00:05:10.460] SPRECHER_02
+Okay.
+
+[00:05:12.100 - 00:05:26.400] SPRECHER_01
+Ja, sondern das ist eher wie, wie sehr es die gefundenen Ergebnisse mit ADHS ist. Oder wie sicher es jetzt mit dieser Diagnose ist.
+
+[00:05:26.780 - 00:05:57.760] SPRECHER_03
+Okay, das heißt also, wenn da 100 Prozent stehen würde, habe ich eine Sicherheit, dann wäre es praktisch 100 Prozent sicher. Null Prozent wäre null Prozent und 74 Prozent. Okay, also das ist im Prinzip das, was ich jetzt auch eigentlich meinte. Ich habe eine 74-prozentige Wahrscheinlichkeit, dass diese Zeugnisse ein kindliches ADHS darstellen.
+
+[00:05:59.420 - 00:06:00.140] SPRECHER_02
+Ja.
+
+[00:06:01.560 - 00:06:02.160] SPRECHER_03
+Okay.
+
+[00:06:03.940 - 00:06:48.840] SPRECHER_03
+Okay, also das finde ich gut, dass ich zu Beginn jetzt gleich schon mal so eine Auswertung bekomme. Und jetzt kann ich sozusagen wählen, schnelles Review, priorisiertes Review und dann vollständiges Review, wo praktisch noch mal alle Aussagen im Zeugnis durchgegangen wären. Ja? Ja. Okay. Und noch mal Annotation. Ist eine Annotation. Also wir haben ja 20 verschiedene Kategorien, wenn man so will. Wir haben ja sozusagen nach ICD-10 DSM-5, wir haben 20 Subkategorien, die erfasst werden können. Jetzt sehe ich da 20. Ist das die 20?
+
+[00:06:50.900 - 00:06:52.120] SPRECHER_03
+Oder ist das was anderes?
+
+[00:06:53.200 - 00:06:57.940] SPRECHER_01
+Ich dachte eher, dass es was von den Matches ist, die wir finden.
+
+[00:06:58.500 - 00:06:58.780] SPRECHER_02
+Okay.
+
+[00:06:59.760 - 00:07:23.980] SPRECHER_01
+Äh, ja. Ich, oder weißt du da genau was, Marc? Ähm, also dazu kommen wir später noch die, ähm, also mit den 20 Annotationen, äh, also die Annotationen und die Kategorien und Subkategorien, das wird nochmal später, ähm, besser, besser aufgefächert. Okay. Ja, also genau, also, ich werde das später nochmal drüber, äh, drauf eingehen.
+
+[00:07:24.680 - 00:09:25.780] SPRECHER_03
+Hm, okay. Aber ich, ich soll ja Feedback geben. Gehen wir nochmal, äh, nach oben. Also, zum ersten Mal so Verdacht auf ADHS-Risiko. Also ich, ich würde vorschlagen, dass in der obersten Zeile Verdacht auf ADHS-Risiko steht und dann sozusagen die Modellsicherheit hier von 47 Prozent. Dann sozusagen, äh, damit drücken Sie ja hier mathematisch aus, was sozusagen das, das Risiko sein soll. Können Sie eigentlich meine, meine Maus sehen, wenn ich da so rübergehe, können Sie das sehen? Nee, nee. Nee, okay, ah, okay. Ähm, das heißt, okay, ähm, das heißt, eine Zeilefunktion habe ich nicht. Also, mein Vorschlag wäre, ähm, oder zu überlegen, ob man sozusagen den, den Block Diagnose-Modell, wo jetzt Verdacht ADHS-Risiko und den Block durchschnittliche Modellsicherheit, wo das Ergebnis 74 Prozent ist, wenn das sozusagen, ähm, nebeneinander gestellt wird. Und, ähm, bei den Ergebnissen, irgendwie so Integrated Index, Symptomscore und Kompetenzscore, wäre es, glaube ich, für den Kliniker hilfreich, wenn dort sozusagen die Cut-Off-Werte stehen würden. Denn das gibt ein besseres Gefühl, wenn ich jetzt sozusagen diesen Integrated Index sehe, dann sehe ich irgendeinen Zahlenwert. Wenn ich aber gleichzeitig weiß, da ist sozusagen der Cut-Off-Wert, dann, dann habe ich irgendwie eine, dann, dann kann ich das irgendwie besser einordnen, ja. Also, das so als Idee da vielleicht mal drüber nach, ob man das irgendwie, ähm, in der Hinsicht verändern kann. Und dann, weil, wie möchten Sie überprüfen? Genau, schnelles Review, das wäre jetzt im Prinzip das, was wir jetzt bislang haben. Gut, dann bekomme ich direkt Ergebnisse, werden wahrscheinlich in der Realität viele so machen. Dann gibt es ein priorisiertes Interview, äh, priorisiertes Review und ein vollständiges Review, okay. Ja, wollen wir die jetzt mal, mal durchgehen? Mhm.
+
+[00:09:27.660 - 00:09:32.900] SPRECHER_03
+Genau, schnelles Review führt jetzt wahrscheinlich einfach, dann kriege ich ein bestimmtes Ergebnis, ne?
+
+[00:09:34.540 - 00:09:34.980] SPRECHER_03
+Genau.
+
+[00:09:35.700 - 00:09:41.340] SPRECHER_01
+Äh, da kommt man direkt mit PDF. Mhm. Ich kann mal langsam durchscrollen.
+
+[00:09:42.920 - 00:09:43.920] SPRECHER_UNBEKANNT
+Mhm.
+
+[00:10:12.920 - 00:10:39.080] SPRECHER_03
+Ja, ich kann mal so ein bisschen ungewöhnlich, weil das, weil das dritte Zeugnis sozusagen, ähm, eigentlich gegen ADHS spricht und die anderen für ADHS, ne? Das wäre, aber gut, das kann natürlich sein, ja. Aber es sind jetzt ja auch künstliche Zeugnisse, oder? Äh, ja. Ja. Ähm, okay, wenn wir jetzt den priorisierten Review durchgehen.
+
+[00:10:41.320 - 00:10:44.140] SPRECHER_03
+Genau, äh, rasch ist er abgelenkt.
+
+[00:10:46.300 - 00:10:55.920] SPRECHER_03
+Okay, und jetzt kann man sozusagen das, das, ähm, kann man sozusagen einordnen, ist es jetzt normal, so klinisch oder klinisch, nicht wahr?
+
+[00:10:57.380 - 00:11:07.380] SPRECHER_01
+Ja, also das, was gefunden wurde, kann man, also das sind jetzt Zahlen, die das Modell schon gefunden haben, kann man das bestätigen oder ausschlagen hauptsächlich.
+
+[00:11:08.260 - 00:11:26.160] SPRECHER_03
+Mhm. Man könnte hier noch, ähm, das sind ja all diese Symptome, das sind ja die, die Symptome, äh, da weiß ich jetzt nicht, also ob das, ähm, ähm, ähm, also haben Sie da in dem System schon diese 20 Subkategorien der ICD-10 drin oder nicht?
+
+[00:11:26.160 - 00:11:28.560] SPRECHER_01
+Ich, ich, ich glaube, ähm.
+
+[00:11:39.200 - 00:11:46.260] SPRECHER_03
+Also ja, also sind, auch nur, wenn wir sagen, irgendwie, es ist ja eher drin oder eher nicht, nicht drin.
+
+[00:11:46.980 - 00:11:48.520] SPRECHER_01
+Also ich denke, die sollten drin sein, ja.
+
+[00:11:48.840 - 00:12:40.920] SPRECHER_03
+Ja, dann, dann wäre es, wenn ein Kliniker das auswertet, dann wäre es hilfreich, wenn da stehen würde, ähm, welches Kriterium das genau ist. Die haben nämlich alle so bestimmte Nummern oder die haben bestimmte, ähm, bestimmte Überschriften. Also das ist jetzt nicht, nicht was, was jetzt hier an dieser Stelle total wichtig ist, aber wenn man da sozusagen auf die Zielgerade gehen würde, dann wäre das, wäre das sozusagen, ähm, hilfreich, ja. Ähm, aber dann wüsste der Kliniker genau, das ist genau das Symptom, was sozusagen Subkriterium in der ICD-10 ist. Also in dieser offiziellen Krankheitsbeschreibung von der WHO, ja. Ähm, haben, haben sie diese, ähm, oder wissen sie, wo das steht, oder hat Johanna ihnen das vielleicht gegeben, oder?
+
+[00:12:41.580 - 00:12:47.980] SPRECHER_01
+Ähm, Marc, hast du da was bekommen, aber ich glaube eigentlich, dass wir das wahrscheinlich implementiert haben.
+
+[00:12:48.640 - 00:13:54.000] SPRECHER_03
+Also der, also von Florian, äh, Kulmeier haben wir, ähm, haben wir die, also die ganzen, äh, Tabellen, äh, zu den Kategorien, Subkategorien, äh, zu den IDC-10, äh, haben wir alles bekommen. Also, okay, ja, also ich glaube, das wäre sozusagen, also wenn ich jetzt sozusagen ein Kliniker wäre und ich gucke mir diese Auswertung an, das würde mir sozusagen eine zusätzliche, irgendwie, äh, Sicherheit in die Qualität geben, wenn ich jetzt wüsste, jetzt reden wir genau von, von dem, dem Kriterium. Das ist mehr so, so eine psychologische Sache, aber dann, ähm, also Sie haben mich am Hänger gesagt, ich, ich soll jetzt so überall so ein bisschen Kommentare abgeben, oder? Also, also, ansonsten ist das wirklich, ist das wirklich schön, ja. Ähm, genau, rasch ist er abgelenkt, dann kann man angeben, äh, ändern, ist irrelevant, bestätigen. Das verstehe ich nicht ganz, weil was heißt, ist irrelevant, weil was ist damit gemeint? Also ich kann jetzt ja ändern, wenn ich der Meinung bin, das stimmt nicht, kann es bestätigen. Was bedeutet, ist irrelevant?
+
+[00:13:55.280 - 00:13:58.400] SPRECHER_01
+Irrelevant, wer das Modell hat, das, äh, falsch identifiziert.
+
+[00:14:02.800 - 00:14:33.280] SPRECHER_03
+Okay, aber ist doch so, meinetwegen, wenn ich jetzt, da steht meinetwegen, rasch ist er abgelenkt, ja. Und ich, ähm, überlege jetzt, ist das richtig eingeordnet worden, entspricht das diesem ICD-10-Kriterium Ablenkung, was, glaube ich, ein Unterkriterium von, von Aufmerksamkeit ist? Entspricht es dem oder nicht, ne? Ja. Wenn ich der Meinung bin, ja, es stimmt, dann klicke ich auf bestätigen. Wenn ich der Meinung bin, stimmt nicht, dann würde ich auf ändern gehen, aber wofür, wofür ist jetzt irrelevant?
+
+[00:14:34.840 - 00:15:05.240] SPRECHER_01
+Äh, also ich glaube, das ist einfach, also schneller, also ändern ist, glaube ich, da kann man beispielsweise dann hier ändern, ja, okay, das ist gar nicht Ablenkung, sondern das ist nicht zuhören, Unaufmerksamkeit, Hyperaktivität, Impulsivität. Ja. Oder die Stufe kann man hier auch ändern. Ja. Ähm, ja, und ist irrelevant, wäre einfach, ja, okay, nee, das ist kein, ähm, das ist überhaupt gar kein Indiz. Also diese Textpassage ist irrelevant.
+
+[00:15:06.080 - 00:17:02.000] SPRECHER_03
+Ah, kapiert, es würde eigentlich bedeuten, ist es, also bei ändern bedeutet, wenn ich auf ändern gehe, dann, dann ist es ein Kriterium nach meiner menschlichen sozusagen Sicht, aber ist es sozusagen das falsche Kriterium oder die, die falsche stärke, ja, ja, also, aber dann wäre doch vielleicht von der Logik hier, ähm, okay, ja, gut, okay, ähm, okay, also gut, bestätigen wäre, wäre sozusagen, okay, sozusagen, stimmt, ja, dann wäre das nächste, ja, eigentlich von der Logik hier, ja, ist schon richtig, aber muss man nochmal ändern. Ja, und die, sozusagen die, ähm, und dann hätte ich noch, irgendwie ist eigentlich überhaupt kein Kriterium, ja. Ähm, ist irrelevant, da würde ich vielleicht auch vorschlagen, ähm, eher sowas wie kein ADHS-Kriterium oder ist wieder ein bisschen zu lang, aber, aber ist irrelevant, ähm, ähm, ähm, ist, finde ich, finde ich nicht so intuitiv in, in, in dem Kontext. Also bestätigen ist klar, ähm, also bestätigen ist klar, ähm, wenn man kein, kein Symptom schreiben würde, das wäre auch kurz, ja, wäre auch kurz, ähm, andererseits, wir haben ja nicht nur Symptome, sondern wir haben auch Stärken, Kompetenzen, ähm, vielleicht mit keinem Symptom querstrich Kompetenz. Also wenn das nicht zu lang ist, ähm, das fände ich jetzt, ähm, fände ich irgendwie passender.
+
+[00:17:03.740 - 00:17:24.020] SPRECHER_03
+Ja, genau, Kategorie Symptom, dann Typ, also es wäre eigentlich die Unterkategorie, Ablenkung, okay, gut, okay, ja, nee, also, das ist gut, ja.
+
+[00:17:25.820 - 00:17:48.880] SPRECHER_03
+Kapiert, das heißt, dann geht man die alle durch, und dann, ähm, genau, okay, und das ist, jetzt sind wir sozusagen bei dem, bei dem mittleren Teil, wo sozusagen nur die, äh, Kriterien ausgewählt, oder nur die Punkte ausgewählt, die jetzt von besonders relevant sind, und ich kann aber auch, sozusagen, angeben, ich, ich möchte mir eigentlich alles ansehen. Stimmt's?
+
+[00:17:49.320 - 00:17:57.300] SPRECHER_01
+Ja. Ja. Ich habe jetzt mal alles bestätigt, einfach. Ja. Dann kommt man jetzt, ja.
+
+[00:17:57.360 - 00:18:02.860] SPRECHER_03
+Ah, aber jetzt kommt ja genau das, was ich vorhin meinte, oder?
+
+[00:18:05.040 - 00:18:17.160] SPRECHER_03
+Jetzt haben wir hier sozusagen den Integrated Index, jetzt haben sie da sozusagen einen bestimmten Wert, und gleichzeitig haben sie den Cut-Off. Ja, das ist ein bisschen so das, was ich, äh, vorhin meinte.
+
+[00:18:17.800 - 00:18:17.980] SPRECHER_02
+Mhm.
+
+[00:18:20.020 - 00:18:20.600] SPRECHER_03
+Mhm. Okay.
+
+[00:18:22.200 - 00:18:32.480] SPRECHER_03
+Okay, gut, dann, da muss man das vielleicht vorher gar nicht ändern, weil das, weil das kommt dann ja, ja, noch, ja? Okay. Integrated Index, Commitment Score.
+
+[00:18:35.700 - 00:18:52.120] SPRECHER_03
+Okay, aber jetzt, ich habe ja sozusagen hier Übersicht, jetzt habe ich sozusagen, ähm, Integrated Index, wird der Symptom-Score und der Kompetenz-Score auch noch angezeigt, also analog zu dem, was man jetzt da auf der rechten Seite sieht, bei Integrated Index?
+
+[00:18:54.920 - 00:18:58.760] SPRECHER_01
+Ja, Symptom-Score und Kompetenz-Score sind ja hier zweite und dritte.
+
+[00:19:00.120 - 00:19:09.400] SPRECHER_03
+Werden die auch noch so angezeigt mit so einem extra, ähm, Fenster, wie sie es jetzt bei Integrated Index haben, das?
+
+[00:19:10.520 - 00:19:12.940] SPRECHER_01
+Nicht, man kann das Fenster rechts vergrößern.
+
+[00:19:13.660 - 00:19:42.180] SPRECHER_03
+Ja. Ja, gut, der Integrated Index hat natürlich die, die größte Trend-Trennschärfe, ne? Aber, sagen wir mal, intuitive ist natürlich der, der Symptom-Score, weil ich sozusagen dort praktisch, Kliniker denken ja immer in den Symptomen, und umgekehrt der Kompetenz-Score. Ich glaube, wenn man diese, wenn man diese, ähm, äh, sozusagen detaillierte Darstellung da auch hätte, ah, da kann man dort Kompetenzen auch sozusagen angeben, mhm.
+
+[00:19:44.740 - 00:19:45.300] SPRECHER_03
+Entwicklungsverlauf.
+
+[00:19:47.100 - 00:19:52.900] SPRECHER_03
+Ah ja, okay, das haben Sie jetzt da, haben Sie den, den Symptom-Verlauf, den Kompetenzverlauf, mhm.
+
+[00:19:57.180 - 00:20:03.900] SPRECHER_03
+Was bedeutet die, die Farbe grün, was bedeutet die Farbe rot, also nochmal bei dem vorherigen, was bedeutet die?
+
+[00:20:04.680 - 00:20:09.840] SPRECHER_01
+Also grün waren, also die rechte Seite waren hier die Kompetenz, die linke Seite, die Symptome.
+
+[00:20:10.380 - 00:20:13.380] SPRECHER_03
+Okay, kapiert. Wenn Sie nochmal auf Übersicht bitte gehen.
+
+[00:20:15.840 - 00:20:22.000] SPRECHER_03
+Was bedeutet das da, jetzt ist Klasse 1 und 2 rot, Klasse 3 ist grün, was, was, was, was bedeutet das?
+
+[00:20:25.140 - 00:20:33.320] SPRECHER_01
+Also ich glaube, rot war eigentlich fast immer, dass die Symptome liegen und grün eigentlich, dass die Kompetenzen, mhm.
+
+[00:20:33.960 - 00:20:36.440] SPRECHER_03
+Aber beim Integrated Index haben Sie ja beide drin.
+
+[00:20:38.400 - 00:20:38.880] SPRECHER_01
+Ja.
+
+[00:20:43.440 - 00:21:11.020] SPRECHER_03
+Also würde ich mich an dieser Stelle jetzt fragen, warum ist Klasse 1 und 2 rot und Klasse 3 grün? Also wenn rot der Symptomscore ist, grün der Kompetenzscore, dann müsste man ja für den Integrated Index eigentlich eine andere Farbe haben, oder? Ja. Oder ist damit gemeint, ich glaube, jetzt drücken Sie gleichzeitig mit den Farben rot und grün auch noch auffällig und unauffällig aus?
+
+[00:21:11.380 - 00:21:21.380] SPRECHER_01
+Ja, genau. Ja, ich war nur verwirrt, weil, ja, dann hätten die nicht die gleiche Größe sein dürfen, glaube ich. Mhm. Ja.
+
+[00:21:22.520 - 00:21:41.260] SPRECHER_03
+Und ich glaube, das ist von der gleichen Farb. Kodierung mal bedeutet rot auffällig, mal bedeutet unauffällig. Und mal sind es damit der Symptomscore und dann mal der Kompetenzscore. Klar, da ist eine gewisse Parallele, aber ich glaube, so ist es so ein bisschen verwirrend. Das wäre, glaube ich, besser, wenn man vier Farben hätte, oder?
+
+[00:21:43.680 - 00:21:46.560] SPRECHER_01
+Ja, oder ein neues Farbschema jetzt vielleicht.
+
+[00:21:47.700 - 00:21:49.500] SPRECHER_03
+Ja, ein anderes Farbschema.
+
+[00:21:51.340 - 00:22:02.360] SPRECHER_03
+Also ich finde schon auffällig, mittelunauffällig. Die Ampelfarben finde ich plausibel. Dann würde ich aber für Symptome und Kompetenzen andere Farben wählen.
+
+[00:22:04.540 - 00:22:04.840] SPRECHER_01
+Okay.
+
+[00:22:06.100 - 00:22:10.700] SPRECHER_03
+Weiß ich nicht, wo ich spreche. Also Blau haben wir, glaube ich, noch nicht vergeben.
+
+[00:22:12.680 - 00:22:19.840] SPRECHER_03
+Vielleicht Blau und Orange. Wir könnten ja Blau für Kompetenzen nehmen und Orange für Symptome.
+
+[00:22:22.100 - 00:22:38.880] SPRECHER_03
+Gelb geht ja immer so ein bisschen unter. Also Orange wäre auch noch irgendwie so Rot-Spektrum. Oder wer dieses, dass man Rot ausdrückt, da stimmt was nicht. Und Blau ist, glaube ich, könnte zu kompetenzen. Also Vorschlag, nur mein Vorschlag.
+
+[00:22:41.880 - 00:23:05.860] SPRECHER_03
+Ja, ich glaube, ansonsten finde ich das wirklich toll. Also das ist wirklich sehr, sehr spannend.
+
+[00:23:11.880 - 00:23:13.900] SPRECHER_01
+Wenn wir auch Details zum Beispiel klicken.
+
+[00:23:16.740 - 00:23:22.800] SPRECHER_03
+Ja, genau. Wir haben auch diese Farbcodierung. Grün. Ah ja, ach nee, jetzt haben wir hier wieder.
+
+[00:23:24.400 - 00:23:27.360] SPRECHER_03
+Okay, da muss man mal irgendwie dann überlegen. Mal hat man.
+
+[00:23:30.640 - 00:23:36.260] SPRECHER_03
+Gelb bedeutet einerseits mittel und gleichzeitig auch noch subklinisch.
+
+[00:23:38.360 - 00:23:40.100] SPRECHER_03
+Ja. Wir, glaube ich, noch mal irgendwie.
+
+[00:23:41.880 - 00:23:43.120] SPRECHER_03
+Überlegen.
+
+[00:23:45.740 - 00:23:46.960] SPRECHER_03
+Also ich finde so.
+
+[00:23:51.660 - 00:23:56.980] SPRECHER_03
+Ja, also die Ampelfarben kann man, glaube ich, nur einmal einsetzen.
+
+[00:24:07.860 - 00:24:25.780] SPRECHER_03
+Aber da finde ich sie bei klinisch, subklinisch und kompetent. Kompetenz finde ich sie eigentlich am intuitivsten. Aber bei, wie gesagt, bei Symptomen und bei Kompetenz, da bräuchten Sie dann wahrscheinlich eine andere Farblogik.
+
+[00:24:31.740 - 00:24:32.560] SPRECHER_UNBEKANNT
+Okay.
+
+[00:24:32.560 - 00:24:44.380] SPRECHER_01
+Ja, also hier könnten Sie nochmal die Sachen bearbeiten wie vorhin. Aber hier sieht man es halt im ganzen Text. Okay, das ist praktisch.
+
+[00:24:44.560 - 00:24:47.360] SPRECHER_03
+Okay, das ist, wo ich das, okay, komplett durchgehe.
+
+[00:24:47.600 - 00:24:50.500] SPRECHER_01
+Ja, da hat man den Kontext.
+
+[00:24:53.600 - 00:25:09.940] SPRECHER_01
+Ja, und ganz möglich könnte man es exportieren. Und das sieht dann auch so aus.
+
+[00:25:10.580 - 00:25:20.840] SPRECHER_03
+Ja, das ist dann so viel vergleichbar wie bei der anderen Auswertung, nur dass man hier jetzt halt noch viel mehr eigenes Hirn sozusagen eingesetzt hat. Ja.
+
+[00:25:24.120 - 00:25:24.560] SPRECHER_03
+Okay.
+
+[00:25:26.180 - 00:25:28.900] SPRECHER_01
+Okay, dann können wir uns das vollständige Rhythmio noch anschauen.
+
+[00:25:35.280 - 00:25:38.240] SPRECHER_01
+Ja, also hier werden, wie gesagt, alle Annotationen.
+
+[00:25:44.400 - 00:26:46.580] SPRECHER_01
+Also auch beispielsweise hier ist Lernmilk dann noch nur begrenzt konzentrationsfähig. Hat es Modelle 95%ige Sicherheit, aber es wird trotzdem jetzt nochmal erwähnt. Und dann kommt das selbe Fenster wie hier davor. Ja, der Hauptunterschied zwischen beiden ist halt beim priorisierten Review, da werden alle Annotationen unter 75% geprüft.
+
+[00:26:48.740 - 00:27:22.460] SPRECHER_01
+Ja, und beim vollständigen Reviewen wird alles geprüft. Also wenn man, ja, wenn man es einfach nur ein bisschen Assisted haben will, dann könnte man das vollständige Review machen. Dann wird alles alltäglich hervorgehoben. Ja. Und priorisierte Reviews, wenn man sagt, ja okay, das Modell wird schon manche Sachen sehr, sehr gut identifizieren können, weil es ja auch trainiert wurde. Aber da kann man beispielsweise das priorisierte Review machen oder vielleicht auch das schnelle Review später mal. Wenn das Modell sich vielleicht zu 100% sicher ist.
+
+[00:27:29.180 - 00:27:29.720] SPRECHER_03
+Okay.
+
+[00:27:32.540 - 00:27:33.020] SPRECHER_03
+Ja.
+
+[00:27:35.640 - 00:27:36.820] SPRECHER_03
+Damit sind wir durch.
+
+[00:27:38.540 - 00:27:42.580] SPRECHER_01
+Damit sind wir mit der Demonstration durch, aber wir hatten trotzdem noch ein paar Fragen.
+
+[00:27:42.760 - 00:27:43.720] SPRECHER_03
+Ja, bitte. Bitte.
+
+[00:27:45.800 - 00:28:03.940] SPRECHER_01
+Ja, beispielsweise, also wir haben uns noch frühere Interviews angeschaut und da hatten die allgemeinen Diagnoseprozess, die grundlegende Bedienung, übliche Dateiformate, den PDF-Export und die Ablage in der Patientenakte bereits ausführlich behandelt.
+
+[00:28:06.020 - 00:28:25.100] SPRECHER_01
+Ja, also deswegen haben wir ein paar andere allgemeine Fragen und zwar reicht es beispielsweise aus, den Report, den wir vorhin erstellt haben, den in der elektronischen Patientenakte abzulegen oder sollten Dokumente und die Analysen zusätzlich dauerhaft im Tun gespeichert werden, damit man die später wieder aufrufen kann?
+
+[00:28:28.940 - 00:28:59.720] SPRECHER_03
+Also ich glaube schon, dass auch die Art, wie das ausgegewertet wurde, dass das besser ist, wenn das sozusagen aufgehoben wird, wenn praktisch nicht nur die Summen-Scores sozusagen dann erscheinen, sondern dass man zum späteren Zeitpunkt, wenn man sagt, wie ist das Zeugnis eigentlich ausgegewertet worden, dann ist es glaube ich von Vorteil, wenn man sozusagen das noch nachvollziehen kann. Wenn man sagen kann, so und so sind die Kategorien damals eingeordnet worden. Ja, ich glaube, dass das wäre gut.
+
+[00:29:02.200 - 00:29:20.660] SPRECHER_01
+Okay, dann sollte das Tool, also jetzt haben wir ja von einer Person das hochgeladen, sollte das Tool den gemeinsamen Upload und die automatische Verarbeitung mehrerer Zeugnisse ermöglichen und wäre dies vor allem für mehrere Zeugnisse derselben Person?
+
+[00:29:23.660 - 00:29:36.900] SPRECHER_01
+Ja, ja. Hilfreich. Also, ja, jetzt haben wir es ja für eine Person, aber wäre es auch für mehrere Personen hilfreich.
+
+[00:29:39.500 - 00:29:47.540] SPRECHER_01
+Also, wenn Sie jetzt Zeugnisse von zehn Kindern hochladen auf einmal, dann heißt es halt, ja, okay, die haben das höchste Risiko.
+
+[00:29:49.700 - 00:30:49.940] SPRECHER_03
+Das würde man im klinischen Kontext ja nicht gebrauchen, dann wäre es ja immer so, ich habe ein paar Patienten und jetzt gucke ich mir sozusagen sozusagen die denen an, ja, und dann würde ich halt eine Aussage haben, passt das jetzt zu kindlichem ADHS oder nicht. Wenn ich das Ganze jetzt unter Studienaspekten betrachte, ich vielleicht irgendwie zwei Gruppen gegeneinander vergleichen will, dann könnte das schon hilfreich sein. Also, für den klinischen Kontext bräuchte man das nicht, also, da wüsste ich nicht wofür, ja, weil natürlich auch wenn ich jetzt mal in der ganze Klasse oder so, also, ein Patient ist ja immer individuell. In Forschungskontexten könnte das schon hilfreich sein, dass ich sozusagen, aber auch da wäre es ja umgekehrt so, da könnte ich ja auch Daten einzeln eingeben, das würde ich ja dann eigentlich auch machen und dann aber Ergebnisse sozusagen in größeren, also, eigentlich, glaube ich, bräuchte man das nicht, wenn ich je länger ich darüber nachdenke, ja.
+
+[00:30:49.940 - 00:31:06.500] SPRECHER_01
+Okay, dann war es klar, worin sich, also ich habe es natürlich auch erklärt, aber war es klar, worin sich Quick Prioritize und Full Review entscheiden und für welchen Fall würden sie welchen Modus verwenden?
+
+[00:31:09.100 - 00:32:11.160] SPRECHER_03
+Also, ich glaube, dass in der Realität die meisten Leute wahrscheinlich einfach diesen Quick Modus nehmen und die, die noch mal ein bisschen genauer hingucken, den Mittleren nehmen und dass nur wenige Leute sich für eine komplette Analyse entscheiden, zumindest wenn sie mit der ganzen Sache vertraut sind und man da sozusagen mal darauf vertrauen kann, dass die KI jetzt irgendwie so angelernt ist, dass sie eigentlich relativ zuverlässig die Dinge erkennt. Weil da ist sicherlich die Bequemlichkeit auch der Kliniker im Vordergrund, also, wenn sie das Vertrauen haben, dass die KI das richtig auswertet, dann, wenn sie es so, so machen. Aber dass man diese Option hat, also, das finde ich sehr, sehr gut, dass man immer die Option hat zu sagen, ich mache jetzt sozusagen das oder ich gucke mir das vielleicht doch nochmal, damit ich auch ein eigenes Gefühl vielleicht mehr dafür finde. Oder ich möchte einmal hier das Ding komplett verstehen und nachvollziehen. Also, das finde ich sehr, sehr, sehr gut. Also, da würde ich vorschlagen, das so beizubehalten.
+
+[00:32:14.040 - 00:32:24.480] SPRECHER_01
+Also, sollte das Modell dann auch beispielsweise so eine Handlungsempfehlung sagen? Also, sollte es sagen, hey, okay, nutze diesen Modus oder soll es komplett den Klinischen überlassen werden?
+
+[00:32:24.740 - 00:32:27.180] SPRECHER_03
+Das würde ich hier dem Benutzer überlassen.
+
+[00:32:28.040 - 00:32:28.240] SPRECHER_01
+Okay.
+
+[00:32:32.640 - 00:32:33.280] SPRECHER_01
+Ja.
+
+[00:32:37.160 - 00:32:50.460] SPRECHER_01
+Dann, welche Fehler dürfen auch im Quick-Review-Modus keinesfalls umgeprüft bleiben? Beispielsweise übersehende Symptome, falsche Evidenz, Doppelsinnung oder falsche Schweregrade?
+
+[00:32:57.260 - 00:33:46.780] SPRECHER_03
+Also, also, auch ein Quick-Review, wenn sozusagen das System, na gut, aber, naja, also, ich meine, wenn man jetzt sozusagen der Datenpool und sozusagen und die Lerntiefe des Systems so ist, dass sie eigentlich nicht wirklich zuverlässig ist, dann kann man diesen Quick-Review natürlich eigentlich sowieso nicht nutzen. Wenn ich jetzt sozusagen das mit einem realen Patienten mache, dann kann ich ja natürlich dann, also, also, erstens dürfte das System eigentlich auf die Kliniker da draußen erst dann losgelassen werden, wenn ich sozusagen eine hinreichende irgendwie Auswertungstiefe sozusagen mich darauf verlassen kann.
+
+[00:33:48.780 - 00:34:03.920] SPRECHER_03
+Also, ich glaube, also, ich glaube praktisch irgendwie, wenn, wenn diese Sicherheit noch gar nicht gewährleistet ist, dann dürfte man das auch nicht sozusagen, dürfte man sowieso gar nicht, gar nicht rausgeben. Passt das so als Antwort?
+
+[00:34:04.600 - 00:34:05.000] SPRECHER_01
+Ja.
+
+[00:34:08.000 - 00:34:32.100] SPRECHER_01
+Ja, dann, also, welcher Modus würde für Sie das beste Verhältnis zwischen Zeitaufwand und ausreichender Prüfqualität geben? Und wie viel Zeit wäre für Sie für den typischen Fall maximal vertretbar? Also, klar, man sollte es nur zulassen, wenn das auch sehr gut funktioniert, aber man ist sich ja trotzdem nie 100% sicher mit einer KI, sage ich mal so.
+
+[00:34:33.300 - 00:35:28.180] SPRECHER_03
+Also, ich glaube, dass, dass in der Realität, wenn das erstmal alles sozusagen so funktioniert und auch eine entsprechende sozusagen Lerntiefe da drin ist, dann werden die meisten Leute in der Realität werden den Quick-Quick-Review nehmen und das wäre dann ja auch in Ordnung. Wenn man aber das Gefühl hat, ja, das passt jetzt so gar nicht zu dem, wenn ich dann mal das Zeugnis einfach mal überfliege, dann kann ich ja immer noch sozusagen sagen, okay, dann mache ich jetzt mal diesen mittleren oder gehe vielleicht sogar in die Einzelanalyse rein, wenn ich jetzt das gar nicht nach, wenn das für mich unklausibel ist. Also, das wird die Realität sein. Also, wenn ich jetzt, wenn man als Arzt einen Radiologie-Befund sozusagen machen lässt, dann macht der Radiologe, schreibt das Ergebnis rein, dann nehme ich nur das Ergebnis und dann zweifle ich das nur in den seltensten Fällen an oder gucke mir selber noch die Röntgenbilder an.
+
+[00:35:29.960 - 00:35:44.660] SPRECHER_03
+Umgekehrt, wie gesagt, wenn das System irgendwie nicht diese Qualität hätte, dann dürfte man es einem normalen Kliniker eigentlich gar nicht geben. Ja, dann müsste man eigentlich sagen, gut, du hast hier so ein Werkzeug, damit kannst du das irgendwie einzeln auch auswerten oder so.
+
+[00:35:49.500 - 00:36:17.040] SPRECHER_03
+Ja, ich glaube so, dass, also das müsste halt dem Kliniker selber, verlassen sein, was ja bei diesem individuellen Patienten, wie gesagt, in der Mehrheit der Fälle, wenn man darauf vertraut wird, wird man den Quick-Review machen, wenn man aus irgendwelchen Gründen oder wenn der Patient sagt, das verstehe ich jetzt nicht, wie kommt es zu dem Ergebnis, wo man sagt, gut, dann gucken wir uns das hier jetzt nochmal zusammen an. Und der Zeitbedarf, also Zeit ist immer total knapp in der Klinik oder in der Praxis.
+
+[00:36:20.060 - 00:36:23.400] SPRECHER_03
+Ich würde sagen, sonst, wenn die Leute sich die Grundschulzeugnisse angucken,
+
+[00:36:25.540 - 00:36:38.940] SPRECHER_03
+dann machen die das relativ so, oder fliegen die so und gucken da auch nicht wirklich rein. Also das ist auf jeden Fall ein deutlicher Qualitätssprung jetzt hier durch die App.
+
+[00:36:41.060 - 00:37:01.440] SPRECHER_03
+Aber nochmal, welches von diesen, welche von diesen drei Optionen man in der Realität anwendet, das hängt wirklich, das kann man nicht, also in der Realität nochmal, praktisch in den meisten Fällen wird es von der Menge her der Quick-Review sein, aber sozusagen die anderen Optionen, das hängt von der jeweiligen individuellen Situation ab.
+
+[00:37:02.780 - 00:37:13.600] SPRECHER_01
+Welche Prüfschritte könnte das System noch stärker automatisieren oder weglassen, ohne dass die Ergebnisqualität aus ihrer Sicht zu stark sinkt?
+
+[00:37:15.200 - 00:38:29.600] SPRECHER_03
+Also ich glaube, der entscheidende Punkt ist, wie gut die KI angegelernt ist, also wie gut die KI sozusagen die Symptome sozusagen einordnen kann. Also das ist, glaube ich, der entscheidende Punkt, dass man eben viele Zeugnisse hat, nicht nur ADHS, nicht nur Kontrollen, sondern auch Differenzialdiagnosen und eben nicht nur ein Bundesland, hier haben wir ja Sachsen, das müssten eben auch noch andere Bundesländer rein. Also je besser dieser Datenpool ist, das ist ja auch was, wo wir jetzt auch gerade dran was machen wollen, je besser der Datenpool ist, umso besser ist natürlich das System und dann natürlich, aber da kennen Sie sich besser aus, ich denke mal, der Punkt ist, wenn ich ausreichend Zeugnisse habe, dann habe ich natürlich eigentlich das System auch besser lernen lassen. Immer muss die Voraussetzung auch sein, dass natürlich zu jedem Zeugnis, zu jedem Patienten, den ich habe, muss es immer auch eine Diagnose geben, also dass praktisch ein Facharzt gesagt hat, bei diesem Patienten sehe ich jetzt die und die Diagnose, weil nur so kann das Lernen des Systems ja funktionieren, dass es weiß, hier habe ich jetzt einen Patienten mit ADHS, deswegen ist das ein ADHS-Zeugnis.
+
+[00:38:29.600 - 00:38:45.240] SPRECHER_01
+Dann noch kurz ein, zwei Fragen zu Software. Was war jetzt für Sie der größte praktische Mehrwert der Software?
+
+[00:38:46.340 - 00:38:48.640] SPRECHER_03
+Der größte Mehrwert? Ja.
+
+[00:38:50.800 - 00:39:55.560] SPRECHER_03
+Also zunächst mal, der eine Hauptmehrwert ist, dass ich überhaupt erstmal eine automatische Auswertung bekomme, die würde ich nämlich normalerweise nicht bekommen, ja, normalerweise hätte ich einfach nur die Zeugnisse, ich kann die sozusagen in den Scanner schieben und dann bekomme ich sofort eine Auswertung. Dann, der zweite große Mehrwert ist, dass ich sozusagen die einzelnen Symptome, die erkannt werden, dass ich mir die von Hand nochmal angucken kann. Das hat natürlich zwei Vorteile. Zum einen muss ich nicht selber das Zeugnis durchscreenen auf mögliche Symptome, sondern ich bekomme die potenziellen Symptombeschreibungen schon vorgefiltert. Das ist für mich nur eine große Arbeitserleichterung und dann muss ich sie sozusagen einordnen. Also es sind mehrere Vorteile. Zum einen ist es eben überhaupt eine Auswertung überhaupt zuzubekommen. Und dann sozusagen, dass ich eine sehr gute Unterstützung daran habe, auch wenn ich sozusagen semi-manual das Ganze auswerten will.
+
+[00:39:55.560 - 00:40:04.500] SPRECHER_01
+Was wäre im Arbeitsalltag das größte Hindernis für die Nutzung der Software?
+
+[00:40:07.280 - 00:40:17.560] SPRECHER_03
+Also das größte Problem wäre, wenn die Auswertung nicht zuverlässig ist, also wenn ich nicht sozusagen eine hohe Trefferquote sozusagen hätte,
+
+[00:40:19.660 - 00:40:43.040] SPRECHER_03
+denn dann würde das Vertrauen automatisch weg sein und man würde es gar nicht nutzen. Also ich glaube, es war jetzt so relativ intuitiv, also was ich gesehen habe.
+
+[00:40:46.120 - 00:40:57.700] SPRECHER_03
+Klar, irgendwelches Feintuning gibt es immer, aber ich glaube, was ich so grundsätzlich gesehen habe, da hatte ich das Gefühl, das kapieren die Leute eigentlich relativ schnell. Da muss man die nicht groß erklären.
+
+[00:40:58.500 - 00:40:58.760] SPRECHER_01
+Okay.
+
+[00:41:00.920 - 00:41:06.260] SPRECHER_01
+Wenn wir jetzt bei der nächsten Version nur noch eine Sache ändern könnten, was möglich sein.
+
+[00:41:08.000 - 00:41:59.440] SPRECHER_03
+Ich würde zu Anfang nochmal so eine Startmaske machen. Also man kommt sozusagen gleich rein, so ein bisschen so hops. Ich würde erstmal nochmal so was, ja, so eine Startmaske, die einem sagt, so Hallo oder irgendwie eigentlich nicht Hallo oder so, aber dass man mich sieht, jetzt ist da das und das. Und dann vielleicht, obwohl ich weiß gar nicht mehr, ob Sie das nicht so gehabt haben. Sie hatten ja ganz zu Anfang so was, wo man irgendwie sagen kann, Ich will jetzt noch eine Erklärung oder ich lege gleich los. Das hatten Sie ja eigentlich dran. Ja. Was vielleicht noch sinnvoll sein könnte, wäre so eine Help-Funktion, dass ich bei einzelnen Punkten noch so einen Hilfe-Button anklicken kann, wo ich dann mehr Erläuterungen bekomme.
+
+[00:42:02.240 - 00:42:09.240] SPRECHER_03
+Aber kann man auch sein lassen. Ich glaube, in der Realität wäre es sowieso so, dass man irgendwie,
+
+[00:42:11.160 - 00:42:17.740] SPRECHER_03
+also das ist schon ziemlich intuitiv, wie es jetzt war. Ja, mir ist gut. Also wirklich gut.
+
+[00:42:18.680 - 00:42:24.620] SPRECHER_01
+Okay, sehr gut. Ein Grab ist etwas, das unbedingt unverändert bleiben sollte.
+
+[00:42:33.040 - 00:42:50.500] SPRECHER_03
+Vielleicht nochmal zu dem Punkt eben gerade mit der Farb-Kokokodierung. Das wäre, glaube ich, ein sehr wichtiger Punkt. Und dann nochmal sozusagen nochmal so eine Darstellung, dass man irgendwie besser begreift bei diesen, oder vielleicht nochmal, wenn ich jetzt 74 Prozent habe,
+
+[00:42:54.660 - 00:43:29.100] SPRECHER_03
+heißt das, also es gibt ja eigentlich die Begriffe von Sensitivität und Spezifität, die man gerade auch so in der medizinischen Diagnostik irgendwie anwendet. Das wäre eigentlich die Größe, die irgendwie noch besser wäre als die Wahrscheinlichkeit. Also würde ich jetzt mal, vielleicht bin ich da auch falsch oder so, aber das wären jetzt mal so die Kategorien, mit denen man so typischerweise Messwerte einordnet. Ja, man weiß auch immer, eine 90-prozentige Sensitivität und Spezifität wäre unglaublich stark.
+
+[00:43:30.980 - 00:43:34.960] SPRECHER_03
+Keine Ahnung, 50 Prozent ist nicht viel, oder ist nix.
+
+[00:43:38.140 - 00:43:47.140] SPRECHER_03
+Aber nochmal, ne, also vieles. Also das mit den drei, ne, also ansonsten die Grundstruktur finde ich jetzt so gut.
+
+[00:43:47.140 - 00:44:12.020] SPRECHER_01
+Wie lange darf das Modell generell brauchen, also für die Berechnung? Jetzt, ja, aktuell haben wir es ja gerade übersprungen, aber was wäre so ein realistisches oder gutes, gute Zeit? Weil wir können die Werte beispielsweise noch sicherer oder noch genauer machen, wenn wir es theoretisch länger laufen lassen.
+
+[00:44:15.020 - 00:44:25.540] SPRECHER_03
+Ja, wo war er gerade rein? Hallo, ich bin gerade in einer Gesprächung, worum geht's?
+
+[00:44:29.420 - 00:44:29.900] SPRECHER_03
+Oh.
+
+[00:44:32.580 - 00:44:33.020] SPRECHER_03
+Ja.
+
+[00:44:36.020 - 00:44:36.460] SPRECHER_02
+Ja.
+
+[00:44:37.280 - 00:44:37.720] SPRECHER_03
+Okay.
+
+[00:44:38.240 - 00:44:38.480] SPRECHER_02
+Ja.
+
+[00:44:41.000 - 00:44:41.480] SPRECHER_02
+Ja.
+
+[00:44:44.000 - 00:44:45.580] SPRECHER_02
+Okay. Okay.
+
+[00:45:15.020 - 00:45:17.660] SPRECHER_03
+Wo war ich denn hingeblieben?
+
+[00:45:19.840 - 00:45:38.460] SPRECHER_01
+Und zwar, wir können beispielsweise die Modellsicherheit und ja, generell die Modellsicherheit und Aussagekraft erhöhen, wenn wir das Modell länger arbeiten lassen, beispielsweise. Wie viel Zeit? Ja, also ich glaube, aktuell dauert es gerade so zwei Minuten oder so für drei oder ein bis zwei Minuten für so drei Zeug.
+
+[00:45:40.460 - 00:45:59.600] SPRECHER_01
+Natürlich, wenn man ein besseres Modell hat, stärkeres Modell, dann geht's eh schneller. Ja. Weil wir haben jetzt nicht so die krassen Kapazitäten. Ja. Was wäre so eine realistische Zeit, die das brauchen könnte, damit das auch genutzt wird? Also weil, wenn es zehn Minuten braucht, dann muss man es ja nicht. Da kann man kurz Zeugnis drüber lesen.
+
+[00:46:00.660 - 00:46:33.760] SPRECHER_03
+Nee, nee. Es ist so, dass dieses Auswerten von Hand, wenn man da nicht geübt ist, dann ist das total mühsam. Und deswegen machen es die Leute auch nicht. Dann liest sich das so einer so durch und sagt, passt oder so, passt nicht. Und dass man das so nach ICD-10-Kriterien so sauber sozusagen auswertet, das würde in der Realität kaum ein Mensch machen. Also wir haben ja sozusagen dieses ADS-C-Bauch als von Hand-zu-Fuß-Version gerade veröffentlicht. Das wird aber realistisch niemand machen.
+
+[00:46:36.240 - 00:47:24.420] SPRECHER_03
+Naja, also ich meine, wenn es dann praktisch gleich fertig ist, das ist natürlich schöner. Aber da hat man ja sonst auch keine, nicht so eine Eide. Also wenn ich jetzt mein Ding weiß, die Zeugnisse, also manchmal im Krankenhaus oder in der Praxis, könnte man ja sagen, jetzt gibt man die Zeugnisse ab, dann werden die da irgendwie eingescannt, ausgewertet. Und dann dauert es halt ein bisschen. Also das wäre kein Problem, auch wenn es 30 Minuten dauern würde. Wenn ich Labor abnehme, habe ich, wenn es schnell geht, das Ergebnis in zwei Stunden, ansonsten am nächsten Tag. Also das ist kein Zeitkriterium, ist dann nicht entscheidend. Wäre eher sogar, also wichtiger wäre, dass ich eine möglichst gute Qualität habe.
+
+[00:47:25.500 - 00:47:56.940] SPRECHER_01
+Okay. Also ich glaube nicht, dass das so lange dauert. Aber ja, ich glaube, also wir haben mit dem Gedankenspiel, das öfter durchzulaufen zu lassen. Einfach damit man dann schauen kann, okay, wie weichen die einzelnen Ergebnisse voneinander ab. Und damit kann man auch eine höhere Sicherheit erzielen. Ja, und dann würde sich das halt, also nicht zeitlich verdoppeln. Aber wenn wir es beispielsweise, ich glaube zweimal laufen, dann wird es eben mal 1,5. Das ist irgendwie komisch gerechnet. Da habe ich mir das überlegt.
+
+[00:48:00.140 - 00:48:00.540] SPRECHER_01
+Ja.
+
+[00:48:02.620 - 00:48:16.480] SPRECHER_01
+Also wir haben jetzt noch, also das war es mit den Fragen soweit. Wir haben jetzt noch, ich glaube, acht Tage, acht, neun Tage bis zur Abgabe des Projekts. Ja. Ja.
+
+[00:48:18.160 - 00:48:23.580] SPRECHER_01
+Da schauen wir mal, was wir soweit alles einbauen können. Also wir haben jetzt ihr Feedback.
+
+[00:48:25.200 - 00:48:32.320] SPRECHER_01
+Und ich glaube, von zwei weiteren haben wir auch noch das Feedback von Johanna und noch von einer anderen Mitarbeiterin. Ja.
+
+[00:48:34.500 - 00:49:05.100] SPRECHER_01
+Ja, dann haben wir auch überlegt, das was ich gerade erklärt habe, dass wir diese mehrere Durchläufe, dass wir das einbauen für Sicherheit. Weil ihnen scheint jetzt, also Sicherheit sehr wichtig zu sein, dass man es nutzen kann. Ja, und dann werden wir wahrscheinlich weitere Tests machen. Unser Modell hat sich ja komisch, also geändert, weil Kite da uns den Strich durch die Rechnung gemacht hat. Vielleicht testen wir dann noch ein, zwei Modelle aus, ob die irgendwie besser performen. Ja, also das sind jetzt erstmal unsere nächsten Schritte.
+
+[00:49:07.320 - 00:49:20.540] SPRECHER_01
+Ja. Und dann würden wir uns für die Teilnahme bedanken, auch jetzt für den zweiten Ersatztermin. Ja, gerne. Ja, das ist unsere Schuld. Also hätten wir jetzt heute nochmal checken sollen, aber haben wir nicht damit gerechnet.
+
+[00:49:22.140 - 00:49:38.460] SPRECHER_03
+Ja, dann sage ich auch nochmal, also vielen Dank, also für Ihr tolles Projekt. Also ich bin dann wirklich ganz begeistert, dass sozusagen, dass diese Grundschulauswertung irgendwie so eine Fahrt jetzt schon aufgenommen hat. Und ja, dann irgendwie alles Gute für Ihre Prüfung. Ja, danke schön.
+
+[00:49:38.940 - 00:49:40.620] SPRECHER_02
+Danke schön. Okay, gerne, ja.
+
+[00:49:41.340 - 00:49:45.260] SPRECHER_03
+Gut, dann, ja, dann schönen Nachmittag. Danke gleichfalls.
+
+[00:49:45.260 - 00:49:46.040] SPRECHER_02
+Danke gleichfalls.
+
+[00:49:46.380 - 00:49:49.220] SPRECHER_03
+Gut, also, tschüss. Tschüss. Ciao. Ciao.
+
+[00:49:52.140 - 00:49:53.140] SPRECHER_UNBEKANNT
+Ciao.

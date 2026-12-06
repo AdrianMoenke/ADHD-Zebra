@@ -1,0 +1,112 @@
+name: CI Check
+
+on:
+  push:
+    branches: [ "main", "develop" ]
+    # OPTIMIERUNG 1: Pipeline ignorieren, wenn nur Doku geändert wurde
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
+      - 'LICENSE'
+      - '.gitignore'
+  pull_request:
+    branches: [ "main", "develop" ]
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
+
+jobs:
+  # ------------------------------------------------------------------
+  # JOB 1: BACKEND (Python)
+  # ------------------------------------------------------------------
+  build-backend:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.10'
+        cache: 'pip' 
+        cache-dependency-path: backend/requirements.txt 
+        
+    - name: Install Dependencies
+      working-directory: ./backend
+      run: |
+        python -m pip install --upgrade pip
+
+         # 1. Leichte CPU-Version von Torch vorinstallieren
+         # verhindert den OSError: [Errno 28] No space left on device beim Download der riesigen GPU-Version
+        pip install torch --index-url https://download.pytorch.org/whl/cpu
+        
+        # 2. Restliche Requirements aus der Datei im backend-Ordner laden
+        pip install -r requirements.txt
+        
+
+  # ------------------------------------------------------------------
+  # JOB 2: FRONTEND (Node.js)
+  # ------------------------------------------------------------------
+  build-frontend:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Set up Node.js
+      uses: actions/setup-node@v3
+      with:
+        node-version: '18'
+        cache: 'npm'
+        cache-dependency-path: frontend/package-lock.json
+        
+    - name: Install Dependencies
+      working-directory: ./frontend
+      
+      # 'npm ci' ist besser für CI als 'npm install'
+      # Es garantiert, dass exakt die Versionen aus der Lock-File genutzt werden.
+      run: npm ci 
+
+    - name: Check Code Quality (Lint)
+      working-directory: ./frontend
+      run: npm run lint # garantiert, sauberen Code, indem er den Build bricht, wenn Code unsauber ist
+
+    - name: Build Frontend
+      working-directory: ./frontend
+      run: npm run build
+
+  # ------------------------------------------------------------------
+  # JOB 3: INFRASTRUKTUR (Docker)
+  # ------------------------------------------------------------------
+  docker-check:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - uses: actions/checkout@v3
+      
+      # OPTIMIERUNG 2: Setup für Caching-fähigen Builder
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v2
+
+      # Backend Build mit aggressivem Caching (GHA)
+      # Das beschleunigt den Build massiv, da PyTorch nicht jedes Mal geladen wird
+      - name: Build Backend Image (Cached)
+        uses: docker/build-push-action@v4
+        with:
+          context: ./backend
+          file: ./backend/Dockerfile
+          push: false # Nur bauen, nicht pushen
+          tags: adhs-backend:test
+          # Hier liegt der Geschwindigkeitsvorteil:
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      # Frontend Build (der Vollständigkeit halber auch gecached)
+      - name: Build Frontend Image (Cached)
+        uses: docker/build-push-action@v4
+        with:
+          context: ./frontend
+          file: ./frontend/Dockerfile
+          push: false
+          tags: adhs-frontend:test
+          cache-from: type=gha
+          cache-to: type=gha,mode=max

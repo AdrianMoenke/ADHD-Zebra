@@ -1,0 +1,539 @@
+[00:00:00.000 - 00:00:32.800] SPRECHER_01
+zusammen. Ich bin nicht ganz, wie weit war es, also wir wissen, dass du das Paper geschrieben hast vom ADHD, aber wie weit bist du mit Florian im Kontakt gewesen bezüglich der Prototypen und so, was hast du da schon gesehen? Ich habe immer wieder gefragt, also Florian hatte so einen Prototypen gebastelt, der war aber noch so ein bisschen rudimentär, also der ist so auf die Worte irgendwie, ich kann mich nicht konzentrieren oder so oder Kind kann sich nicht konzentrieren angesprochen, aber ansonsten irgendwie war der noch so sehr, er lief noch nicht so viel.
+
+[00:00:35.420 - 00:00:55.620] SPRECHER_01
+Genau, da war auch meine Anregung in der letzten Runde, also ich meine, wenn ich so ein Zeugens angucke, dann habe ich fast für jeden Satz eine Verwendung. Es ist nicht immer ADHS, manchmal sind es auch andere Dinge und die gucken uns gerade nicht an, das ist völlig klar, aber da hatte ich so ein bisschen gedacht, naja, mal gucken, vielleicht schafft ihr ja, dass der ein bisschen mehr erkennt als kann sich nicht konzentrieren. Okay.
+
+[00:00:57.960 - 00:01:38.260] SPRECHER_01
+Ich würde das Ganze mal aufnehmen, wenn das okay ist, mit, auch mit Video. Also, falls du ein Kind aufnehmen möchtest oder ein Kind oder so, dann... Da habe ich auch schriftlich schon mal ein Einverständnis per Mail. Okay, alles klar, super, danke. Dann würde ich das einfach starten. Ja, das läuft jetzt. Okay, also wir haben jetzt einen, ich glaube, du meinst den alten Prototypen, es gab dann noch einen zweiten Prototypen, den hast du dann, glaube ich, wahrscheinlich noch nicht gesehen und auf dem haben wir aufgesetzt. Den würden wir dann auch einmal zeigen wollen, dass du dann so ein bisschen wenigstens reinkommst und dann würden wir mit dir die Think-A-Loud-Methode probieren. Hast du das schon mal gemacht?
+
+[00:01:40.160 - 00:02:16.300] SPRECHER_01
+Also, was Florian mit mir gemacht hat, war quasi, dass er mich angeleitet hat, also diesen Prototypen zu benutzen. Ich schätze, dass das diese Methode ist, ne? So auf Plattdeutsch. Genau, und dann eben halt dabei am besten alles kommentieren, was dir in den Kopf kommt. Also, was du siehst, was du denkst, einfach alles, einfach sagen, was in den Kopf schießt. Hast du die Charlotte übrigens schon gemeldet? Wie bitte? Hat sich Charlotte übrigens schon gemeldet? Ähm, Marc? Äh, nee, leider noch nicht, aber... Ja, die war im Urlaub, die ist Donnerstag zurück. Oh.
+
+[00:02:18.340 - 00:03:29.060] SPRECHER_01
+Und die kann am besten auch Donnerstag, da könnt ihr euch schon mal drauf einstellen. Okay, okay, okay, weil, also wir hatten auch, also wir hatten sie angefragt, auch zum selben Zeitpunkt wie dich, ähm, aber das mit der, mit dem Urlaub ist natürlich jetzt eine neue Information, ähm, weil wir hatten sie jetzt für diesen Sonntag angefragt, aber wenn sie natürlich erst diesen Sonntag zurückkommt, dann wird das wahrscheinlich dann nicht zustande kommen, aber okay, okay, dann also, wissen wir Bescheid auf jeden Fall. Danke. Und ich würde gerne den Kontakt noch herstellen zu Martin Schulte-Rüther, der hat nämlich so ein bisschen rumgerechnet, ähm, äh, mit, äh, Large Language Models, mit den gleichen Daten, und ich glaube, der wird sich sehr interessieren, der möchte auch gerne ein bisschen eingebunden werden, also, ähm, ähm, ich sag mal, na, ist ein bisschen kollegial-politisch sinnvoll. Wenn ihr Zeit hättet, das mit ihm auch nochmal zu machen, wäre, glaube ich, ganz gut, weil der hat ein bisschen Schiss, dass wir ihn von rechts überholen. Ähm, und, äh, wie gesagt, der Chef, Robert Walter-Reit, ne, der würde auch, der wird sich sehr dafür interessieren, der hat das noch nie gemacht, und der weiß immer nie, wovon ich rede, ne, und das ist total bescheuert, wenn man versucht, äh, irgendwas zu erklären, und, und er hat keine Ahnung, also, das wäre einfach total nett, wenn ihn auf Stand bringen könntet. Mhm, okay. Okay, also schicke ich euch später eine Mail einfach. Ja, super. Super, vielen, vielen Dank.
+
+[00:03:31.260 - 00:04:05.540] SPRECHER_01
+Ähm, genau, ich, äh, genau, ähm, wir würden, also, wie das, wie das Ganze jetzt, äh, abläuft, wir würden dir ganz kurz den, äh, Prototypen zeigen, und auch die, ähm, Beispielzeugnisse. Bitte nicht weckern, oder so, die sind wirklich sehr rudimentär, die Zeugnisse. Ähm. Ne, die habe ich schon gesehen, also, frag mir nicht mal an. Okay, ähm, genau, dann würden wir mit dir, ähm, quasi, ähm, den Praxistest, also quasi diese Thinkel-Out-Methode machen, und dann am Ende würden wir noch ein paar Fragen stellen dazu. Perfekt. Genau. Super, dann teile ich einfach mal meinen Bildschirm, in der Hoffnung, dass das hier alles klappt. So.
+
+[00:04:07.900 - 00:07:37.560] SPRECHER_01
+Ähm, sieht man das? Mhm. Ja? Okay. Super. Ähm, genau, dann einmal hier zurück. Also, das ist quasi der neue Prototyp, den, äh, wir jetzt von Florian bekommen haben, und, ähm, den wir ein bisschen weiterentwickelt haben. Ähm, wie das Ganze, also, wir nehmen halt jetzt, ähm, hier würdest du landen, quasi, ähm, dann würdest du die Analyse starten, kannst verschiedene Zeugnisse dann hochladen, ähm, kannst dann auch Klassen wählen, beispielsweise, und die Analyse starten. Ähm, das Ganze dauert ein bisschen, deswegen, und auch der Part, der danach kommt, das ist so ein bisschen dann auch für unsere, für unsere Test, ähm, für unsere Testfragen in der Think-Loud-Methode, ähm, glaube ich, ein bisschen kontraproduktiv, wenn ich dir jetzt schon alles vorweg zeige. Ähm, was das Ganze aber quasi am Ende macht, es gibt dir quasi eine, ähm, eine kleine Auswertung darüber, wie auch bei dem anderen Tool schon, ähm, ob das jetzt in Richtung ADHS oder nicht, äh, gehen könnte, ähm, im Teil mit ein paar, ähm, Statistiken drumherum, quasi, genau. Ähm, was wir gemacht haben, was wir geändert haben, ist quasi, ähm, das Backend von dem System. Im Vorher wurden da, ähm, also wir haben jetzt eben halt quasi, äh, selber auch Large Language Models damit eingebunden und haben das quasi, äh, aber noch ein bisschen mit, ähm, weiteren, ähm, Modellen und zwar hießen die im Markt Regressions, äh, logistische Regressionsmodelle hießen die. Ja, genau. Genau, äh, haben wir das noch ein bisschen verfeinert, dass das eben halt, äh, besser in die Daten eben halt eingebunden ist, weil Large Language Models ein bisschen Probleme haben, strukturierte Daten vernünftig zu verarbeiten. Genau. Ähm, genau. Das wäre es eigentlich quasi, was ich nur ganz kurz zu dem Prototypen erklären wollte. Ähm, gibt's Fragen erstmal? Nee. Okay. Gut. Dann, ähm, ich hoffe, das funktioniert mit deinem, äh, mit dem Kind trotzdem. Ähm, wäre super, wenn du deinen Bildschirm teilen könntest und auf die Website selber einmal raufgehen könntest? Äh, joa. Einmal gucken, wo macht man das denn hier? Ähm, du musst... Du kannst hier mal mit, ne? Bildschirm teilen... Oh, wie macht das klappt, weil dieser Klinikrechner immer so ein bisschen... Bitte wählen Sie aus, was mit bla bla geteilt werden soll. Genau. Und dann machst du eigentlich entweder den Screen... Was soll ich da? Also nur Microsoft Edge oder ein gesamter Bildschirm? Genau, dann am besten der gesamte Bildschirm, weil manchmal gibt's da Probleme, wenn du denn irgendwie das Bild, ähm, das Window wieder wechselst. So. Genau. Genau. Und dann... Äh, bla bla bla, bla bla Bildschirm trotzdem starten. Oh Gott. Nee, das wollen wir nicht. Ich glaub, ich muss das nochmal machen. Das passt schon, weil wenn du jetzt nämlich auf eine andere Website gehst, dann sieht das nicht mehr so schlimm aus. Okay, gut. Das ist ja lustig. Okay. Gut. Genau. Äh, und jetzt am besten den, äh, Link aus der Mail. Ansonsten kann ich dir das auch, äh, diktieren, was du eingeben musst. Ja. Ja, ja, sonst diktier's mir einfach. Ähm, okay. Dann versuchen wir's. Oder, oder sag mir irgendwie, weil, welche Mail war das? Es waren einige Mails. Äh, das war die vorletzte. Also die, genau. Ja, die vorletzte müsste das... was gewesen sein. Genau, die müsste.
+
+[00:07:41.160 - 00:07:41.440] SPRECHER_01
+Beispielzeugnisse.
+
+[00:07:43.360 - 00:07:45.340] SPRECHER_01
+Genau. Ach, hier ist noch ein Ding. Genau. Ja.
+
+[00:07:47.020 - 00:07:57.620] SPRECHER_01
+Genau. Ja, aus so einem Klinikrechners ist eigentlich voll verboten, dass man so was macht, aber, ähm, interessanterweise hat die IT das jetzt nicht, äh, geblockt, ne? Okay. Das ist gut zu wissen.
+
+[00:07:59.960 - 00:08:24.700] SPRECHER_01
+Ja, also, ich mein, so zum Beispiel Teams darf man nicht machen, das geht gar nicht. Mhm. Aber das hier funktioniert scheinbar, also, ne? BigBlueButton geht auch nicht. Oh. Aber gut. Ach so. Jetzt könnte es passieren, jetzt könnte es passieren, ach, dass hier, ähm, dass hier das Verbot quasi besteht. Ah, okay. Mhm. Ne, lass die Firewall mich wahrscheinlich nicht durch.
+
+[00:08:26.300 - 00:08:26.700] SPRECHER_01
+Ah.
+
+[00:08:28.840 - 00:08:32.280] SPRECHER_01
+Ah, ich dachte schon, die IT irgendwie hat gestudert, aber hat sie nicht.
+
+[00:08:34.540 - 00:08:54.660] SPRECHER_01
+Ähm, wenn, wenn man... Machen wir jetzt. Ja, wie, wie... Oder ihr macht das und ich sag, was ihr machen sollt. Oder so. Genau, genau, können wir auch so machen. Ähm, vielleicht, äh, wie, wie habt ihr das, das letzte Mal gemacht? Also, ich, ich gehe mal davon aus, dass, äh, du ja auch schon die Interviews mit den, ähm, mit den, mit der Gruppe davor gemacht hast. Mhm.
+
+[00:08:56.420 - 00:10:13.100] SPRECHER_01
+Ähm, also, als ich das mit, ähm, mit Florian gemacht hatte, ähm, das war am Institut und da konnte ich quasi auf seinem Rechner was machen. Das war ganz abgefahren. Das geht wahrscheinlich jetzt gerade nicht. Ich freue mich schon, dass das mit dem Bild funktioniert. Also, das ist schon... Ja, können wir mal machen, ihr macht das Programm auf und ich sag einfach, also, ich benutze euch quasi als rechte Hand und sag einfach einmal so und so machen. Und da muss ich sowieso sprechen, das ist für euch vielleicht sogar für euren Zweck ihr komfortabler. Das können wir gerne machen. Sind die anderen, äh, die müssen auch über denselben Klinik, also machen das wahrscheinlich auch über denselben Computer? Ja, die Charlotte ist auch, ähm, ja gut, die könnte auch ihren Privaten nutzen. Ich selber habe hier gerade keinen Privaten. Ähm, ja, also der Martin weiß ich nicht, wie es in Heidelberg ist, keine Ahnung. Ähm, und ja, also irgendwie Robert auf jeden Fall, also der, der hat das gleiche Problem. Okay, alles klar. Gut, dann wissen wir das für die zukünftigen Interviews auf jeden Fall. Ja, okay, dann teile ich mein Bild schon mal und dann sagst du einfach, was ich klicken soll am besten. Ja. Genau so. Und dann sind wir hier drin.
+
+[00:10:14.680 - 00:10:58.520] SPRECHER_01
+Genau so. Uh, ist das das Modell davor oder das, ähm, das draufgebaut ist? Äh, ich, wie meinst du das genau? Ähm, ist das jetzt quasi das Modell, das ihr entwickelt habt oder ist das der zweite Prototyp von Florian? Das ist das, was wir entwickelt haben. Okay, cool. Genau, äh, wir starten aber mal am besten von ganz vorne. Ähm, die erste Aufgabe, gut, habe ich jetzt ein bisschen vorweggenommen, äh, aber die erste Aufgabe wäre, dass man, äh, Zeugnisse quasi als PDF hochlädt. Genau, dann würde ich hier einmal irgendwie, ähm, also ich würde jetzt auf Analyse starten drücken. Obwohl, genau, dann würde ich jetzt meine Zeugnisse da reinschieben, bei Dateien hier ablegen.
+
+[00:11:00.860 - 00:11:10.000] SPRECHER_01
+Genau. Und dann würde ich hoffen, dass ich hier auf Analyse starten drücken kann. Noch ein bisschen ausgegraut, vielleicht muss ich es noch hochladen.
+
+[00:11:11.680 - 00:11:27.120] SPRECHER_01
+Ach, bitte ordnen Sie jedem Zeugnis die entsprechenden Klassen zu. Dann muss ich, gut, dann muss ich das erstmal machen. Dann würde ich jetzt irgendwie denken, hier 1, 2, 3 heißt Klasse 1, 2, 3, hoffe ich mal. Ich habe sie schon angeguckt, ich glaube, das passt so. Genau, und dann kann ich auch Analyse starten. Okay.
+
+[00:11:31.640 - 00:11:38.260] SPRECHER_01
+Genau. Dann bin ich mal gespannt. Ich habe schon gesehen, also irgendwie Nummer 3, irgendwie war ja so ein ziemlicher Streber.
+
+[00:11:43.600 - 00:11:49.600] SPRECHER_01
+Genau, das dauert jetzt kurz, dementsprechend, wir würden die Zeit überbringen.
+
+[00:11:51.120 - 00:12:23.740] SPRECHER_01
+Wenn man so bei manchen Apps wartet, da haben die manchmal so lustige Sachen, so wie Tiger, die laufen oder so. Ich schätze mal, sie irgendwie in der Marktforschung gemerkt haben, dass die Leute irgendwie sich nicht so ärgern, wenn sie irgendwie so einem doofen Tiger zugucken. Eigentlich ist die alle eine gute Idee. Kennst du das Kinospiel von Google, wenn man kein Internet hat? Ach stimmt, ja, das gibt es auch. Das können wir auch. Also ich meine, Analyse Zebra, irgendwie könnte man natürlich ein laufendes Zebra nehmen. Das ist eine gute Idee.
+
+[00:12:25.500 - 00:13:00.680] SPRECHER_01
+Ich habe noch eine Frage von meiner Seite aus, der Martin Schulte-Rüte. Du hast gesagt, dass er sich schon mal mit LLMs da ein bisschen ausprobiert hat. Was genau hat er da gemacht? Also hat er da irgendwie mit externen, also hat er da die Daten hochgeladen auf ein externes Modell? Er hat in A, hat er irgendwie so verschiedene Large Language Models. Ich weiß nicht, ich glaube, es waren vier Stück oder so ausprobiert. Und es gab dann irgendwie, welche, die funktionierten besser und welche funktionierten schlechter. Eigentlich wollte er seit zwei Jahren ein Paper dazu schreiben, aber irgendwie ist das noch nicht so weit gedient. Okay, okay. Na?
+
+[00:13:03.820 - 00:13:23.440] SPRECHER_01
+Also, aber ich glaube, also ich glaube, ihr macht es ein bisschen anders, ne? Also, ihr benutzt wirklich auch ein bisschen KI dazu und das liegt bei euch auf dem Server, ne? Ja, genau, genau. Also, das Modell, das wird auch über eine API aufgerufen. Weil wir haben natürlich leider nicht die Ressourcen dazu, das lokal laufen zu lassen.
+
+[00:13:25.140 - 00:13:27.840] SPRECHER_01
+Dementsprechend, genau, so regeln wir das Ganze über die Cloud.
+
+[00:13:30.420 - 00:14:03.620] SPRECHER_01
+Sind das Zeugnisse von einem Menschen oder, also für mich sah es aus wie von drei verschiedenen, aber... Das ist gut, dass du es anmerkst. Das ist nämlich eine Person, die man dann über mehrere Klassen oder halb Jahre hinweg beobachtet. Ach, sehr spannend. Sehr spannend. Weil es wirkte auf mich hier gerade, also wie irgendwie einmal ADHS, nochmal ADHS und dann noch der Klassenstrebe, wa? Okay, okay. Ne, gut, dann wissen wir das. Dann können wir das besser auf jeden Fall einbauen. Nö, also vielleicht hat er sich auch entwickelt oder hat ein Medikament gekriegt oder so.
+
+[00:14:06.280 - 00:14:32.160] SPRECHER_01
+Genau, was haben wir hier? Wir haben Verdacht, ADHS-Risiko. Dann haben wir hier Integrated Index, irgendwie 1,33. Ich weiß nicht, wir hatten ja so einen Score errechnet, ich weiß nicht, auswendig. Tenscore da auch versucht, Symptomscore irgendwie wirkt auf mich recht hoch. Und dann sagt er mir, durchschnittliche Modellsicherheit ist jetzt höher als eben gerade. Das heißt, irgendwie, ich habe das Gefühl, da ist sich so relativ sicher irgendwie, dass es irgendwie ADHS geben könnte.
+
+[00:14:35.160 - 00:15:09.740] SPRECHER_01
+Genau, wollen wir dann mal auf vollständiges Review gehen, damit wir mal sehen, was der mir hier so ausspuckt? Genau, also wir würden jetzt für jeden einzelnen Review-Modus einmal versuchen durchzugehen. Ja, okay. Genau, also wir würden mit schnellem Review anfangen. Genau. Also ich glaube, ich würde immer, also wenn er mir nicht 90% oder so ausspuckt, glaube ich, würde ich immer irgendwie ausführlich nochmal schauen, was da los ist. Okay. Genau, dann klick mal drauf.
+
+[00:15:14.480 - 00:15:16.640] SPRECHER_01
+Okay, prima, wenn einem, okay.
+
+[00:15:18.360 - 00:15:23.040] SPRECHER_01
+Genau. Dann würden wir mit priorisiertem Review weitermachen.
+
+[00:15:25.320 - 00:15:46.200] SPRECHER_01
+Sind wir schon fertig? Genau, das ist also quasi, der lädt hier den Report quasi schon runter. Okay, okay, okay, zeige ich mal. Kann man da runterscrollen noch? Da steht irgendwie, ach okay, spannend. So, was heißt denn das jetzt? Irgendwie, das heißt, die Symptome nehmen ab und die Kompetenzen nehmen irgendwie zu im Klassenverlauf.
+
+[00:15:48.080 - 00:15:53.580] SPRECHER_01
+Das heißt irgendwie so, ich würde mal sagen, wir hatten vielleicht ein größeres Problem, aber möglicherweise wird es besser.
+
+[00:15:55.880 - 00:16:20.680] SPRECHER_01
+Okay, okay, okay, das ist jetzt schon der zweite Modus oder ist immer noch der erste? Das ist der erste Modus, also das ist jetzt quasi der Report, den ihr bekommen würdet und genau, also quasi Quick Review würde in dem Fall bedeuten, halt ohne Überprüfung quasi.
+
+[00:16:23.180 - 00:16:24.820] SPRECHER_01
+Also ohne manuelle Überprüfung.
+
+[00:16:26.420 - 00:16:35.400] SPRECHER_01
+Ja, spannend. Ja, also mit den subklinischen Zornungen bin ich noch nicht so ganz einverstanden, aber ja, ansonsten nicht übel, also hat schon mal was gefunden.
+
+[00:16:39.400 - 00:16:40.500] SPRECHER_01
+Na, was haben wir hier?
+
+[00:16:42.640 - 00:16:51.700] SPRECHER_01
+Klasse 2, okay. Also, das ist, finde ich jetzt ganz schön, also dass man gerade so den Klassenverlauf hat, weil man hat dadurch halt jetzt so die Entwicklung.
+
+[00:16:54.080 - 00:16:56.840] SPRECHER_01
+Hier, ja, hm, okay.
+
+[00:16:58.480 - 00:18:01.800] SPRECHER_01
+Spannend, der macht es ein bisschen anders, als ich gedacht hätte. Das sind ja, zum Beispiel hier jetzt beim dritten Item, das sind ja zwei verschiedene, nee, eigentlich drei verschiedene Items. Wir haben einmal Konzentration, das ist irgendwie nach ICD-10, glaube ich, das, ich glaube, zweite Merkmal, dann Ausdauern ist, glaube ich, das vierte und Ablenkbarkeit war, habe ich vergessen, irgendein anderes war da hinten. Das sind ja eigentlich drei Items und der hat die jetzt zusammengenommen, hat gesagt, okay, irgendwie konzentriert und ausdauernd haben wir eigentlich eine Kompetenz, aber er lässt sich noch ablenken, deshalb sind wir bei einem subklinischen. Also, das hatten wir so beim Adidas Tebra nicht gemacht, da hätten wir jetzt dreimal quasi geratet und hätten gesagt, irgendwie einmal Kompetenz, nochmal Kompetenz und gut, mit der Ablenkbarkeit, manchmal hätten wir auch ein subklinisches Merkmal, denke ich mal, draus gemacht. Ist aber spannend, dass es so gelöst wurde, also scheinbar funktioniert es ja so auch, obwohl er war sich nicht so ganz sicher, ne, 47 Prozent? Genau, ja. Wahrscheinlich aus genau diesem Grund, ne, wahrscheinlich, weil er das jetzt nicht aufsplitten konnte. Okay, dann gucken wir uns Klasse 3 nochmal an.
+
+[00:18:03.900 - 00:18:06.020] SPRECHER_01
+Joa, sehr schön, haben wir unseren Klassenprimus.
+
+[00:18:10.020 - 00:18:20.840] SPRECHER_01
+Ja, also erkennt er auf jeden Fall gut, also bei dem vorherigen Modell, wenn ich das richtig im Kopf habe, hat er große Schwierigkeiten, so, ich sag mal, so Lehrerlob zu erkennen und das macht er ziemlich gut jetzt.
+
+[00:18:23.100 - 00:18:48.660] SPRECHER_01
+Okay, bin ich gespannt auf den nächsten Report. Genau, dann, das wäre jetzt quasi die priorisierte, ja, priorisierte Abarbeitung, also Review-Modus. Genau. Den würden wir jetzt einmal versuchen durchzumachen. Also, versuche einfach zu sagen, was du jetzt machen würdest, was du jetzt sehen würdest und dann, genau. Ja, ich würde mir jetzt das erste einmal angucken.
+
+[00:18:50.940 - 00:18:52.880] SPRECHER_01
+Aufgeschlossener und temperamentvoller Schüler.
+
+[00:18:55.680 - 00:19:06.220] SPRECHER_01
+Das spricht, ja, so für eine gewisse Impulsivität. Gut, das kann ja auch nur Temperament sein, aber ich würde, kann man das irgendwo zuordnen? Nee, einfach bestätigen, ne?
+
+[00:19:09.820 - 00:19:50.440] SPRECHER_01
+Genau. Ja, es ist ein bisschen schwierig. Also, Lehrer benutzen manchmal Worte, die man so im klinischen Kontext nicht verwendet. Und dann muss man das quasi so ein bisschen versuchen zuzuordnen, was meinte jetzt der Lehrer da. Temperamentvoll heißt ja in der Regel irgendwie, der geht irgendwie über Tisch und Bänke, das wäre dann Hyperaktivität. Oder es kann auch heißen, irgendwie ruft ständig rein. Das ist jetzt so ein bisschen schwierig, ne? Das ist eine Interpretationsfrage, deshalb hat das so eine Unschärfe. Aber in der Tat, zeichnen wir mal ändern. Ich würde es mir nochmal angucken. Genau. Ja, kann man so stehen lassen. Ist in Ordnung. Kann man so, kann man so, kann man so machen. Genau. Dann würde ich mir das nächste angucken. Oder, nee, bestätigen würde ich erstmal.
+
+[00:19:52.220 - 00:20:00.700] SPRECHER_01
+Genau. Das davor ist bestätigt, wenn man auf Speichern quasi drückt. Wenn man so bestätigen möchte, dann kann man auf Abbrechen drücken und dann.
+
+[00:20:02.220 - 00:20:13.720] SPRECHER_01
+Okay, gut. Dann würde ich mir das nächste angucken, wenn das bestätigt ist quasi. Arbeite ich in einem Bereich zu langsam. Es oft nur mit individueller Motivation und Zuwendung beim Aufgabenverständnis.
+
+[00:20:15.820 - 00:20:23.820] SPRECHER_01
+Okay, das ist glaube ich irgendwie Aufmerksamkeit irgendwie Kategorie 4 oder sowas. Würde ich mir nochmal genau angucken. Genau, auf Ändern.
+
+[00:20:25.440 - 00:20:33.560] SPRECHER_01
+Ja, das würde ich sagen, das ist überhaupt nicht leicht. Das ist ein großes Problem. Das ist klinisch. Genau. Würde ich dann speichern.
+
+[00:20:36.100 - 00:20:42.520] SPRECHER_01
+Genau. Arsch ist ja abgelenkt. Das ist auch klar klinisch. Und dann würde ich nochmal auf Ändern gehen. Einmal gucken.
+
+[00:20:44.160 - 00:20:47.780] SPRECHER_01
+Ja, definitiv. Also das passt. Mal speichern.
+
+[00:20:50.460 - 00:20:56.340] SPRECHER_01
+Fürs Bearbeiten veränderter Aufgabenformen und freier Planarbeit benötigt er auch individuelle Hilfe und Unterstützung.
+
+[00:20:58.480 - 00:21:13.880] SPRECHER_01
+Ja, das kann jetzt entweder sein, dass er den Stoff nicht kapiert hat. Oder es kann sein, dass er quasi nicht am Ball bleiben kann, weil er immer abgelenkt ist. Aber das jetzt klinisch zu raten, also gehe ich mit, also kann man bestätigen.
+
+[00:21:14.160 - 00:21:16.160] SPRECHER_UNBEKANNT
+Genau.
+
+[00:21:17.160 - 00:21:31.160] SPRECHER_01
+Dann arbeitet konzentriert und Ausdauern lässt sich jedoch manchmal von äußeren Reizen ablenken. Ja, das wäre Ablenkbarkeit. Irgendwie gut, wir haben manchmal drin, durch manchmal subklinisch irgendwie, ja, wäre ich einverstanden mit, kann man bestätigen.
+
+[00:21:34.120 - 00:21:39.460] SPRECHER_01
+Ja, sie zeigt Interesse am Lernstoff, benötige aber gelegentlich eine individuelle Aufforderung, um bei der Sache zu bleiben.
+
+[00:21:41.140 - 00:21:51.380] SPRECHER_01
+Das sind auch zwei Kategorien. Einmal Interesse, das ist quasi das Gegenteil von Vermeidung. Vermeidung ist aber auch eines der hinteren Symptome.
+
+[00:21:54.040 - 00:21:57.280] SPRECHER_01
+Benötigt aber gelegentlich eine individuelle Aufforderung, um bei der Sache zu bleiben.
+
+[00:21:59.180 - 00:22:22.180] SPRECHER_01
+Da sind wir wieder bei Ablenkbarkeit. Und gut, gelegentlich ist jetzt keine erhöhte Frequenz, also wäre ich jetzt auch bei subklinisch. Also kann man bestätigen. Okay. Gut. Super. Dann schauen wir uns die Ergebnisse einmal an. Genau. Was wir jetzt von dir möchten.
+
+[00:22:24.180 - 00:23:06.620] SPRECHER_01
+Das interpretieren? So ein bisschen. Also wir würden erst mal dich ein paar Fragen stellen. Und zwar zum Beispiel, wie hoch ist der Symptomscore? Also jetzt einfach, dass wir so ein bisschen die UX auch ein bisschen abdecken können. War das schon die erste Frage? Genau, das war die erste Frage, wie hoch der Symptomscore ist. Genau, der Symptomscore bin ich hier bei 4,33. Ist auffällig. Man sieht hier auch rechts diesen roten Balken. Der ist sehr hoch. Ich weiß jetzt gerade nicht, wo der Cut-Off ist. Da wäre natürlich so eine gewisse, irgendwie so eine Grenze oder so ganz gut. Ich weiß es nämlich nicht auswendig. Aber es sieht für mich so klar aus, dass wir irgendwie in der ersten Klasse auf jeden Fall ein Problem hatten. Okay. Dann wie hoch ist der Integrated Index?
+
+[00:23:11.040 - 00:23:12.800] SPRECHER_01
+Der liegt bei 1,66.
+
+[00:23:16.080 - 00:23:22.400] SPRECHER_01
+Was mich gerade so ein bisschen irritiert. Ich meine, wir müssen ja in der ersten Klasse auch irgendwelche Kompetenzen gehabt haben.
+
+[00:23:24.480 - 00:23:26.120] SPRECHER_01
+Aber gut, wir machen erst mal weiter.
+
+[00:23:27.900 - 00:23:42.920] SPRECHER_01
+Und dann, wie hoch ist der Symptomskompetenzscore? Hier steht 2,67. Und grün wird es ab Klasse 2. Gut, also das ist auch spannend. Ich meine, wahrscheinlich ist das der Integrated Index, der hier abgebildet ist, rechts in den Balken.
+
+[00:23:46.060 - 00:23:53.700] SPRECHER_01
+Und ob der quasi im roten oder grünen Bereich liegt. Also das wäre natürlich, das wäre ja total klug, weil auf der Grundlage können wir viel besser arbeiten.
+
+[00:23:55.740 - 00:24:02.060] SPRECHER_01
+Okay. Sehr schön, okay. Dann, wie hoch ist die Modellsicherheit und worauf bezieht sich dieser Wert?
+
+[00:24:04.660 - 00:24:58.740] SPRECHER_01
+Ja, Modellsicherheit steht ja 77%. Ich gehe davon aus irgendwie, dass das so die Wahrscheinlichkeit ist, mit der sich das Modell irgendwie sicher ist. Das ist aber wahrscheinlich sprachlich noch so einige Unschärfen gab, weshalb er fairerweise, sage ich mal, 77% angibt. Man muss aber ehrlicherweise sagen, dass ganz viele Diagnostikmittel im Bereich ADHS, die erreichen häufig halt Punkt 7 so als Sicherheit. Nicht mehr. Also, und deshalb ist das nicht übel. Damit kann man auf jeden Fall arbeiten. Also ich fände es schön, wenn man das noch ein bisschen schärfen könnte und ihm das vielleicht noch ein bisschen besser beibringen könnte. Aber das ist eigentlich, also für ADHS jetzt mal kein schlechter Wert. Dann, welcher Verdacht wird angezeigt? Ja, hier steht irgendwie, dass es ein ADHS-Risiko gibt.
+
+[00:25:00.980 - 00:25:10.760] SPRECHER_01
+Okay, dann, wie oft wurde planlose Aufgabenorganisation erwähnt? Also, in wie vielen der drei Zeugnisse wurde das erwähnt?
+
+[00:25:13.640 - 00:25:23.500] SPRECHER_01
+Dann würde ich jetzt mal einmal auf, vielleicht einmal, damit ich es kapiere, vielleicht einmal hier links, bei einem Reiter, hier ist ja Übersicht, würde ich vielleicht einmal auf Statistiken gehen.
+
+[00:25:26.080 - 00:25:30.460] SPRECHER_01
+Und dann einmal gucken, was hier ist. Genau.
+
+[00:25:35.020 - 00:25:49.380] SPRECHER_01
+Ja, wie häufig. Sieht für mich aus wie irgendwie, keine Ahnung, anderthalb Mal. Ich würde einmal, trotzdem, um es einmal komplett zu sehen, einmal auf Kompetenzen nochmal klicken, weil mich das gerade einfach interessiert. Tut mir leid, meine Ablenkbarkeit. Alles gut. Sehr spannend. Gehen wir nochmal auf Symptome.
+
+[00:25:52.240 - 00:26:13.060] SPRECHER_01
+Ah, sehr spannend. Ich könnte mir aber vorstellen, dass wir bei Details vielleicht nochmal irgendwie was anderes sehen. Vielleicht könnten wir links nochmal da drauf klicken. Ah, okay, da sind wir hier drin. Okay, okay. Ach, und er hat auch nicht alles gefunden, was man noch hätte finden können. Damit kann man das Modell vielleicht nochmal ein bisschen besser hinkriegen. Okay, aber ich hatte gerade eine Frage zu beantworten. Dann gehen wir nochmal auf Statistiken.
+
+[00:26:16.520 - 00:26:30.300] SPRECHER_01
+Genau, also planlose Aufgabenorganisationen haben wir hier unten. Da haben wir hier dieses, wie nennt man das, dieses Spinnennetzmodell. Gibt es da für einen Namen? Ja, ich glaube Spinnennetzdiagramm heißt das sogar. Echt? Das habe ich gerade ausgedacht. Cool.
+
+[00:26:32.300 - 00:26:34.340] SPRECHER_01
+Planlose Aufgabenorganisationen irgendwie.
+
+[00:26:36.860 - 00:26:42.540] SPRECHER_01
+Eine Nennung in verschiedenen Berichten. Ich gehe davon aus, dass er da nur eine gefunden hat.
+
+[00:26:44.380 - 00:26:51.340] SPRECHER_01
+Okay, dann. Wie oft wurde Aufmerksamkeit erwähnt in wie vielen Dokumenten? Da würde ich jetzt einmal auf Kompetenzen gehen.
+
+[00:26:56.160 - 00:27:08.460] SPRECHER_01
+Aufmerksamkeit würde ich jetzt einmal mit dem Cursor drüber gehen. Und da finden wir zwei Nennungen. Alles klar. Und dann sind die Symptome über die Zeit besser geworden. Das heißt, hat sich der Symptomscore verringert?
+
+[00:27:11.860 - 00:27:16.800] SPRECHER_01
+Dann würde ich, ah, boah, cool. Würde ich auf Entwicklungsverlauf einmal gehen. Hier in der Mitte.
+
+[00:27:19.060 - 00:27:36.440] SPRECHER_01
+Genau. Ach, das ist ja cool. Also sowas ist ziemlich heiß. Ich meine, ich bin von Grundausbildung jetzt Pädagogin, aber auch gerade die Psychologen, die stehen total auf sowas. Das ist total super. Genau, also Symptome irgendwie haben abgenommen und Kompetenzen haben zugenommen. Das ist natürlich ein ganz schöner Verlauf, warum auch immer.
+
+[00:27:38.600 - 00:27:51.860] SPRECHER_01
+Und dann, weil ich neugierig bin, ich würde nochmal auf Kategorieverlauf klicken wollen. Da werden jetzt auch gleich die nächsten Fragen zu bekommen. Ah ja, okay, dann frag mal schnell. Dann wie hoch war der Symptomscore für Impulsivität in der zweiten Klasse?
+
+[00:27:56.680 - 00:28:00.160] SPRECHER_01
+Für Impulsivität, dann würde ich mal runterscrollen. Da kommt bestimmt noch was.
+
+[00:28:02.000 - 00:28:07.340] SPRECHER_01
+Noch weiter, ja, da, genau. Joa, ich würde mal sagen, Impulsivität haben wir nichts gefunden.
+
+[00:28:09.680 - 00:28:13.740] SPRECHER_01
+Genau, dann wie hoch war der Symptomscore für Ablenkung in der dritten Klasse?
+
+[00:28:15.680 - 00:28:17.760] SPRECHER_01
+Dann würde ich nach oben scrollen.
+
+[00:28:19.440 - 00:28:30.640] SPRECHER_01
+Das ist jetzt allerdings schwierig zu sehen, weil das ist ja jetzt einmal so eine aufsummierte Geschichte. Vielleicht würde ich eher...
+
+[00:28:32.640 - 00:28:39.260] SPRECHER_01
+Nochmal die Frage. Entschuldigung, ich habe gerade... Wie hoch war der Symptomscore für Ablenkung in der dritten Klasse?
+
+[00:28:42.120 - 00:28:44.440] SPRECHER_01
+Symptomscore für Ablenkung.
+
+[00:28:47.140 - 00:28:52.860] SPRECHER_01
+Symptomscore für Ablenkung. Dann gehen wir vielleicht nochmal auf Entwicklungsverlauf. Vielleicht finde ich da was.
+
+[00:28:56.140 - 00:29:13.420] SPRECHER_01
+Nee, ich glaube da... Nee, vielleicht auf Details. Oder doch, ihr scrollt nochmal runter, falls ich was übersehen habe, aber ich glaube nicht. Nee, kommt nichts. Aber wir gehen nochmal auf Details. In Statistiken sind wir richtig. Also das kann ich schon mal vorwegnehmen. Das ist mal richtig. Okay, dann gehen wir nochmal auf Übersicht.
+
+[00:29:18.220 - 00:29:19.980] SPRECHER_01
+So, Ablenkbarkeit.
+
+[00:29:21.920 - 00:29:26.660] SPRECHER_01
+Also wir hätten jetzt hier Ablenkung und da finde ich jetzt gar nichts, wenn ich jetzt im Cursor rübergehen würde, ne?
+
+[00:29:28.460 - 00:30:06.980] SPRECHER_01
+Ach, in der dritten Klasse. Ja, wir brauchen die dritte. Also ich könnte... Ja, ich könnte mir durch den Integrated Index jetzt erschließen, irgendwie, weil ich... Nee, könnte ich nicht. Also ich kann es mal auflösen, weil... Also es ist nicht schlimm, dann wissen wir, dass wir das verbessern müssen in der UI. Also man kann hier quasi nochmal raufklicken. Das geht auch nur bei dem ersten. Und dann hat man hier nochmal nochmal eine detailliertere Übersicht. Wow. Ja, ich glaube, dieser Button braucht einen Namen. Okay. Dann machen wir das einfach so und dann kann man hier quasi sehen, die Ablenkung, wie sie halt in der dritten Klasse dann halt einen Wert von Null hat. Ja, cool.
+
+[00:30:08.820 - 00:30:21.340] SPRECHER_01
+Ja, ich glaube, der hat ein Medikament gekriegt, wenn es wirklich einer ist. Also... Wahnsinn. Wahnsinn. Sehr schön. Okay, dann... Welche Passagen im Zeugnis sind irrelevant oder zeigen Kompetenz?
+
+[00:30:26.540 - 00:30:29.600] SPRECHER_01
+Welche Passagen sind irrelevant oder zeigen Kompetenzen?
+
+[00:30:31.320 - 00:30:37.460] SPRECHER_01
+Ich glaube, da möchte ich auf Details gehen und mir nochmal so das Zeugnis nochmal angucken. Oder? Ja.
+
+[00:30:41.040 - 00:31:12.920] SPRECHER_01
+Genau. Und jetzt könnte ich das, glaube ich, zusortieren nochmal, ne? Genau. Sollte... Genau, wir werden erstmal nur wissen, um herauszubekommen, ob man das sehen kann, welche Passagen im Zeugnis generell als irrelevant oder als Kompetenz abgestempelt wurden. Also irrelevant ist sicherlich das, was einfach mal gar nicht markiert ist. Kompetenz ist alles, was grün ist. Okay, alles klar. Gut, dann sieht man das schon mal. Das ist gut. Und jetzt wollen wir überarbeite eine Kategorie, einen Subtyp und einen Schweregrad einer Textpassage.
+
+[00:31:14.940 - 00:31:15.420] SPRECHER_01
+Okay.
+
+[00:31:19.260 - 00:31:37.100] SPRECHER_01
+Ich finde ganz spannend, dass der gar nicht alles gefunden hat, ne? Also ich glaube, wenn man das mal optimieren könnte, glaube ich, also dann... Also ich glaube, dann können wir das Modell noch echt ein bisschen höher kriegen. Was würdest du zum Beispiel markieren? Zum Beispiel schwankende Aufmerksamkeit.
+
+[00:31:42.680 - 00:31:52.600] SPRECHER_01
+Wäre Aufmerksamkeit irgendwie Kategorie 2. Ich glaube, ich würde es einfach mal versuchen zu markieren und dann gucken, ob ich mit linker, rechter Maustaste was machen kann oder ansonsten würde ich oben irgendwie rumklicken.
+
+[00:31:55.480 - 00:32:07.720] SPRECHER_01
+Wo würdest du klicken? Oder ich würde gucken, ob ich das in den Text runterziehen kann, hier diese einzelnen Teile. Nee, das geht auch nicht. Das geht nicht. Okay. Wie mache ich das denn dann?
+
+[00:32:09.520 - 00:32:41.000] SPRECHER_01
+Oder ich würde es erst mal markieren? Ich kann das schon mal vorwegnehmen, da hast du eine kleine Schwäche von unserem Prototyp noch aufgedeckt gerade, weil wenn das hat, wird es zum Beispiel gar keine Zuordnung bekommen, also weder als irrelevant noch als irgendwas. und dementsprechend kann man das leider gerade gar nicht zuordnen. Aber das ist gut, dass du das ansprichst, weil dann können wir das noch einbauen. Genau, weil ich meine, also einmal hier so Info ans Modell, also schwankende Aufmerksamkeit, kurze Konzentrationsphasen, das ist ja sowas von klinisch.
+
+[00:32:43.860 - 00:33:18.160] SPRECHER_01
+Genau. Dann gucke ich mal, ob er noch irgendwas nicht gefunden hat. Ja, also so kann man damit, glaube ich, leben. Fein. Sollte sich an vereinbarte Regeln halten, gut, das kann natürlich sein, dass er einerseits sich irgendwie, dass er keinen Bock hat, sich an Regeln zu halten, aber es kann auch einfach sein, dass er impulsiv will. Ich meine, was sind denn Regeln in der Klasse? Irgendwie, wir melden uns beispielsweise, wir bleiben auf unserem Stuhl sitzen, irgendwie solche Sachen und das ist schon viel, was sich auch auf ADHS bezieht. Also häufig ist es Impulsivität, wenn sich die Kinder nicht an Regeln halten. Aber gut, ich hatte gerade eine andere Aufgabe.
+
+[00:33:19.720 - 00:33:31.160] SPRECHER_01
+Genau, die Aufgabe war, überarbeite eine Kategorie, ein Subtyp und ein Schweregrad einer Textpassage. Na gut, dann machen wir das mal. Dann würde ich mal irgendwie hier das Orange nehmen.
+
+[00:33:33.040 - 00:33:35.060] SPRECHER_01
+Aufgeschlossener, temperamentvoller Schüler.
+
+[00:33:39.480 - 00:34:17.860] SPRECHER_01
+Ich meine, dass er aufgeschlossen ist und spricht dafür, dass das zumindest so in der Interaktion irgendwie alles ganz normal läuft. Das spricht einmal gegen Autismus, das ist fein. Aber temperamentvoll finde ich spannend und da hatten wir Hyperaktivität. Man könnte jetzt genauso gut Impulsivität daraus machen. Also ich würde das jetzt einfach mal markieren, einfach mal so draufklicken und dann würde ich mal gucken, was passiert und dann würde ich mal einfach da oben vielleicht mal auf, weiß nicht, würde ich mal gucken, ob man auf Klinisch drücken kann oben. Kann man das? Ne, kann man nicht. Dann würde ich gucken, ob ich hier rechts in den Details vielleicht was machen kann.
+
+[00:34:19.520 - 00:34:23.540] SPRECHER_01
+Ach nee, da steht, ah, bearbeiten. Dann würde ich erst mal auf bearbeiten unten klicken.
+
+[00:34:25.720 - 00:34:38.740] SPRECHER_01
+Okay. Und dann würde ich mal sagen, das ist jetzt irgendwie, jetzt ist es mal Hyperaktivität, jetzt ist es mal Impulsivität. Würde ich draufklicken, genau, und würde sagen, das ist meinetwegen sogar Klinisch.
+
+[00:34:41.140 - 00:34:45.740] SPRECHER_01
+Genau. Und dann würde ich auf Speichern klicken. Super. Okay. Sehr schön.
+
+[00:34:47.940 - 00:34:59.840] SPRECHER_01
+Dann noch als Letztes, versuche eine Aussage im Ergebnis oder Report bis zur zugrunde liegenden Zeugnispassage zurückzuverfolgen.
+
+[00:35:01.920 - 00:35:12.820] SPRECHER_01
+Okay, das heißt, ja, nee, sorry. Brauche ich jetzt erst mal einen Export? Ich glaube, ich brauche jetzt erst mal einen Export. Nee, Export ist wahrscheinlich statisch und ist wahrscheinlich am Ende. Das brauche ich wahrscheinlich nicht.
+
+[00:35:14.560 - 00:35:22.800] SPRECHER_01
+Also, ich soll es quasi zurückverfolgen. Nee, nochmal. Also, ich soll nochmal die Frage, bitte.
+
+[00:35:24.440 - 00:35:50.620] SPRECHER_01
+Versuche, eine Aussage im Ergebnis oder Report bis zur zugrunde liegenden Zeugnispassage zurückzuverfolgen. Das ist die Frage, was der Report ist. Ich glaube, Report ist bei euch immer so das Endergebnis quasi, wo alles zusammengefasst wird. Das habe ich aber noch gar nicht gesehen.
+
+[00:35:57.540 - 00:36:04.060] SPRECHER_01
+Sie fragen, ob das jetzt der Report ist, ob das das Endergebnis ist. Wahrscheinlich nicht. Magst du mal hochscrollen?
+
+[00:36:11.020 - 00:36:48.980] SPRECHER_01
+Genau, also Export bringt wahrscheinlich nichts. Sie kriegen wahrscheinlich einen statischen Text ausgedruckt, schätze ich. So für die Akte oder so. Ja, wir versuchen von einem finalen Ergebnis, also quasi das finale Ergebnis, also wie du schon meintest, man kriegt einen statischen Report, versuchen wir jetzt irgendetwas, das kannst du dir gerne aussuchen, hier raus zurückzuverfolgen zu gewissen Textpassagen. Ah, okay, okay, okay, gut, dann habe ich es falsch verstanden. Ich bin so ein sehr visueller Typ. Also Fragen, die man so stellt.
+
+[00:36:51.200 - 00:37:02.320] SPRECHER_01
+Okay, also was haben wir denn hier? Wir haben ja einmal einen Integrated Index, einen Symptomscore, einen Kompetenzscore, dann haben wir hier eine schöne Grafik, Symptom- und Kompetenzverlauf.
+
+[00:37:06.360 - 00:37:34.460] SPRECHER_01
+Genau, ja, wir könnten mal gucken, ich meine, wir haben ja nicht so viel angegeben, oder kommt da noch, was kann man noch runterscrollen? Ah, ja, ganz viel. Ach, sehr spannend, genau, das hatten wir schon mal gesehen. Dann gucken wir nochmal, was wir hier noch haben, irgendwie, das war, glaube ich, erste Klasse, oder? Ja, genau, zweite Klasse und dann müsste hier jetzt die dritte Klasse kommen, dann können wir uns jetzt eins von diesen Kompetenzen irgendwie überlegen.
+
+[00:37:36.360 - 00:38:02.600] SPRECHER_01
+Ja, das ist gemein, also wenn man mit, das war auch das Problem, das wir hatten, man hat hier beim zweiten zum Beispiel, hat man einen Satz und man hat eigentlich drei Marker da drin. Und er hat total recht, alles Kompetenzen und irgendwie Kompetenz 95 Prozent, irgendwie weiß nicht, wie er es errechnet hat, bin ich aber auch dafür.
+
+[00:38:04.660 - 00:38:09.240] SPRECHER_01
+Aber eigentlich sind das drei Kategorien, also aufgrund von drei Schlagwörtern.
+
+[00:38:11.620 - 00:38:25.520] SPRECHER_01
+Können wir im Anschluss nochmal drüber reden, wie wir versucht haben, das zu lösen. Sehr gerne. Aber gut, dann haben wir erstmal hier dieses, zeigt eine hohe Konzentrationsfähigkeit arbeitet zielstrebig und ausdauernd. Dann müsste ich quasi wieder jetzt zurückgehen.
+
+[00:38:30.520 - 00:38:54.140] SPRECHER_01
+Genau, und dann würde ich in Klasse drei springen. Das kann ich hier links. Und dann habe ich hier den Satz hier vorne in der Mitte. Hier, Name zeigt eine hohe Konzentrationsfähigkeit und arbeitet zielstrebig und ausdauernd. Genau. Genau, sehr schön. Okay, gut. Dann wollen wir noch, dass du dir alle bisherigen Analysen anzeigen lässt.
+
+[00:38:59.840 - 00:39:07.280] SPRECHER_01
+Also entweder über Export oder ich gehe über frühere Analysen daran. Hier unten links ist so ein Reiter, da steht frühere Analysen.
+
+[00:39:09.400 - 00:39:17.960] SPRECHER_01
+Genau, da kann ich wahrscheinlich einmal alles öffnen, was irgendwie schon mal gelaufen ist. Genau, ja. Also fast.
+
+[00:39:20.420 - 00:39:34.180] SPRECHER_01
+Also doch nicht? Also ja, doch, es funktioniert gerade nur nicht. Das ist der, also es ist wichtig, was du weintest, aber es funktioniert einfach gerade nur nicht. Deswegen. Okay, gut. Genau. Und dann starte eine neue Analyse.
+
+[00:39:38.020 - 00:39:41.960] SPRECHER_01
+Da war irgendwo so ein Button, neue Analyse starten, glaube ich.
+
+[00:39:44.840 - 00:39:45.860] SPRECHER_01
+Gehen wir nochmal nach oben?
+
+[00:39:50.420 - 00:39:51.520] SPRECHER_01
+Dann gehen wir nochmal auf.
+
+[00:39:53.720 - 00:39:55.280] SPRECHER_01
+Ach genau, hier unten, neue Upload.
+
+[00:39:57.060 - 00:40:10.900] SPRECHER_01
+Kann man da? Genau, ich weiß jetzt nicht, ob man in der alten jetzt drin ist, einfach was hinzufügt oder ob das jetzt neu ist. Keine Ahnung. Okay. Aber es sieht mir schon aus, als wäre da noch nichts drin. Okay, das ist gut zu wissen. Ja, aber ja, das wäre jetzt eine neue Analyse quasi.
+
+[00:40:14.900 - 00:41:09.360] SPRECHER_01
+Genau, okay. Super, dann wäre das auch schon quasi unsere Think-Aloud-Session. Dann würden wir jetzt noch einen Topf. Ich war nur so bei den Chefs zu glauben, dieser Prozess dauert drei Minuten. Weil die Frage war, ob das ganze Geld generieren kann. Das ganze Geld kann ja nur Geld generieren. Zum Beispiel bei Privatpatienten rechnet man im Minutentakt quasi ab. Und dann meinte dann irgendwie hier, Robert meinte dann, naja, also drei Minuten kannst du ja nicht wirklich abrechnen. Also das dauert nicht drei Minuten, um das mal festzuhalten. Das ist nur so ein bisschen angeleitet, sage ich mal, für Leute, denen die Pencil-Version vielleicht auch ein bisschen zu anstrengend ist. Also das heißt, ihr braucht drei Minuten, also laut. Nein, ich meine, Alexander und auch Robert haben das noch nie verwendet, glaube ich. So wirkt es auf mich. Und als sie so darüber gesprochen haben, meinten die so, naja, so drei Minuten dauert das Ganze. Okay. Das glaube ich nicht.
+
+[00:41:10.980 - 00:41:24.680] SPRECHER_01
+Also ich glaube, wenn man sich ernsthaft beschäftigt mit diesen Zeugnissen und irgendwie auch sich ein Verlauf anguckt und vielleicht nochmal was korrigiert oder so. Ich glaube schon, dass man irgendwie eine Viertelstunde, vielleicht auch 20 Minuten darüber hängen kann. Ja, das kommt hin, ja.
+
+[00:41:27.140 - 00:42:10.900] SPRECHER_01
+Okay. Wir würden jetzt nochmal ein paar Fragen, sind ein paar viele Fragen, also falls irgendwann das Kind nicht mehr mitmachen muss. Genau. Die erste Frage wäre eine persistente Speicherung. Wir waren uns nicht ganz sicher, wie ihr die Reports am Ende dann speichern möchtet. Deswegen haben wir jetzt einmal die Frage, speichert ihr die quasi irgendwo bei euch im System oder wollt ihr, dass man auch in dem Tool die dauerhaft quasi gespeichert hat? Weil das ist zurzeit nämlich noch nicht drin. Ja, ich glaube, dass es sich irgendwie so um klinische Daten handelt. Und ich meine, hier ist das Ganze ja alles anonymisiert, aber so normalerweise ist es das ja nicht. Aber gut, vielleicht kann man das auch noch irgendwie rausrechnen.
+
+[00:42:14.340 - 00:43:57.400] SPRECHER_01
+Ich weiß nicht, also bei Huggräfer zum Beispiel hat man so ein Report, den man dann als PDF kriegt und den man dann in Akte speichert. Und der wird dann irgendwie eigentlich dauerhaft gespeichert, aber also, sag ich mal, unsere Testleitung löscht das alle ein, zwei Wochen. Ja, also, also ich bin jemand, der Dinge auch gerne mal irgendwo falsch abspeichert oder so. Ich persönlich freue mich, wenn das dauerhaft gespeichert wird. Ich weiß noch nicht, wie datenschutzkompatibel das ist. Okay. Ob man das nicht, ob man irgendwie löschen muss oder so. Okay, okay. Das ist eine gute Anmerkung. Genau, dann die nächste Frage wäre Bike Upload. Das bedeutet also, was wir jetzt gemacht haben, ist, wir können mehrere Zeugnisse für eine Person hochladen. Die Frage wäre jetzt, ob ihr auch das wollt, dass man mehrere Zeugnisse für mehrere Personen hochladen kann. Dass ich also quasi alle, also diesen ganzen Upload-Prozess quasi für zum Beispiel zehn Leute mit jeweils fünf Zeugnissen machen kann oder ob ihr das nicht wollt. Nee, das macht ja keinen Sinn. Also eine Diagnose macht man ja für einen Menschen und nicht für eine Schulklasse. Also das wäre auch spannend, also wenn man jetzt die Zeugnisse einer Schulklasse irgendwie uploadet. Aber das wäre eher so die differenzialdiagnostische Frage irgendwie, ob die Lehrkraft es nicht drauf hat. Aber ich weiß nicht, ich glaube, da macht kein Lehrer mit. Okay, alles klar. Ja. Genau, dann wäre noch, war klar, worin sich der Quick-Review-Modus prioritized und Full-Review-Modus unterscheiden? Und für welche Fälle würdest du welchen Modus verwenden?
+
+[00:44:02.040 - 00:46:06.500] SPRECHER_01
+Ja, ich glaube, in diesem, wie hieß das, Full-Modus, konnte ich Dinge verändern. Und ich glaube, mir wurde alles angezeigt. Und in dem Priorisierten war das irgendwie nicht so. Ich glaube, da, ich weiß schon gar nicht mehr, wurde mir auf jeden Fall weniger angezeigt. Und ich glaube, ich konnte es auch nicht verändern. Ich glaube, da hat er mich nicht gefragt, ob ich nochmal irgendwie direkt reingucken möchte. Da hatte ich einfach den Report, meine ich. Also, es baut auf jeden Fall aufeinander auf. Und ich würde immer, also mir wäre es ja wichtig, dass ich eine gewisse Vorhersage habe, die irgendwie hinkommt. Und deshalb, also wenn ich unter 90 Prozent bin mit der Sicherheit des Modells, dann würde ich immer in den besten Modus gehen. Also in den, wo ich am meisten nochmal gucken kann. Okay, okay, das ist gut zu wissen. Genau, dann sollten die Clinicians den Modus selber wählen. Oder wollt ihr, dass man quasi anhand der Modellunsicherheit, dass wir eine Empfehlung geben, welcher Modus jetzt am besten wäre? Oder wollt ihr sogar, dass man den Modus vorgesetzt bekommt anhand der Modellsicherheit? Zum Beispiel, wenn du jetzt sagst, wenn die Modellsicherheit 90 Prozent beträgt, dann brauche ich den Full-Review-Modus nicht, sondern nehme immer den Prioritize- oder Quick-Review-Modus. Also ich finde es ganz gut, wenn man das selber überlegen kann, weil die Kliniker sind auch verschieden erfahren, auch wenn es darum geht, sich Zeugnisse anzugucken. Es kann sein, dass man ganz schnell mal ein Ergebnis haben möchte und dann kann man irgendwie einfach ganz links klicken und dann kriegt man was. Und dann gibt es jemanden irgendwie oder vielleicht auch ein komplizierter Diagnose-Prozess oder man muss nochmal überlegen, diese Rechtschreibstörung oder was weiß ich was. Und dann fände ich es ganz gut, wenn man nochmal im Detail ein Zeugnis reingehen kann. Das sind ja manchmal unterschiedliche klinische Fragestellungen. Manchmal ist es nur die Sozialdiagnostik, überlegst du ADHS, ja, nein, und da reicht was Kurzes. Und manchmal ist es so, dass du wirklich dann, ja, wirklich ins Detail gehen musst.
+
+[00:46:09.000 - 00:46:35.060] SPRECHER_01
+Oder wo halt die Eltern vielleicht auch nochmal kritisch sind oder so und gar nicht so schlecht ist, wenn man vielleicht auch mit Eltern gemeinsam irgendwie so nochmal gucken kann. Okay. Also das heißt, du möchtest immer, dass der Klinischen das selber wählen kann? Es gibt nämlich auch welche, die sonst sagen, boah, nee, also das ist mir jetzt echt hier zu ungenau oder so. Und dann hätte man ja im dritten Modus die Möglichkeit, sich das selber zusammenzubauen.
+
+[00:46:37.260 - 00:46:48.240] SPRECHER_01
+Genau. Also das heißt, du möchtest... Ja, sorry, nee. Alles wort Kritik vor.
+
+[00:46:51.000 - 00:47:17.500] SPRECHER_01
+Weil ich meine, kein Modell passt 100% auch zu einem Kliniker. Und wenn du die Möglichkeit hast, ein Modus zu wählen, dann ist die Möglichkeit der Unzufriedenheit recht gering. Okay, okay. Das heißt also, die sollten das selber wählen. Möchtest du, dass wir quasi eine Empfehlung geben anhand der Modellunsicherheit, zum Beispiel wenn sie 90% beträgt, dass man sagt, okay, wir empfehlen den Prioritize zum Beispiel anstatt dem Full Review Modus?
+
+[00:47:21.080 - 00:47:34.700] SPRECHER_01
+Ja, könnte man überlegen. Ja, könnte man überlegen. Also nicht jeder freut sich so über die freie Wahl so sehr wie ich. Also könnte man überlegen, wenn der einen so ein bisschen guidet durch das System.
+
+[00:47:36.660 - 00:47:56.220] SPRECHER_01
+Dann hat der Priorisierte Review Modus tatsächlich die Stellen hervorgehoben, die du zuerst oder besonders gründlich geprüft werden sollten und wurden auch relevante Stellen nicht ausreichend priorisiert.
+
+[00:47:58.220 - 00:48:19.680] SPRECHER_01
+Ja, also ich fand das, also ich fand der gesamte vordere Text, also bei den Zeugnissen quasi, also der hätte ausgewertet werden können. Mich erstaunt manchmal, wie so intelligente Systeme das wirklich nicht erkennen. Aber da müssen die halt wahrscheinlich noch ein bisschen besser angelernt werden.
+
+[00:48:21.260 - 00:48:53.200] SPRECHER_01
+Okay. Da haben wir übrigens aber auch Vorarbeiten gemacht. Also eine Excel-Tabelle in einem anderen Reiter, das kann ich euch gerne nochmal zeigen. Da haben wir genau diese Textstellen ausgesucht, mit denen er genau das rausfinden kann. Hm, okay. Also auch in den Rodern, das kann ich euch gerne mal zeigen. Ja, das wäre super. Gerne. Dann reicht eine Modellunsicherheit für die gesamte Analyse oder benötigt ihr Unsicherheitswerte zum Beispiel pro Dokument oder pro Kategorie oder sogar pro Textpassage, wenn noch mal?
+
+[00:48:57.200 - 00:49:47.680] SPRECHER_01
+Also ich persönlich finde das ganz gut. Also ich persönlich finde das ganz gut, also auch pro Textpassage pro Dokument zu sehen, wie sicher oder unsicher er sich ist. Also das passt auch ganz gut zu einem Klinikerhirn. Also man selber ist sich ja auch nicht bei allem immer irgendwie so sicher. Und wenn man das so mit seinem eigenen Bauchgefühl nochmal abgleicht, irgendwie ist das, also ich persönlich finde das ganz gut. Aber ich weiß nicht, ob es so unüberfällig wird, wenn man überall halt so Prozentangaben hat. Aber ich glaube, das System hatte das, ne? Weil ich fand, da waren sehr viele Prozentangaben. Also ich fand das gut. Okay, alles klar. Dann, welche Fehler dürfen im Quick Review oder im Prioritized Review keinesfalls ungeprüft bleiben? Beispielsweise übersehende Symptome oder falsche Evidenzzuordnungen, Doppelzählungen oder falsche Schweregrade?
+
+[00:49:50.040 - 00:50:14.700] SPRECHER_01
+Ja, also wenn das System jetzt Symptome nicht erkennt, fände ich das auf jeden Fall nicht so gut. Wenn es sie falsch zuordnet, ja, Herrgott, also das würde sich auf den Gesamtscore nicht auswirken. Da könnte er meinetwegen unscharf sein. Also fände ich jetzt so ein bisschen doof, aber das könnte ich auf jeden Fall verschmerzen.
+
+[00:50:17.780 - 00:50:21.640] SPRECHER_01
+Was ich übrigens sehr gut gelungen finde, sind diese ganzen schönen Grafiken dazu.
+
+[00:50:25.340 - 00:50:27.040] SPRECHER_01
+Okay, sehr froh, das ist ganz schön.
+
+[00:50:28.640 - 00:50:39.460] SPRECHER_01
+Dann, welcher Modus bietet das beste Verhältnis zwischen Zeitaufwand und ausreichender Prüfqualität? Und wie viel Zeit wäre für einen typischen Fall maximal vertretbar?
+
+[00:50:42.080 - 00:51:20.280] SPRECHER_01
+Ja, es kommt so ein bisschen auf die Fragestellung an. Ich meine, ich bin jetzt Nummer eine, die sich sehr viel mit Zeugnissen beschäftigt hat, jetzt seit zehn Jahren irgendwie sehr intensiv und die sich sehr darüber freut, irgendwie hier bunt markierte Zeugnisse zu sehen. Und ich finde jetzt diesen Prioris... Wie hieß er? Nee, das war der letzte, ne? Es gab den Full-Review-Modus, den priorisierten und den schnellen. Genau, Full-Review. Also ich finde, ich würde da immer reingucken, weil ich finde das einfach heiß. Aber ich kann mir vorstellen, dass jetzt ein Kollege, der maximal 50 Minuten hat mit einem Patienten und irgendwie mal schnell den Eltern was sagen will oder so,
+
+[00:51:21.940 - 00:51:54.880] SPRECHER_01
+dass er situationsgebunden vielleicht auch einfach mal so ein Schnell-Report irgendwie auswerfen lässt. Okay. Aber ich finde gut, dass es verschiedene Modi gibt, weil damit einfach verschiedene Bedürfnisse abgebildet werden. Ich meine, der letzte, der so gut, da kann man auch ganz viel Forschungsarbeit drüber machen. Okay. Ja. Okay, super. Dann, welche Prüfschritte könnte das System noch stärker automatisieren oder vielleicht auch weglassen, ohne dass die Ergebnisqualität aus deiner Sicht zu stark sinkt?
+
+[00:51:57.420 - 00:54:09.520] SPRECHER_01
+Ja. Also so der Kliniker, wenn ich so an meine Oberärztin denke, die stellt sich das so vor, man schiebt ein Zeugnis rein und dann kommt ein Ergebnis raus. Und eigentlich will sie gar nicht mehr so viel machen dazwischen. Mhm. Wenn man dann eine hohe Vorhersagenwahrscheinlichkeit hätte, wäre das für mich in Ordnung. So bei 60 Prozent habe ich dabei ein bisschen Bauchschmerzen. Also, ja, das ist eine schwierige Frage. Also ich fände es ganz gut, wenn so der erste Modus, wenn es wirklich so ist, Zeugnis reingeschoben, Ergebnis rausgeworfen und ich muss nicht mehr viel tun. Aber wenn man die Möglichkeit trotzdem hat, wenn man sich mehr damit beschäftigen möchte, dass man es kann. Ich finde, ihr habt das also eigentlich ziemlich gut aufgebaut. Mhm. Okay. Super. Dann, ähm, dann, okay. Stell dir vor, ähm, der schnelle Review-Modus zeigt eine sehr hohe Modellsicherheit an und keine besonders, ähm, und keine besonders unsicheren Passagen. Ähm, würdest du den, ähm, Report nach einer kurzen, ähm, Überprüfung trotzdem übernehmen? Und dann halt, warum oder warum nicht? Also du meinst, wenn, nochmal, wenn, wenn, wenn, wenn die Vorhersage ziemlich gut ist, oder wie? Aber wenn es eine sehr hohe Modellsicherheit gibt, zum Beispiel, sagen wir mal 95 Prozent, ähm, und es auch nicht wirklich auffällige Passagen gibt, die jetzt irgendwie nur 40 Prozent zum Beispiel haben, ähm, würdest du den Report dann so trotzdem übernehmen, oder würdest du die denn trotzdem nochmal, äh, einfach aus Sicherheitsgründen nochmal angucken? Also, wenn es jetzt einfach um eine klinische Fragestellung geht, würde ich nur einfach übernehmen. Mhm. Ähm, ich glaube, ähm, also ich, ich bin jetzt aber vielleicht auch speziell, ich würde interessehalber trotzdem nochmal reinschauen. Ähm, einfach, ja, ich würde einfach wissen, wie das, äh, wie das System, äh, denkt. Und, na, aber das ist, ich glaube, das ist schon eine ziemliche Nerdfrage jetzt, also das, also der Kliniker, der hat da, glaube ich, keinen Bock drauf. Okay, das wäre nämlich tatsächlich jetzt die nächste Frage, äh, welche Nachweise und Erklärungen bräuchtet ihr damit, ähm, die angezeigte Modellsicherheit für euch eben halt auch handlungsrelevant ist und verständlich wird?
+
+[00:54:11.680 - 00:54:29.120] SPRECHER_01
+Ähm, ähm, damit die angezeigte Modellsicherheit handlungsrelevant und verständlich wird? Also, also ich denke, alles über 70 Prozent ist auf jeden Fall super. Was drunter ist, ähm, denke ich mal, irgendwie, da wird es schwierig, da geht es ja Richtung Münzwurft dann irgendwann.
+
+[00:54:31.020 - 00:54:40.100] SPRECHER_01
+Ähm, ja, also wenn man irgendwie im Bereich um die 90 Prozent käme, das wäre natürlich, äh, das wäre natürlich phänomenal. Ich weiß nicht, ob das funktioniert.
+
+[00:54:43.300 - 00:55:00.660] SPRECHER_01
+Ähm, also alles über 70 Prozent, ähm, würde ich quasi in die Diagnose mit einfließen lassen. Und braucht ihr irgendwie noch, ähm, extra Erklärungen? Wollt ihr genau wissen, wie sich das zusammensetzt, Modellsicherheit, oder reicht euch einfach, wenn man das quasi so als Wert anzeigt?
+
+[00:55:03.020 - 00:55:06.320] SPRECHER_01
+Ähm, ja, ich weiß nicht, wie würde sowas klingen?
+
+[00:55:08.700 - 00:56:12.700] SPRECHER_01
+Ähm, Marc? Ja, ich habe keine Ahnung, wie, wahrscheinlich ist das dann so ein, äh, irgendwie so Informatiker, ähm, äh, bisschen oder so, was dann da... Marc hat das gebaut, ich, äh, weiß gerade nicht ganz genau, äh, wie sich das zusammensetzt, dementsprechend... Äh, also es wäre tatsächlich sehr, sehr mathematisch, ähm, deswegen, dessen Worte zu fassen, ist natürlich ein bisschen, ein bisschen schwierig. Ähm, man könnte vielleicht, ähm, man könnte die, das Mathematische irgendwie versuchen, äh, zu übersetzen, damit das für einen, für einen Kliniker, äh... Ja, ich darf nicht sein, also, äh, klingt jetzt schon zu kompliziert, würde ich lassen. Okay, alles klar. Ähm, ach, sorry, sorry, noch ganz kurz, äh, weil wir noch drei Minuten in dem Meeting haben, ähm, äh, Adrian, falls, äh... Wie bitte? Soll ich nochmal neu auf den Link gleich klicken, weil wir nicht durchgekommen sind? Nee, nee, nee, nee, also das bricht nicht einfach ab, das Meeting. Ach so, okay, okay, dann, Entschuldigung, dann... Genau, das ist nämlich, diesmal ist Google, ja, genau.
+
+[00:56:14.700 - 00:56:14.860] SPRECHER_UNBEKANNT
+Wie bitte?
+
+[00:56:15.820 - 00:56:36.340] SPRECHER_01
+Hier steht der Anruf, endet in zwei Minuten. Ach so, oh, ah, tut er doch. Äh, dann müssen wir gleich nochmal, glaube ich, einen neuen Link schicken. Äh, ich schick den mal jetzt lieber schon, dann, äh, können wir das... Ja, dann schick den mal jetzt. Mhm. Dann mach ich das mal. Äh, äh, Reply.
+
+[00:56:41.860 - 00:56:53.580] SPRECHER_01
+Ah, das ist ja immer doof, dass das hier dann abbricht. Ja, das ist, also eine Stunde ist schon mal gut. Also, ich weiß gar nicht, was das für ein Programm ist. Also, in Zoom hat man ja 40 Minuten, wenn man, äh, keine...
+
+[00:56:55.300 - 00:56:58.060] SPRECHER_01
+... Variante hat.
+
+[00:57:01.640 - 00:57:03.580] SPRECHER_01
+Ja, ich schick das mal an alle.
+
+[00:57:10.260 - 00:57:18.240] SPRECHER_01
+Genau, ich hab... Doch, ja, ich hab mal einen neuen Link geschickt. Äh, genau, dann sehen wir uns da gleich wieder.
+
+[00:57:20.180 - 00:57:24.680] SPRECHER_01
+Okay, okay. Hm, okay. Dann bis gleich. Bis gleich. Bis bald. Hallo.
+
+[00:57:39.280 - 00:57:40.720] SPRECHER_01
+Hallo. So.
+
+[00:57:42.460 - 00:58:21.140] SPRECHER_01
+So. Ich hoffe, ich wollte das natürlich nicht unterbrechen oder so, aber... Weil, also... Nee, alles gut, äh, gut, dass du's sagst. Ich dachte nämlich, dass das hier länger geht, aber die anderen, weil, nämlich, wenn ich mit meiner anderen Gruppe, äh, für das andere Projekt das mache, dann gehen die Meetings nämlich auch immer länger. Ah. Ja, weil der eine hat, glaube ich, äh, Premium, dementsprechend. Ah. Ja, weil der eine hatte auch hier, äh, weil wir auch so Interviews geführt haben, da hat er hier auch diesen Transcribe, dieses Transcribe-Ding benutzt und so, weißt du? Ach so, gibt's da so ein integriertes, äh... Ja, ja. Ah. Ja, aber das ist halt alles nur Premium-Features, dementsprechend denke ich mal, dass der wahrscheinlich Premium haben wird. Hm, okay, okay, okay, okay, okay.
+
+[00:58:22.980 - 00:58:31.840] SPRECHER_01
+Na gut, na gut, na gut. Oh. Ah, ja, jetzt. Ah. Nicht weggekriegt? Nee. Oh, Hilfe. So, jetzt.
+
+[00:58:36.180 - 00:58:37.800] SPRECHER_01
+Hallo. So.
+
+[00:58:43.020 - 00:58:51.020] SPRECHER_01
+So, hört man uns wieder? Ja, ja. Okay, super. Dann, äh, schelle ich mal den Screen nochmal.
+
+[00:58:52.820 - 00:59:03.680] SPRECHER_01
+Damit du auch immer den, genau, falls Fragen sind oder so, falls du nochmal irgendwo reingucken möchtest oder so, dann können wir das gerne nochmal machen. Ähm, genau. Ansonsten würden wir nur mit den Fragen nochmal kurz weitermachen.
+
+[00:59:06.080 - 01:02:34.720] SPRECHER_01
+Ähm, genau. Und zwar, ähm, ist es ausreichend klar, dass wir mit dem Tool nicht eine vollständige, eigenständige Analyse bieten wollen, sondern quasi als Teil für eure Diagnosefindung, weil nicht, dass man denkt, dass wir euch quasi diese Diagnose abnehmen wollen, weil das ist, glaube ich, nicht so gut, ähm, sondern dass das quasi für euch eine Idee, also quasi eine, eine Findung mit ist oder ein Teil des Prozesses. Hm, ich denke, jemand, der das einsetzt, der sollte das, also der, er sollte das wissen, ähm, man könnte das ganze Stadt irgendwie, also man könnte noch, noch mehr drauf gehen, zum Beispiel hier sehe ich jetzt alle ADHS-Analyse-Report, also man könnte es auch irgendwo das Wort Grundschulzeugnisse noch einbauen. Mhm. Ja, dann wäre einfach klar, ähm, das ist einfach, äh, ein Baustein. Okay, okay, dann, ähm. Ich glaube, wir können noch einen Disclaimer einbauen, irgendwie, äh, das, das, ja, das ist natürlich, äh, ein klinischer Baustein ist, aber ich meine, jemand, der das verwendet, ähm, der sollte das eigentlich wissen. Hm, okay. Ja, ich glaube, dann vielleicht nochmal einen Disclaimer irgendwie oder so, ich glaube, das nochmal ganz gut. Ähm, genau, dann, äh. In dem ADHS-Analyse haben wir ganz unten auch so ein Disclaimer, da steht irgendwo drin irgendwie, äh, das, äh, ich weiß gar nicht genau, wie es heißt, aber, ähm, dass die Diagnose auf Basis von blablabla, ähm, gestellt werden sollte oder so. Also ich kann auf bestimmte Seite ganz unten, wo man das finden. Wir haben immer nur so, äh, wir haben hier auch, äh, da ist ja sogar schon ein Disclaimer drin. Ah ja, wahrscheinlich, da ist es ja. Ah ja. Ja. Na gut, dann hat der vorherige, der den vorherigen Prototypen gemacht hat, sich eingebaut, das ist ja gut zu wissen. Okay, okay, gut, dann, ähm, äh, genau, was war oder wäre der größte praktische Mehrwert, ähm, von so einer Software für euch? Ähm, also für den klassischen Kliniker, äh, oh, Prost, äh, für den klassischen, ja, sehr gut, äh, für den klassischen Kliniker wäre das, äh, auf jeden Fall Zeitersparnis. Ähm, für, äh, für, äh, für, äh, für, äh, für mich jetzt so auch aus der Forschung und, äh, mit der Hoffnung, dass wir auch noch schön publizieren können zu einem Thema, ähm, fände ich, äh, ja, äh, ja, also, mir wäre die Flexibilität wichtig. Also, dass ich so, ähm, Zuordnungen auch noch mal überprüfen kann und wollen, dass das System lernt durch das, was ich tue. Das ist ein guter Punkt. Also, dass das System, also durch meine Anwendung quasi immer besser wird. Also entweder nur lokal für mich auf, auf, auf, auf mein Profil hin, ne, oder meinetwegen auch für alle, ne. Hm, ja, da müssten wir auch wieder schauen, wie das damit, äh, mit Datenschutz aussieht, äh, weil dann hätten wir nämlich wieder das Problem mit der Speicherung, weil wir das nämlich dann speichern müssten und dann wieder neu als Trainingsdaten einfließen lassen müssten und so. Dann müsste man schauen, was da möglich ist, ja. Hm. Das ist ein guter Punkt, das, äh, hatten wir gleich noch gar nicht auf dem Schirm. Ähm, genau, dann, ähm, was wäre im Arbeitsalltag das größte Hinweis für die Nutzung von so einer Software?
+
+[01:02:36.400 - 01:05:57.900] SPRECHER_01
+Ähm, ich glaube, so, der Kliniker, der jetzt daran denkt, einfach eine Diagnose basteln zu müssen, ich glaube, den würde total nerven, wenn er zu viel, ähm, Zeit reinstecken müsste und wenn er zu viel klicken müsste und jetzt unübersichtlich wäre, wenn er jetzt nicht so genau wüsste, was zu tun ist und wenn er sich selber so ganz un-, also selbst unwirksam fühlt, ne, weil er keinen Plan hat, wie es geht. Oder wenn er das Ergebnis nicht interpretieren könnte oder so, ne, das ist eigentlich nur, weil der klassische Kliniker sich einfach doof fühlt dabei, das wäre, wäre auch schlecht. Ähm, für mich, ähm, wäre jetzt der größte Hindernisgrund, ähm, wäre, wenn zu wenig Informationen dabei rumkämen. Aber ihr habt ja so viele wunderschöne, ähm, so viele wunderschöne Grafiken noch da reingebaut, also ich bin ganz glücklich damit gerade. Okay, ähm. Was mich gerade ein bisschen stört, also muss ich sagen, also mich persönlich jetzt, ist, dass der, ähm, ich sage mal, verschiedene Kategorien zusammen liegst gerade. Mhm, mhm, okay. Ja, also das hatte ich ja schon, hatte ich ja schon angesprochen, ähm, ja, also eigentlich müsste er irgendwie, ähm, dann quasi das drei Kategorien dann zuordnen. Das wäre sauberer. Also zumindest, wenn man das für Forschung auch weiter nutzt, ähm, wäre es wichtig, dass er diese Unterscheidung irgendwie machen kann. Ja, okay. Weil die nächsten Kunde dann ja so Differenzialdiagnostik, ne, weil es kommen ja ganz selten Eltern, die sagen, irgendwie hat mein Kind jetzt ADHS oder gar nichts, sondern meistens kommen Eltern und sagen, wir haben ein Problem. Ja. Und das Problem kann ja, muss ja nicht ADHS heißen, das kann ja auch irgendwas anderes sein und es gibt noch mehr psychische Erkrankungen, wo man unaufmerksam sein kann, aber dann findet man etwas anderes, zum Beispiel auch noch ein Zeugnis. Mhm. Ja, zum Beispiel Autisten, die wirken auch unaufmerksam im Unterricht, weil die sich vielleicht im Grundschulalter nur für Dinosaurier interessieren und nicht für einmal eins oder so. Mhm. Ja. Ja, ja. Genau. Also, aber gut, das ist jetzt so der, also der Forschungshinweis. Ja, nee, das ist super. Genau, dann die Klinika, also ist denen allen bekannt, was sowas wie der Competence Score oder Integrated Index oder sowas das bedeutet und was das ist, oder ist das mehr so, sage ich mal, stifisches nochmal Fachwissen, was nicht jeder Kliniker, der das bearbeitet hat? Ja, das haben wir halt so entwickelt, das ist halt entstanden aus der Historie, dass so ein Zeugnis ja nicht nur Symptome hat, das wurde dafür ja auch nicht geschrieben, sondern wir haben gemerkt, dass man mit diesen ganzen Kompetenzen auch eine Menge anfangen kann und dass da ziemlich viel Info drin steckt. Und dann haben wir gemerkt, okay, dann haben wir das getrennt, aufgeschlüsselt erstmal, weil streng genommen stehen in der ICD-10 nur Symptome, da stehen keine Kompetenzen drin und deshalb mussten wir das sauber trennen. Okay. Also, weil ein Kliniker kann jetzt mit Kompetenzen erstmal nichts anfangen, das ist erstmal so eine pädagogische Information. Andererseits, wenn man jetzt über Aufmerksamkeit spricht und man hat einen Text von, ich weiß nicht, x Zeilen, weil ein Zeugnis ist ja auch nicht endlich lang, dann ist schon wichtig, dass die Aufmerksamkeit erwähnt wurde, aber in positiver Hinsicht, dass ja nicht so das Zeugnis leer war, wenn da ein Blut drin steht. Also haben wir gesagt, dass wir quasi diese zweite Kategorie auch erheben und dann ist uns irgendwie im Verlauf aufgefallen, also es geht irgendwie so darum, dass diese beiden
+
+[01:05:59.900 - 01:06:20.500] SPRECHER_01
+Indexe, dass die irgendwie in der Waage liegen müssen. Also, wer mehr auf der Symptomseite hat, als auf der Kompetenzseite, der hat potenziell erstmal ein Problem. Ja. Genau, und ich könnte mir vorstellen, dass dieser Integrated Index auch bundeslandübergreifend funktioniert, weil es gibt ja nie im Bundesland überflüssigerweise unterschiedliche Zeugnisse.
+
+[01:06:22.140 - 01:07:03.740] SPRECHER_01
+Und deshalb haben wir den entwickelt, weil, also das wird ja, egal wie viel Text drin ist, in so einem Zeugnis wird es ja immer irgendwie so sein, dass es irgendein Verhältnis gibt zwischen Symptomen und Kompetenzen. Aber das ist jetzt die Historie dahinter. Wir haben das vorgestellt auf dem Kongress und man hat schon ziemlich viele Fragezeichen gesehen in den Gesichtern. Und das waren Leute, die täglich irgendwie mit Leuten mit ADHS arbeiten. Also, die haben das erstmal gar nicht kapiert. Das heißt, jemand, der keinen Plan davon hat, dem müsste man, das glaube ich, so ein bisschen erklären schon, was das ist. Okay. Vielleicht auch so, wenn man einen Cursor drüber hält oder so, dass da irgendwie so eine Mini-Erklärung aufploppt oder so. Okay, das ist gut zu wissen. Okay.
+
+[01:07:06.760 - 01:07:13.320] SPRECHER_01
+Genau, wenn, gut, das kannst du, nee, das können wir überspringen, das hast du ja schon sehr deutlich gesagt, was du ändern möchtest.
+
+[01:07:15.940 - 01:07:29.560] SPRECHER_01
+Genau, gab es etwas, was unbedingt unverändert sein sollte, was genauso bleiben sollte. Und auch da kann man auch mal so. Auch die Grafiken sind ganz toll, die Farben sind auch super. Also, das grün-orange-rot, das versteht man natürlich intuitiv.
+
+[01:07:33.480 - 01:07:50.800] SPRECHER_01
+Auch, man könnte natürlich das Zebra irgendwie wieder einfügen, irgendwie, dass wir im ADHS Zebra hatten für den Wiedererkennungswert, wenn man möchte. Wenn ihr euch schicken könnt, kann man auch lassen. Aber, ich habe meine Tochter gemalt, die ist, glaube ich, ganz toll. Aber ich lasse ihnen einfach irgendwie mehr Daten irgendwie beim Prozess einfach nur.
+
+[01:07:52.720 - 01:07:58.680] SPRECHER_01
+Also, Kayapela, die sind schon sehr verspielt, die mögen das irgendwie, wenn es irgendwie bunt ist oder so. Okay.
+
+[01:08:01.120 - 01:08:06.580] SPRECHER_01
+Nö, also ansonsten finde ich das schon ganz gut gelungen. Okay, dann vielen Dank auf jeden Fall.
+
+[01:08:08.180 - 01:08:18.160] SPRECHER_01
+Und gibt es einen wichtigen Fall, eine Fehlerquelle oder eine Anforderung, die bisher jetzt noch nicht angesprochen wurde, was du aber jetzt noch irgendwie sagen möchtest?
+
+[01:08:21.980 - 01:08:45.100] SPRECHER_01
+Ja, nee, also, wie gesagt, ich fände ganz gut, wenn das System noch ein bisschen mehr angelernt wird. Und wir haben das ja auch in dem Datensatz. Das würde ich euch gerne mal zeigen, wenn ihr Zeit habt. Ja, klar, gerne. Genau, ansonsten von unserer Seite war es das erstmal mit Fragen. Dann vielen, vielen Dank auf jeden Fall erstmal nochmal für das Interview. Immer. Also, wenn ihr noch Zeit habt gerade.
+
+[01:08:46.760 - 01:09:57.640] SPRECHER_01
+Ja. Nehmen wir noch auf? Ja, wir nehmen noch auf. Genau, ich könnte euch nochmal irgendwie in den Rohdaten was zeigen, aber dann müsst ihr dir einmal kurz irgendwie die Aufnahme stoppen. Kann ich machen. Weil ich irgendwie dann auf den Klinik-Server müsste. Jo, ist gestoppt. Dürfte ich davor noch ein bisschen Fragen noch für mein Verständnis. Das, was du meintest mit den drei Kategorien, könntest du das nochmal erklären, was genau da du meintest? Meinst du Kompetenzen und Symptome und den Integrated Index oder meinst du subklinisch, klinisch und unauffällig? Also, am Ende beim Report meintest du, dass wenn da Textpassagen jetzt zum Beispiel, ich glaube, wenn die doppelt genannt werden, dass die dann gegen zwei unterschiedliche Kategorien? Wir hatten in der dritten Klasse, hatten wir irgendwie, ich glaube, beim zweiten Beispiel hatten wir drei Kategorien, die nach Kompetenzen irgendwie hätten erfasst werden können.
+
+[01:09:59.260 - 01:10:40.220] SPRECHER_01
+Also, das waren, das war drei Kategorien, glaube ich, ich weiß gar nicht mehr, welche das waren, aber auf jeden Fall drei unterschiedliche und der hat die quasi zusammengemerged irgendwie zu einer und hat es einfach grün gemacht. Das war jetzt nicht verkehrt, weil es waren ja alles Kompetenzen, aber es hätte ja auch sein können, dass es eine subklinische, eine klinische, einmal Hyperaktivität, irgendwie Abdenkbarkeit und einmal Impulsivität, also dass es völlig unterschiedliche sind. Okay, okay, okay, okay, alles klar. Und dann wäre für mich schon irgendwie hilfreich, wenn einfach diese Schlagworte pro Kategorie aufleuchten. Also, mir ist schon klar, dass es schöner ist, weil man mit ganzen Sätzen arbeitet, statt mit Satzfragmenten.
+
+[01:10:41.940 - 01:12:09.500] SPRECHER_01
+Das ist irgendwie intuitiver verständlich und ich meine, so bin ich auch, als ich so die ersten zwei Kategorien ausgewertet habe, so bin ich auch an die Analysen rangegangen, an die ersten. Und so machen wir auch eigentlich die klinischen Analysen, dass wir sagen, irgendwie dieser Satz steht für das und das. Du kommst nur irgendwann in das Problem, dass du dann mehrfach Nennungen hast, dass du den gleichen Satz quasi in drei Kategorien schieben musst. Und dann wird das Modell, glaube ich, wieder unzuverlässig. Okay, okay. Also, das heißt, das heißt, dass man quasi, ja, mit Satzfragmenten arbeiten muss. Also, eigentlich die einzige Lösung, um das Problem irgendwie zu lösen. Okay, okay. Weil, also, wir hatten das nämlich extra so gebaut, dass das Modell auch überprüfen soll, ob das für mehrere Kategorien, also der Satz in Frage kommt. Das Problem ist halt, dass wir die logistischen Regressionsmodelle haben wir auch mit den Goldstandards aus unserem Datenset, das uns Florian geschickt hat. Also, mit den 291 Patienten, ähm, oder, oder, ähm, aufgerundet, ähm, dementsprechend, äh, die sind ja auch trainiert, weil die ganze Sätze, äh, das heißt, falls da halt eben Teilsätze, ähm, beachtet werden sollen, dann sollten wir auch mit einem Datensatz arbeiten, der eben auch Teil, also mit Teilsätzen, ähm, äh, aufgefächert ist quasi. Genau, und das wollte ich euch zeigen, das haben wir nämlich. Okay, okay, das ist ja super.
+
+[01:12:11.020 - 01:12:19.160] SPRECHER_01
+Warte, das machen wir nochmal schnell. So, warte mal, gesamter Bildschirm. Warte, so, teilen.

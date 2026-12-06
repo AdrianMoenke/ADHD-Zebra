@@ -1,0 +1,489 @@
+{
+  "items": [
+    {
+      "id": "A1a_N",
+      "label": "Flüchtigkeitsfehler",
+      "description": "Beachtet häufig Einzelheiten nicht oder macht Flüchtigkeitsfehler bei Schularbeiten, bei der Arbeit oder bei anderen Tätigkeiten.",
+      "group": "Aufmerksamkeit",
+      "polarity": "N",
+      "allowed_values": [
+        0,
+        1,
+        2
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder unauffällig; ggf. wird Genauigkeit/Detailtreue betont oder Fehler sind selten.",
+        "1": "Subklinisch: gelegentliche/vermeidbare Flüchtigkeitsfehler oder Hinweis auf mehr Kontrolle/Genauigkeit (manchmal, gelegentlich, nicht immer; Besserung bei Anstrengung/Hilfe).",
+        "2": "Klinisch: häufige/wiederkehrende Flüchtigkeitsfehler/Auslassungen (häufig, regelmäßig, immer wieder); klare mangelnde Selbstkontrolle/Nachkontrolle, deutlich leistungsrelevant."
+      },
+      "examples": [
+        "übersieht Einzelheiten oder lässt sie aus",
+        "arbeitet ungenau und voreilig",
+        "kontrolliert Ergebnisse nicht auf Fehler",
+        "arbeitet zügig, sollte jedoch sorgfältiger kontrollieren"
+      ]
+    },
+    {
+      "id": "A1a_P",
+      "label": "Sorgfältiges Arbeiten",
+      "description": "Beachtet in der Regel Details und macht selten Flüchtigkeitsfehler bei Schularbeiten oder Hausaufgaben.",
+      "group": "Aufmerksamkeit",
+      "polarity": "P",
+      "allowed_values": [
+        0,
+        1
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder relativiert/defizitär (bemüht sich, sollte/könnte, nicht immer/manchmal; gleichzeitige Kritik an Sorgfalt).",
+        "1": "Kompetenz klar beschrieben: arbeitet genau/sorgfältig, achtet auf Details, kontrolliert Ergebnisse; auch typische Zeugnis-Hedges (in der Regel, weitgehend, meist) sind ok, solange keine Gegenklausel."
+      },
+      "examples": [
+        "achtet auf Details und arbeitet präzise nach Vorgaben",
+        "kontrolliert Ergebnisse selbstständig auf Fehler",
+        "geht überlegt und sorgfältig vor",
+        "arbeitet weitgehend fehlerfrei"
+      ]
+    },
+    {
+      "id": "A1b_N",
+      "label": "Konzentrationsschwierigkeiten",
+      "description": "Hat oft Schwierigkeiten, die Aufmerksamkeit über längere Zeit bei Aufgaben oder beim Spielen aufrechtzuerhalten.",
+      "group": "Aufmerksamkeit",
+      "polarity": "N",
+      "allowed_values": [
+        0,
+        1,
+        2
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder unauffällig; Konzentration/Ausdauer wird als stabil beschrieben.",
+        "1": "Subklinisch: Konzentrationsprobleme nur manchmal/bei längeren Aufgaben; inkonsistent oder mit Hilfsmitteln/Erinnerung gelingt es.",
+        "2": "Klinisch: deutliche und häufige Konzentrationsabbrüche/Abdriften; Aufmerksamkeit nur kurze Phasen; häufiger Bedarf an Ermahnungen/Struktur."
+      },
+      "examples": [
+        "Konzentration nimmt bei längeren Aufgaben deutlich ab",
+        "driftet nach kurzer Zeit ab",
+        "arbeitet konzentriert nur in kurzen Phasen",
+        "hält die Aufmerksamkeit nur über kurze Zeiträume hinweg"
+      ]
+    },
+    {
+      "id": "A1b_P",
+      "label": "Aufmerksamkeit aufrechterhalten",
+      "description": "Kann die Aufmerksamkeit über längere Zeiträume bei Aufgaben oder beim Spielen aufrechterhalten.",
+      "group": "Aufmerksamkeit",
+      "polarity": "P",
+      "allowed_values": [
+        0,
+        1
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder nur kurzzeitig/unter Bedingungen (z.B. nur mit Hilfe, nur bei Interesse, nicht immer).",
+        "1": "Kompetenz klar: hält Aufmerksamkeit auch über längere Zeit, bleibt in Stillarbeit/Unterricht präsent und fokussiert."
+      },
+      "examples": [
+        "arbeitet auch über längere Zeiträume hinweg konzentriert",
+        "bleibt bei längeren Aufgaben präsent",
+        "verfolgt Erklärungen aufmerksam bis zum Ende",
+        "zeigt stabile Konzentration in Stillarbeitsphasen"
+      ]
+    },
+    {
+      "id": "A1c_N",
+      "label": "Vermindertes Zuhören",
+      "description": "Scheint häufig nicht zuzuhören, wenn andere ihn oder sie ansprechen; wirkt gedanklich abwesend.",
+      "group": "Aufmerksamkeit",
+      "polarity": "N",
+      "allowed_values": [
+        0,
+        1,
+        2
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder unauffällig; reagiert prompt und aufmerksam auf Ansprache.",
+        "1": "Subklinisch: wirkt gelegentlich abwesend/träumt; braucht ab und zu Wiederholung von Anweisungen.",
+        "2": "Klinisch: häufiges Nicht-Zuhören/Träumerei; benötigt häufige Wiederholung; reagiert nicht unmittelbar und verpasst Aufträge."
+      },
+      "examples": [
+        "benötigt häufige Wiederholung von Arbeitsanweisungen",
+        "reagiert nicht unmittelbar auf Ansprache",
+        "wirkt in Gesprächssituationen abwesend",
+        "verpasst Arbeitsaufträge, weil Hinweise nicht mitverfolgt werden"
+      ]
+    },
+    {
+      "id": "A1c_P",
+      "label": "Aufmerksam zuhören",
+      "description": "Hört aufmerksam zu und reagiert situationsangemessen, wenn andere Personen ihn oder sie ansprechen.",
+      "group": "Aufmerksamkeit",
+      "polarity": "P",
+      "allowed_values": [
+        0,
+        1
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder eingeschränkt (nicht immer, manchmal, mit Hilfe/Erinnerung; gleichzeitig Hinweise auf Abwesenheit).",
+        "1": "Kompetenz klar: hört aufmerksam zu, nimmt Arbeitsaufträge sicher auf, reagiert situationsangemessen und unmittelbar."
+      },
+      "examples": [
+        "reagiert konzentriert auf Ansprache",
+        "nimmt Arbeitsaufträge sicher auf",
+        "ist in Gesprächssituationen präsent und bringt sich ein",
+        "zeigt gute situative Aufmerksamkeit"
+      ]
+    },
+    {
+      "id": "A1d_N",
+      "label": "Unvollständige Aufgabenbearbeitung",
+      "description": "Führt Anweisungen anderer nicht vollständig durch und bringt Aufgaben nicht zu Ende.",
+      "group": "Aufmerksamkeit",
+      "polarity": "N",
+      "allowed_values": [
+        0,
+        1,
+        2
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder unauffällig; Aufgaben werden zuverlässig beendet.",
+        "1": "Subklinisch: bringt Aufgaben nicht immer zu Ende, braucht gelegentliche Aktivierung/mehr Zeit (evtl. nur in einzelnen Fächern/Situationen).",
+        "2": "Klinisch: beendet Aufgaben selten ohne ständige Aktivierung; bearbeitet Aufgaben nur teilweise; mehrschrittige Anweisungen bleiben häufig unvollständig."
+      },
+      "examples": [
+        "beginnt Aufgaben, verliert jedoch schnell den Fokus",
+        "bearbeitet Arbeitsblätter nur teilweise",
+        "muss mehrfach erinnert werden, eine Aufgabe zu beenden",
+        "führt mehrschrittige Anweisungen nur teilweise aus"
+      ]
+    },
+    {
+      "id": "A1d_P",
+      "label": "Aufgaben vollständig bearbeiten",
+      "description": "Führt Anweisungen vollständig durch und bringt Schularbeiten, andere Arbeiten oder Pflichten zuverlässig zu Ende.",
+      "group": "Aufmerksamkeit",
+      "polarity": "P",
+      "allowed_values": [
+        0,
+        1
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder relativiert (nur mit Hilfe/Erinnerung, nicht immer; gleichzeitig Hinweise auf Abbruch/Unvollständigkeit).",
+        "1": "Kompetenz klar: führt Anweisungen vollständig aus, arbeitet ausdauernd und zielstrebig, erledigt auch mehrschrittige Aufgaben."
+      },
+      "examples": [
+        "bearbeitet Aufgaben konzentriert und führt sie zuverlässig zu Ende",
+        "arbeitet ausdauernd und zielstrebig",
+        "erledigt mehrschrittige Aufgaben vollständig",
+        "behält das Ziel der Aufgabe im Blick"
+      ]
+    },
+    {
+      "id": "A1e_N",
+      "label": "Organisationsschwierigkeiten",
+      "description": "Hat häufig Schwierigkeiten, Aufgaben und Aktivitäten zu organisieren; arbeitet planlos oder desorganisiert.",
+      "group": "Aufmerksamkeit",
+      "polarity": "N",
+      "allowed_values": [
+        0,
+        1,
+        2
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder unauffällig; Materialien/Arbeitsführung sind geordnet, Termine/Fristen werden eingehalten.",
+        "1": "Subklinisch: zeitweise/geringfügige Desorganisation (gelegentlich spät, Arbeitsführung wechselhaft) oder Besserung; Probleme eher situativ/einzelne Bereiche.",
+        "2": "Klinisch: deutliche, häufige Organisationsprobleme (chaotisch, planlos, häufig zu spät, schlechtes Zeitmanagement); benötigt viel Unterstützung."
+      },
+      "examples": [
+        "chaotischer Arbeitsstil und Folgefehler",
+        "Materialien unvollständig oder ungeordnet",
+        "schlechtes Zeitmanagement, Aufgaben zu spät abgegeben",
+        "benötigt Unterstützung, um Arbeitsaufträge zu strukturieren"
+      ]
+    },
+    {
+      "id": "A1e_P",
+      "label": "Gut organisiert arbeiten",
+      "description": "Organisiert Aufgaben und Aktivitäten mühelos; arbeitet geordnet und geplant.",
+      "group": "Aufmerksamkeit",
+      "polarity": "P",
+      "allowed_values": [
+        0,
+        1
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder eingeschränkt (mit Unterstützung, nicht immer; gleichzeitig Hinweise auf Chaos/Verspätung).",
+        "1": "Kompetenz klar: organisiert Aufgaben/Materialien, arbeitet geordnet und geplant, gutes Zeitmanagement, gibt Aufgaben pünktlich ab."
+      },
+      "examples": [
+        "führt Arbeitsaufträge strukturiert aus",
+        "hat Materialien vollständig und geordnet verfügbar",
+        "teilt Arbeitszeit realistisch ein",
+        "erledigt Aufgaben termingerecht"
+      ]
+    },
+    {
+      "id": "A1f_N",
+      "label": "Vermeidung geistiger Anstrengung",
+      "description": "Vermeidet häufig oder widerwillig Aufgaben, die länger andauernde geistige Anstrengung erfordern.",
+      "group": "Aufmerksamkeit",
+      "polarity": "N",
+      "allowed_values": [
+        0,
+        1,
+        2
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder unauffällig; arbeitet bereitwillig auch an längeren/anspruchsvollen Aufgaben.",
+        "1": "Subklinisch: versucht manchmal, anstrengende/unerwünschte Aufgaben zu vermeiden; braucht Ermutigung, zeigt aber Fortschritte.",
+        "2": "Klinisch: häufige Vermeidung/Abneigung gegen geistige Anstrengung (zu oft, verweigert, macht etwas anderes als erforderlich); deutliche Aufforderung zur Bearbeitung auch uninteressanter Aufgaben."
+      },
+      "examples": [
+        "weicht anspruchsvollen Aufgaben aus",
+        "beginnt anspruchsvolle Aufgaben widerwillig oder gar nicht",
+        "zeigt geringe Ausdauer bei längeren Texten",
+        "lenkt sich bei kognitiv fordernden Aufgaben ab"
+      ]
+    },
+    {
+      "id": "A1f_P",
+      "label": "Anhaltende geistige Anstrengung",
+      "description": "Bevorzugt, mag oder toleriert Aufgaben, die anhaltende geistige Anstrengung erfordern, und arbeitet ehrgeizig.",
+      "group": "Aufmerksamkeit",
+      "polarity": "P",
+      "allowed_values": [
+        0,
+        1
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder relativiert (nur mit Motivation/Interesse, nicht immer; gleichzeitig Hinweise auf Vermeidung).",
+        "1": "Kompetenz klar: toleriert/bevorzugt längere geistige Anstrengung, arbeitet ehrgeizig, beteiligt sich aktiv und erledigt Hausaufgaben gewissenhaft."
+      },
+      "examples": [
+        "arbeitet engagiert auch an anspruchsvollen Aufgaben",
+        "zeigt Ausdauer bei längeren Aufgaben",
+        "macht Hausaufgaben gewissenhaft",
+        "stellt sich geistigen Herausforderungen"
+      ]
+    },
+    {
+      "id": "A1g_N",
+      "label": "Verlieren von Gegenständen",
+      "description": "Verliert häufig Gegenstände, die für Aufgaben oder Aktivitäten benötigt werden.",
+      "group": "Aufmerksamkeit",
+      "polarity": "N",
+      "allowed_values": [
+        0,
+        1,
+        2
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder unauffällig; Materialien sind vollständig und einsatzbereit.",
+        "1": "Subklinisch: gelegentlich unvollständige Materialien oder vereinzeltes Verlegen/vergessen; kommt meist zurecht.",
+        "2": "Klinisch: häufig fehlende/verlorene Arbeitsmaterialien (kann oft nicht beginnen, häufig fehlt etwas); wiederkehrend über den Alltag."
+      },
+      "examples": [
+        "Arbeitsmaterialien fehlen, Beginn der Aufgabe verzögert",
+        "verliert Stifte, Bücher oder Arbeitsblätter",
+        "bringt notwendige Dinge nicht mit",
+        "muss sich Materialien häufig leihen"
+      ]
+    },
+    {
+      "id": "A1g_P",
+      "label": "Materialien vollständig bereit halten",
+      "description": "Hat Gegenstände, die für Aufgaben und Aktivitäten benötigt werden, vollzählig und zeitnah einsatzbereit.",
+      "group": "Aufmerksamkeit",
+      "polarity": "P",
+      "allowed_values": [
+        0,
+        1
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder eingeschränkt (gelegentlich fehlt etwas, nicht immer; gleichzeitig Hinweise auf fehlende Materialien).",
+        "1": "Kompetenz klar: Materialien/Gegenstände sind vollzählig und zeitnah einsatzbereit; weiß, wo sie sind, bringt sie regelmäßig mit."
+      },
+      "examples": [
+        "Arbeitsmaterialien vollständig und einsatzbereit",
+        "weiß zuverlässig, wo Materialien sind",
+        "bringt benötigte Dinge regelmäßig mit",
+        "geht sorgfältig mit Materialien um"
+      ]
+    },
+    {
+      "id": "A1h_N",
+      "label": "Ablenkbarkeit",
+      "description": "Lässt sich oft durch äußere Reize leicht ablenken; reagiert stark auf Umweltreize.",
+      "group": "Aufmerksamkeit",
+      "polarity": "N",
+      "allowed_values": [
+        0,
+        1,
+        2
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder unauffällig; arbeitet fokussiert und lässt sich kaum ablenken.",
+        "1": "Subklinisch: gelegentlich abgelenkt (z.B. durch Sitznachbarn/Unruhe), kann nach Hinweis wieder fokussieren.",
+        "2": "Klinisch: leicht und häufig ablenkbar; reagiert stark auf Umweltreize; Konzentration wird deutlich beeinträchtigt, häufige Ermahnungen nötig."
+      },
+      "examples": [
+        "lässt sich durch Gespräche oder Geräusche ablenken",
+        "beobachtet ständig die Umgebung",
+        "reagiert auf jede Bewegung im Raum",
+        "muss häufig ermahnt werden, sich zu fokussieren"
+      ]
+    },
+    {
+      "id": "A1h_P",
+      "label": "Fokussiertes Arbeiten",
+      "description": "Lässt sich nicht oder selten durch äußere Reize ablenken und arbeitet fokussiert.",
+      "group": "Aufmerksamkeit",
+      "polarity": "P",
+      "allowed_values": [
+        0,
+        1
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder nur unter Idealbedingungen (nur in ruhiger Umgebung; nicht immer).",
+        "1": "Kompetenz klar: bleibt auch unter Störfaktoren konzentriert, gute Aufmerksamkeitslenkung/Reizfilterung, lässt sich selten ablenken."
+      },
+      "examples": [
+        "arbeitet konzentriert trotz Störfaktoren",
+        "bleibt bei Aufgaben trotz Unruhe im Raum",
+        "zeigt gute Fähigkeit zur Aufmerksamkeitslenkung",
+        "lässt sich kaum ablenken"
+      ]
+    },
+    {
+      "id": "A1i_N",
+      "label": "Vergesslichkeit",
+      "description": "Ist bei Alltagstätigkeiten häufig vergesslich.",
+      "group": "Aufmerksamkeit",
+      "polarity": "N",
+      "allowed_values": [
+        0,
+        1,
+        2
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder unauffällig; zuverlässig bei Pflichten/Terminen.",
+        "1": "Subklinisch: vergisst manchmal Hausaufgaben/Pflichten oder kommt gelegentlich zu spät; benötigt ab und zu Erinnerungen.",
+        "2": "Klinisch: vergisst regelmäßig Aufgaben/Klassenämter, erledigt Aufträge unzuverlässig oder wiederholt verspätet; deutliche Beeinträchtigung."
+      },
+      "examples": [
+        "vergisst Hausaufgaben oder Arbeitsblätter",
+        "vergisst Klassendienste oder Absprachen",
+        "kommt verspätet zu Pflichten",
+        "muss regelmäßig an Aufgaben erinnert werden"
+      ]
+    },
+    {
+      "id": "A1i_P",
+      "label": "Zuverlässigkeit",
+      "description": "Ist zuverlässig bei Alltagstätigkeiten und hält Termine oder Pflichten ein.",
+      "group": "Aufmerksamkeit",
+      "polarity": "P",
+      "allowed_values": [
+        0,
+        1
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder eingeschränkt (manchmal vergesslich, braucht Erinnerungen; gleichzeitig Hinweise auf Unzuverlässigkeit).",
+        "1": "Kompetenz klar: zuverlässig bei Alltagstätigkeiten, denkt an Termine/Pflichten und setzt Aufträge gewissenhaft um."
+      },
+      "examples": [
+        "erledigt Aufgaben zuverlässig und gewissenhaft",
+        "denkt an Materialien und Termine",
+        "führt übertragene Aufgaben selbstständig aus",
+        "ist zuverlässig bei Unterrichtspflichten"
+      ]
+    },
+    {
+      "id": "A2H_N",
+      "label": "Motorische Unruhe",
+      "description": "Exzessive und altersunangemessene motorische Aktivität; Schwierigkeiten beim Stillsitzen.",
+      "group": "Hyperaktivität",
+      "polarity": "N",
+      "allowed_values": [
+        0,
+        1,
+        2
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder unauffällig; ruhige Arbeitshaltung, sitzt altersangemessen.",
+        "1": "Subklinisch: gelegentlich motorisch unruhig (kippelt/zappelt), lässt es nach Aufforderung; bereits gebessert.",
+        "2": "Klinisch: ausgeprägte motorische Unruhe, kann kaum stillsitzen; stört deutlich (z.B. Mitschüler können kaum arbeiten), häufige Ermahnungen."
+      },
+      "examples": [
+        "kippelt oder zappelt mit Armen und Beinen",
+        "steht häufig auf oder läuft im Raum umher",
+        "übermäßiges Gehen oder Klettern in unpassenden Situationen",
+        "ist unnötig laut bei leisen Beschäftigungen",
+        "muss häufig ermahnt werden, ruhig zu sitzen"
+      ]
+    },
+    {
+      "id": "A2H_P",
+      "label": "Altersangemessene Aktivität",
+      "description": "Altersangemessene motorische Aktivitätssteuerung; sitzt ruhig und arbeitet leise.",
+      "group": "Hyperaktivität",
+      "polarity": "P",
+      "allowed_values": [
+        0,
+        1
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder relativiert (nur nach Aufforderung ruhig, manchmal unruhig).",
+        "1": "Kompetenz klar: sitzt ruhig an seinem Platz, ruhige Arbeitshaltung, kann leise arbeiten; gute Selbstregulation."
+      },
+      "examples": [
+        "sitzt ruhig an seinem Platz",
+        "hat eine ruhige Arbeitshaltung",
+        "kann Aufgaben leise durchführen",
+        "zeigt gute Selbstregulation in Arbeitsphasen"
+      ]
+    },
+    {
+      "id": "A3a_N",
+      "label": "Impulsive Interaktion",
+      "description": "Altersunangemessene Impulsivität; redet übermäßig viel, platzt mit Antworten heraus oder unterbricht.",
+      "group": "Impulsivität",
+      "polarity": "N",
+      "allowed_values": [
+        0,
+        1,
+        2
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder unauffällig; hält Gesprächsregeln ein und wartet.",
+        "1": "Subklinisch: ruft/unterbricht nur manchmal, kann nach Hinweis warten; Verhalten wirkt teilweise remittiert.",
+        "2": "Klinisch: häufig impulsiv/laut, ruft hinein, unterbricht, kann nicht abwarten; muss lernen, Gesprächsregeln einzuhalten/angemessen zu sprechen."
+      },
+      "examples": [
+        "ruft in die Klasse, ohne sich zu melden",
+        "unterbricht andere und stört Gespräche",
+        "hat Schwierigkeiten abzuwarten",
+        "hält sich nicht an Gesprächsregeln"
+      ]
+    },
+    {
+      "id": "A3a_P",
+      "label": "Altersangemessene Interaktion",
+      "description": "Altersangemessene Impulskontrolle; wartet, hört zu und unterbricht nicht.",
+      "group": "Impulsivität",
+      "polarity": "P",
+      "allowed_values": [
+        0,
+        1
+      ],
+      "rating_guidance": {
+        "0": "Nicht erwähnt oder eingeschränkt (manchmal ruft hinein/unterbricht; nur mit Erinnerung).",
+        "1": "Kompetenz klar: meldet sich, wartet bis er/sie an der Reihe ist, unterbricht nicht, befolgt Gesprächsregeln und reagiert überlegt."
+      },
+      "examples": [
+        "wartet, bis er oder sie an der Reihe ist",
+        "meldet sich und lässt andere ausreden",
+        "hält Gesprächsregeln ein",
+        "reagiert überlegt und angemessen"
+      ]
+    }
+  ]
+}

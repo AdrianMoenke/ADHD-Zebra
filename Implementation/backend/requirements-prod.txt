@@ -1,0 +1,24 @@
+# Lean runtime dependencies for the Qwen API + OCR demo deployment.
+# BERT training/inference dependencies remain in requirements.txt for development.
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+python-multipart>=0.0.9,<1
+pydantic>=2.10,<3
+
+spacy>=3.8,<3.9
+de-core-news-sm @ https://github.com/explosion/spacy-models/releases/download/de_core_news_sm-3.8.0/de_core_news_sm-3.8.0-py3-none-any.whl
+
+pypdf>=5,<7
+python-dotenv>=1,<2
+pymupdf>=1.24,<2
+pillow>=10,<13
+pytesseract>=0.3.10,<1
+
+# Evaluation: schlankes Einlesen der Excel-Rohdaten. Die Metriken selbst
+# werden ohne pandas/scikit-learn berechnet, damit die 1-GB-VM ausreicht.
+openpyxl>=3.1,<4
+
+# V3 ordinal training only. Runtime inference reads the frozen portable JSON
+# artifact and does not import scikit-learn.
+numpy>=1.26,<3
+scikit-learn>=1.6,<2

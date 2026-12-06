@@ -1,0 +1,256 @@
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Annotation Hover Effects */
+.annotation-span {
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+}
+
+.annotation-span:hover {
+  filter: brightness(0.95);
+  border-bottom-width: 3px;
+}
+
+/* General overrides to ensure Tailwind base styles work well with React */
+body {
+  @apply bg-slate-50 text-slate-800 font-sans min-h-screen;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 1.6s ease-out forwards;
+}
+
+.animate-fade-in-quick {
+  animation: fadeIn 180ms ease-out forwards;
+}
+
+.animate-fade-in-slow {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+/* Intro Animations */
+@keyframes slideUpFromCenter {
+  0% {
+    transform: translateY(40vh) scale(1.1);
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+.intro-header-anim {
+  animation: slideUpFromCenter 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+  /* Smooth ease-out */
+}
+
+
+.intro-content-anim {
+  opacity: 0;
+  /* Start hidden */
+  animation: fadeIn 0.8s ease-out 0.8s forwards;
+  /* Delay 0.8s to start appearing as header rises */
+}
+
+/* Pop In Animation for Upload Box */
+@keyframes popInCenter {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+
+  70% {
+    transform: scale(1.02);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-pop-in {
+  transform-origin: center center;
+  animation: popInCenter 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Landing Page Exit Animation */
+@keyframes fadeOutZoom {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1.1);
+    filter: blur(10px);
+  }
+}
+
+.animate-fade-out-zoom {
+  animation: fadeOutZoom 0.5s ease-in forwards;
+  pointer-events: none;
+  /* Prevent double clicks */
+}
+
+/* Backdrop fade for help overlay (subtle, 180ms) */
+@keyframes backdropFade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-backdrop-fade {
+  animation: backdropFade 180ms ease-out forwards;
+}
+
+/* Backdrop fade-out */
+@keyframes backdropFadeOut {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+.animate-backdrop-fade-out {
+  animation: backdropFadeOut 180ms ease-in forwards;
+}
+
+/* Panel (content) fade in/out */
+.animate-panel-fade {
+  animation: fadeIn 180ms ease-out forwards;
+}
+
+@keyframes panelFadeOut {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  to {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+.animate-panel-fade-out {
+  animation: panelFadeOut 180ms ease-in forwards;
+}
+
+/* Hide scrollbar for overlay content */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Small badge (in footer) styling handled inline with Tailwind classes; ensure small text size fallback */
+.badge-small {
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 9999px;
+}
+
+
+/* Ensure overlay backdrop covers and dims content */
+.backdrop-dim {
+  background-color: rgba(15, 23, 42, 0.6);
+}
+
+/* Infinite Slide Loop for Loading Animation */
+@keyframes slideLoop {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+
+.animate-slide-loop {
+  animation: slideLoop 10s linear infinite;
+  display: flex;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(50px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-50px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.3s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 0.3s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}

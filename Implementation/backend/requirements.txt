@@ -1,0 +1,41 @@
+# --- Web Framework ---
+fastapi>=0.100.0
+uvicorn[standard]>=0.20.0
+python-multipart>=0.0.6
+
+# --- NLP & ML Core ---
+# Wir pinnen torch, um Überraschungen zu vermeiden.
+# (Optional: --index-url https://download.pytorch.org/whl/cpu für kleinere Installation nutzen)
+# NOTE: Microsoft Visual C++ Redistributable 2015-2022 is required for torch/numpy on Windows.
+# Install from: https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
+torch>=2.0.0
+numpy<2.0.0
+intel-openmp; sys_platform == 'win32'
+msvc-runtime; sys_platform == 'win32'
+transformers>=4.30.0
+sentencepiece
+sentence_transformers>=2.2.2
+# Spacy Model
+de-core-news-sm @ https://github.com/explosion/spacy-models/releases/download/de_core_news_sm-3.8.0/de_core_news_sm-3.8.0-py3-none-any.whl
+
+# --- Spacy & Pydantic ---
+# Spacy 3.7+ hat bessere Pydantic v2 Kompatibilität
+spacy>=3.7.0
+# Pydantic explizit nennen, um die v1/v2 Brücke zu kontrollieren
+pydantic>=2.0.0
+
+# --- Utilities ---
+requests
+tqdm
+pypdf>=5.0.0
+python-dotenv>=1.0.0
+
+# --- Infrastructure (Vorbereitung) ---
+# redis
+# rq
+# psycopg2-binary
+# --- PDF / OCR ---
+pymupdf>=1.24.0
+pillow>=10.0.0
+pytesseract>=0.3.10
+

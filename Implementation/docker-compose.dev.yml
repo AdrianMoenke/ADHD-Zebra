@@ -1,0 +1,51 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.dev
+    container_name: adhs-backend
+    ports:
+      - "8000:8000"
+    # Lädt die Umgebungsvariablen (z. B. KI_TOOLBOX_API_KEY) aus backend/.env
+    # Kopiere dazu backend/.env.example nach backend/.env und trage deinen Token ein.
+    env_file:
+      - ./backend/.env
+    environment:
+      # OCR-Standardwerte (können in backend/.env überschrieben werden)
+      OCR_LANG: ${OCR_LANG:-deu+eng}
+      OCR_DPI: ${OCR_DPI:-250}
+      # spaCy-Modell wird bereits im Image installiert -> kein Runtime-Download
+      SPACY_AUTO_DOWNLOAD: "false"
+    volumes:
+      # Hot-Reload des Backend-Codes im Container
+      - ./backend/app:/code/app
+      # V3.1-Demoartefakt und optionale lokale Evaluationsdateien
+      - ./evaluation_data:/code/evaluation_data
+      - ./evaluation_results:/code/evaluation_results
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload --no-access-log
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request,sys; sys.exit(0) if urllib.request.urlopen('http://localhost:8000/').status==200 else sys.exit(1)\""]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 40s
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.dev
+    container_name: adhs-frontend
+    ports:
+      - "5173:5173"
+    environment:
+      # Der Vite-Proxy leitet /api an den Backend-Container weiter (siehe vite.config.ts)
+      API_TARGET: http://backend:8000
+    volumes:
+      # Hot-Reload des Frontend-Codes; node_modules bleiben im Container erhalten
+      - ./frontend/src:/app/src
+      - ./frontend/index.html:/app/index.html
+      - ./frontend/vite.config.ts:/app/vite.config.ts
+    depends_on:
+      - backend
+    restart: unless-stopped

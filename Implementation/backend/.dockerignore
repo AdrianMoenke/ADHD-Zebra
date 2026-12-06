@@ -1,0 +1,20 @@
+# Secrets niemals ins Image backen - werden zur Laufzeit via env_file geladen
+.env
+.env.*
+!.env.example
+
+# Python-Artefakte
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv
+venv/
+env/
+
+# Tests / lokale Daten
+beispiele/
+test_pipeline_timing.py
+
+# ML-Modelle (werden im Build/Runtime geladen)
+app/ml/models/

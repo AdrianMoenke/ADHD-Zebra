@@ -1,0 +1,836 @@
+[00:00:00.000 - 00:00:29.920] SPRECHER_02
+Ja. Okay, super, perfekt. Dann, genau, erst mal vielleicht so eine kurze Vorstellungsrunde, nur, also ich glaube, meine anderen beiden studierenden Kollegen, also wir sind ja eigentlich in der Gruppe, aber die anderen beiden, ich glaube, das ist jetzt ein bisschen zu kurzfristig gewesen für die, deswegen kann sein, dass sie anderweitig noch beschäftigt sind.
+
+[00:00:30.000 - 00:00:38.240] SPRECHER_01
+Ja, ich glaube, leider nur Donnerstag und Freitag am Arbeiten, deswegen konnte ich leider nicht früher antworten.
+
+[00:00:38.240 - 00:00:49.420] SPRECHER_02
+Ja, alles gut, okay, okay. Achso, also konntest du wegen, nicht wegen dem Urlaub nicht antworten, sondern wegen deinen Arbeitszeiten quasi, oder?
+
+[00:00:49.940 - 00:00:55.640] SPRECHER_01
+Ja, ja, genau, also ich bin nur Donnerstag und Freitag da und ja, meine Arbeit sehe ich sonst nicht.
+
+[00:00:55.980 - 00:01:52.640] SPRECHER_02
+Ja, okay, okay, okay, dann verstehe ich das auf jeden Fall. Okay, genau, dann vielleicht auf jeden Fall noch, also kurz zu uns, wir sind ja eine Gruppe aus drei Leuten, wir studieren alle jetzt im Master, haben jetzt das Seminar, sind dem Seminar beigetreten und genau, genau, wir arbeiten an dem ADS Zebra Analyse Tool, haben verschiedene, alle drei verschiedene Rollen, aber genau, also von den Namen her, also hast du es vielleicht auch schon in Grüßen gelesen oder so, also genau. Meine anderen beiden Kollegen heißen Adrian Kahn und mein Name ist Marc, deswegen, ja, genau, ich hoffe, ich habe jetzt alles irgendwie genannt, was irgendwie relevant wäre, aber okay, naja, genau, auf jeden Fall, vielleicht zu dir kurz.
+
+[00:01:54.640 - 00:02:32.620] SPRECHER_01
+Ja, ich arbeite als Werkstudentin hier und wir, also ich habe da mitgearbeitet, dieses grundständige Tool für das ADS Zebra, also sozusagen das mitzuentwickeln und vor allem, am Anfang vor allem dann in der Datenerhebung, also das Ganze zu extrahieren und das sozusagen, die händische Benutzung des Bogens, den wir hatten, dann am Anfang viel gemacht und bin jetzt auch in der Diagnostik so tätig, also habe da auch ein bisschen Einblicke sozusagen von der anderen Seite, was praktisch hier in der Klinik gemacht wird.
+
+[00:02:33.060 - 00:02:54.440] SPRECHER_02
+Ah, okay, okay, okay, wir hatten nämlich, wir hatten das Meeting mit Johanna am Dienstag und da hatte sie uns nämlich die, auch die Tabelle, glaube ich, die mit den verschiedenen Zeugnissen, die da aufgezeigt sind, hat sie uns, glaube ich, gezeigt gehabt. Deswegen, ist es dann die quasi, an der du arbeitest?
+
+[00:02:55.400 - 00:03:03.400] SPRECHER_01
+Ja, also das habe ich vorher vor allem gemacht, jetzt hat noch ein bisschen was anderes, aber sozusagen das hauptsächlich eigentlich.
+
+[00:03:03.840 - 00:03:06.460] SPRECHER_02
+Okay, okay, okay, alles klar, okay, das ist gut zu wissen.
+
+[00:03:08.600 - 00:03:18.940] SPRECHER_02
+Okay, genau, dann möchte ich ganz kurz darauf eingehen, was denn das Ziel des Interviews ist und ob du vertraut bist mit der Think-A-Loud-Methode?
+
+[00:03:20.560 - 00:03:21.700] SPRECHER_01
+Nee, tatsächlich nicht.
+
+[00:03:21.940 - 00:04:18.860] SPRECHER_02
+Okay, okay, okay, also grundsätzlich das Ziel des Interviews ist einfach, dir den Prototypen zu zeigen, so ein bisschen zu gucken, wie du dich mit dem Tool anfreunden bist, beziehungsweise wie gut du damit umgehen kannst. Also vor allem intuitiv, wie das wirkt auf dich, genau, ob das irgendwelche, irgendeine bestimmte Ergebnisqualität erreicht, ob der Prüfaufwand irgendwie verbessert wird, effizienter gestaltet ist. So, genau, also hauptsächlich geht es da ums Tool, um die Auswertung, also um so eine quasi Evaluation. Ähm, genau, zur Think-A-Loud-Methode, das ist einfach, ähm, ich würde dir, äh, ah, okay, okay, okay, kurz vorab, äh, weil du jetzt mit deinem Handy drin bist, ähm, ist wahrscheinlich.
+
+[00:04:18.860 - 00:04:26.860] SPRECHER_01
+Hab ich, ich wollte dich nicht unterbrechen, aber ich hab grad auch gedacht, ob ich nicht nochmal mit dem PC einsteige, damit ich auch den, den Bogen da ich besser sehe.
+
+[00:04:27.000 - 00:04:45.220] SPRECHER_02
+Also, das ist nämlich, ähm, ich würde dir nämlich, ähm, Zugriff auf, äh, mein Desktop geben, also auf das Tool und dass du dann, ähm, daran anhand, weil ich, ich weiß nicht, von wo du arbeitest, vielleicht, also wahrscheinlich auch dann vom Arbeitsplatz, wo auch Johanna arbeitet.
+
+[00:04:46.040 - 00:04:53.320] SPRECHER_01
+Ja, könnte, ja, genau, aber ich könnte ja wahrscheinlich einfach mit nochmal mit meinem, also mit dem zweiten Gerät ins Meeting kommen und dann wird das, ja.
+
+[00:04:53.320 - 00:05:51.840] SPRECHER_02
+Ja, okay, okay, okay, weil wir hatten nämlich das Problem, äh, mit Johanna, dass, ähm, sie, also, dass alle anderen, also, dass alle möglichen IP-Adressen, ähm, blockiert werden. Ähm, ich kann tatsächlich auch, also, es ist ja ein Arbeits-PC, deswegen kann ich... Genau, genau, genau, weil dann würde ich einmal, ähm, achso, genau, okay, dann, dann, dann, dann teile ich das gleich nochmal im Chat, aber auf jeden Fall, genau, dann zur Think-Aloud-Methode, ähm, ich würde dir Zugriff zu meinem Desktop geben, also aufs Tool, ähm, und dann einfach während du, die, die Aufgaben, die ich dann, ähm, dir gebe, während des Interviews, ähm, aber dazu kommen wir später noch, ähm, ähm, ähm, dass du, äh, deine, deine, deine Gedanken laut äußerst, ähm, und einfach so, ähm, sagst, was du gerade in dem Moment denkst, wohin du, ähm, ähm, ähm, wohin du denkst, dass die Aufgaben, äh, worauf die gerichtet sind, und einfach so dein, dein Prozess, wie du das ganze, ähm, Tool betätigst, ähm, ähm, äh, einfach, einfach erklärt, also, erklärst, also laut, laut, ähm.
+
+[00:05:52.320 - 00:05:57.020] SPRECHER_01
+Okay, also einfach alles, was ich, ja, okay, also ein bisschen kommentieren und alles, was ich so denke.
+
+[00:05:57.260 - 00:06:41.680] SPRECHER_02
+Ja, genau, genau, genau, genau, genau. Okay, dann würde ich einmal, ähm, würde ich dir einen Link schicken, das wäre nämlich dann zum, ähm, Ähm, genau, äh, im Chat, äh, das ist einfach nur von, von Google Meets quasi eine, ähm, Erweiterung, ähm, und da würde ich einmal dich bitten, dass du einen Code eingibst. Ähm, also wenn du, wenn du die Seite öffnest, dann hast du da, ähm, einmal, also, äh, dieses Gerät und dann diesen Bildschirm teilen, das ist einfach, also, das ist das, was ich mache, ähm, und dann darunter Remote-Geräte, Verbindung zu einem anderen Computer herstellen, und da gibst du meinen Code ein, den ich im Chat geteilt habe.
+
+[00:06:43.540 - 00:06:52.040] SPRECHER_01
+Ähm, hier steht, also mir wird hier angezeigt, ich soll mich mit meinem Google-Konto anmelden, ich soll eine E-Mail-Adresse angezeigt, also, ich glaube nicht, dass...
+
+[00:06:52.040 - 00:06:58.540] SPRECHER_02
+Ah, das Anmelden funktioniert nicht?
+
+[00:07:00.180 - 00:07:11.160] SPRECHER_01
+Ähm, also ich muss hier eine E-Mail- oder eine Telefonnummer eingeben, weil ich mich mit meinem Google-Konto anmelden soll.
+
+[00:07:13.720 - 00:07:21.480] SPRECHER_02
+Okay, äh, es, es kann sein, dass du, äh, dass man sich da nur mit einem Account, ähm, ähm...
+
+[00:07:21.480 - 00:07:29.800] SPRECHER_01
+Ah, ah, okay, also, brauche ich dafür ein Google-Konto? Ah, hast du keins?
+
+[00:07:32.600 - 00:07:38.000] SPRECHER_01
+Ähm, ja, doch eigentlich schon, ich muss noch kurz einmal überlegen, was die E-Mail-Adresse dahinter ist.
+
+[00:07:39.620 - 00:07:49.840] SPRECHER_01
+Ähm... Also, ich glaube, einen Moment, ich glaube, ich könnte dir... Äh, sofort... Ja, ähm...
+
+[00:07:49.840 - 00:08:25.800] SPRECHER_02
+Es tut mir sehr leid für die, ähm, Umständlichkeit, aber wir haben schon, ähm, also bei Johanna haben wir das dann, äh, etwas anders gelöst. Wir haben quasi dann, äh, also hast du, also, Johanna hat dann uns quasi gesteuert, also, wir haben einfach nur unseren Bildschirm gestreamt und haben dann, ähm... Und dann hat sie halt einfach nur laut geäußert, ähm, was wir da anklicken sollen, wohin wir scrollen sollen, ähm, und so. Ähm, das, also, so, so, so könnten wir es theoretisch auch lösen, wenn es jetzt zu, ähm, zu umständlich wäre, aber, ähm... Ja, ich glaube, auch mal eigener Zugriff auf das Tool gibt noch mal ein bisschen mehr, ähm, Einblick.
+
+[00:08:26.680 - 00:08:41.920] SPRECHER_01
+Ja, ich glaube, äh, ich muss einmal kurz, ganz kurz gucken. Ja, ich glaube, das mit dem, ähm, Anmelden funktioniert nicht so richtig, weil ich das Ganze auf meinem, auf einem anderen Gerät noch verifizieren müsste.
+
+[00:08:42.280 - 00:08:43.160] SPRECHER_02
+Hm, okay.
+
+[00:08:43.780 - 00:09:00.780] SPRECHER_01
+Und das, äh, geht... Ah, ich habe gerade noch eine Kollegin hier, die, äh, ihren, ähm, ihren Account anbieten würde. Warte, das ist natürlich, äh, ähm, nochmal mal zurückzusehen. So.
+
+[00:09:04.960 - 00:09:13.900] SPRECHER_01
+Kennst du das Problem? Dauert einen Moment. Ja, danke dir. Entschuldigung, kein Ding. Ja, danke dir.
+
+[00:09:42.900 - 00:10:04.800] SPRECHER_01
+Ah, ja, jetzt, jetzt, jetzt, danke dir. Gerne. Ähm, jetzt solltest, also jetzt brauche ich noch den Zugriffscode nochmal, ähm, hier. Ich muss jetzt noch den Chatzug halten.
+
+[00:10:19.020 - 00:10:20.020] SPRECHER_01
+So. Hm.
+
+[00:10:28.020 - 00:10:34.040] SPRECHER_02
+Ich weiß auch gerade gar nicht, ähm, wie das kontrolliert wird, auf welchen Bildschirmen da zugegriffen wird, weil ich habe drei.
+
+[00:10:36.540 - 00:10:38.460] SPRECHER_01
+Auch gut, ähm...
+
+[00:10:38.460 - 00:10:41.280] SPRECHER_02
+Genau, warte, zulassen. Jetzt habe ich, ähm...
+
+[00:10:41.280 - 00:10:43.640] SPRECHER_01
+Verbunden, also es, was solltet ihr?
+
+[00:10:45.180 - 00:10:45.580] SPRECHER_02
+Okay.
+
+[00:10:48.540 - 00:10:49.620] SPRECHER_02
+Was siehst du?
+
+[00:10:50.540 - 00:10:55.540] SPRECHER_01
+Also hier steht Unterstützungssitzung und dann die Nummer, äh, wird verbunden.
+
+[00:10:56.980 - 00:10:57.460] SPRECHER_02
+Okay.
+
+[00:11:00.460 - 00:11:06.600] SPRECHER_02
+Okay, also ich habe, ähm... Hm, hm, hm, hm, hm, hm. Ah, hat sich was geändert?
+
+[00:11:07.320 - 00:11:17.200] SPRECHER_01
+Ja, jetzt steht hier, die Verbindung zum Remote-Computer kann nicht hergestellt werden, äh, möglicherweise versuchst du dich über ein, äh, Netzwerk zu verbinden, das keine externen Verbindungen zulässt.
+
+[00:11:17.540 - 00:11:36.460] SPRECHER_02
+Ähm. Ah, okay, ja, okay, dann ist das dasselbe Problem wie dann mit Johanna. Okay, dann, dann würde ich das tatsächlich einfach so lösen, dass ich, äh, mein Bildschirm teile und dann, dass du, ähm, mich einfach ein bisschen dann quasi durchguidest. Ähm, okay, genau, dann, ähm, alles klar, okay.
+
+[00:11:38.360 - 00:11:38.840] SPRECHER_02
+Ähm.
+
+[00:11:41.080 - 00:11:44.760] SPRECHER_02
+Okay, okay, okay, ich glaube, es passt. Ähm, siehst du mein Bildschirm?
+
+[00:11:46.560 - 00:11:56.400] SPRECHER_01
+Ähm, ja, aber ich glaube, ich bin jetzt, warte, ich muss noch, glaube ich, sorry, dass das hier so lange dauert, aber ich muss, glaube ich, noch ein PC hier rein, weil der hat sich irgendwie ausgeklingt.
+
+[00:11:56.660 - 00:11:57.540] SPRECHER_02
+Okay, okay, okay, okay, okay, okay.
+
+[00:11:57.760 - 00:12:03.560] SPRECHER_01
+Ich würde mal eintreten, mich nicht nur auf meinem Handy sehen.
+
+[00:12:04.760 - 00:12:06.460] SPRECHER_02
+So, genau.
+
+[00:12:08.520 - 00:12:12.680] SPRECHER_02
+Ah, okay, okay, quasi, dass du dich jetzt angemeldet hast mit, äh, mit dem Google-Konto ist, ähm.
+
+[00:12:13.480 - 00:12:18.040] SPRECHER_01
+Ach so, jetzt zeige ich dich, dass ich dein Name noch angekündigt habe. Ja, ja, genau, aber, ähm, ja.
+
+[00:12:19.120 - 00:12:21.820] SPRECHER_02
+Ähm, genau, sehr gut. Äh, genau, du kannst den Bildschirm sehen?
+
+[00:12:22.540 - 00:12:24.420] SPRECHER_01
+Ja, genau, ich sehe, ähm, ja.
+
+[00:12:25.200 - 00:13:01.800] SPRECHER_02
+Okay, okay, super, super. Ähm, genau, dann nochmal ganz kurz, also nochmal schnell vorab, ähm, irgendwelche Fragen von einer Seite? Bisher? Gerade noch nicht. Okay, okay, okay, ja, alles gut, äh, kein, kein Problem. Ähm, okay, okay, dann würde ich, ähm, ähm, ähm, genau, okay, ähm, dann würde ich ganz, ganz kurz, äh, zeigen, was, was unser, äh, was, was unser Tool macht. Ähm, also grundsätzlich, das ist quasi die, die Landingpage, die wir haben, ähm, dann würden wir auf Analyse starten drücken und dann hier zum Beispiel, ähm.
+
+[00:13:02.660 - 00:13:04.940] SPRECHER_01
+Ach, die Zeugnisse einfügen, äh, okay.
+
+[00:13:05.160 - 00:13:35.040] SPRECHER_02
+Genau, genau, genau, PDFs einfügen, dann kann, dann können wir hier, ähm, verschiedene Klassen, also aus, ähm, aus welchen Klassen die, ähm, Beispielzeugnisse kommen, können wir dann hier, ähm, anklicken, theoretisch auch, äh, Halbjahre, falls es Halbjahreszeugnisse sind, ähm, und eben maximal bis zu acht, ähm, acht Dateien, also für alle vier Klassen der Grundschulklasse plus halt, äh, die, die Halbjahre. Ähm, und das halt alles, äh, sind Beispielzeugnisse einer einzigen Person. Ähm, genau. Ach so. Ja?
+
+[00:13:36.140 - 00:13:44.580] SPRECHER_01
+Äh, so Wiederholungszeugnisse, also wenn, geht's wirklich nur bis acht, also sozusagen, wenn ich eine Klasse wiederhole, kann ich die Zeugnisse noch eingeben?
+
+[00:13:45.120 - 00:15:34.980] SPRECHER_02
+Ähm, das ist eine gute Frage, ähm, also bisher sind wir immer nur vom Regelfall ausgegangen, aber eigentlich ist das ein, ist ein sehr guter Punkt, weil natürlich kann ja durch Wiederholungen auch, können es dann neun, zehn oder, ähm, elf Zeugnisse dann, dann einer, einer Person werden. Ähm, das ist auf jeden Fall ein sehr, sehr guter Punkt, den, den, den, den nehmen wir auf jeden Fall mit auf. Ähm, genau, wir haben, ähm, also wie das Ganze abläuft, wir schicken das dann, also die Zeugnisse per API an unser, ähm, LLM. Das ist, äh, einfach ein, äh, von unserer, äh, also von der Uni, ähm, aus der Toolbox ist es, äh, ein, äh, Modell, was bei denen läuft. Ähm, dementsprechend, wir haben da auch schon, auch schon mit Johanna, ähm, ein bisschen diskutiert, ähm, dass wir natürlich das LLM nicht, äh, feintunen können auf die Auswertung von diesen Zeugnissen. Dementsprechend hat es immer noch leider Probleme, ähm, äh, subklinische, beziehungsweise milde, ähm, Symptome, ähm, zu identifizieren. Äh, dementsprechend zieht es natürlich auch, ähm, wie du gleich sehen wirst, die Sicherheit, ähm, also wie, wie, äh, selbstbewusst das Modell ist, ähm, dass es, ähm, dass es die richtigen, richtigen Entscheidungen getroffen hat, ähm, zieht es natürlich ein bisschen runter. Aber grundsätzlich für, ähm, klinisch relevante und, ähm, klinisch, ähm, irrelevante, ähm, ähm, äh, Symptome, äh, beziehungsweise Annotationen, weil wir haben das nochmal aufgeteilt in Symptome und, ähm, Kompetenzen. Ähm, ähm, ähm, äh, genau, erkennt es eigentlich ganz gut, aber halt eben so diese, diese, ähm, Zwischenklasse, diese milden Symptome hat das nochmal ein bisschen, bisschen Probleme.
+
+[00:15:35.960 - 00:15:49.680] SPRECHER_01
+Aber ist es, also wenn es, also sind es dann nur klinisch irrelevante sind sozusagen, ist das Zwischenkompetenz und, also sozusagen alles, was nicht in die Skala passt oder sind die Kompetenzen klinisch irrelevanten?
+
+[00:15:50.640 - 00:16:11.040] SPRECHER_02
+Ähm, also, bis, also wir haben bisher das, ähm, so gebaut, dass unsere, ähm, unsere Architektur, das trennt einfach nur zwischen Symptom und Kompetenz, ähm, ähm, und, Ähm, ist da im Hintergrund?
+
+[00:16:12.320 - 00:16:17.200] SPRECHER_01
+Ja, ich höre dich irgendwie, ähm, jetzt ist der Bildschirm ausgegangen.
+
+[00:16:19.200 - 00:16:29.160] SPRECHER_01
+Hm, perfekt. Hm, warte. Jetzt, also, hier gab's ein kleines technisches Problem, weil jetzt, ja, Tum.
+
+[00:16:30.980 - 00:16:34.480] SPRECHER_02
+Ähm, es gibt eventuell Probleme bei der Transmission.
+
+[00:16:35.360 - 00:16:48.120] SPRECHER_01
+So, war schon mal ganz, äh, natürlich, glaube, es kann sein, es ist hier irgendwie, aber eigentlich ist der Ton hier, ich gehe nochmal, ich füge mich noch, tut mir leid, ich gehe nochmal einmal ins Internet rein. Ja, alles gut, alles gut, alles gut.
+
+[00:17:03.060 - 00:17:16.920] SPRECHER_01
+So, und dann müsste ich einmal, ja, aber im Mikrofon und Kamera müssten hier eigentlich, ja, alles aus sein. Ich glaube, jetzt rauscht es bei mir nicht mehr, falls du mich noch hörst.
+
+[00:17:17.180 - 00:17:18.900] SPRECHER_02
+Äh, ja, also, ich höre dich.
+
+[00:17:19.840 - 00:17:20.160] SPRECHER_01
+Ja.
+
+[00:17:22.120 - 00:17:51.180] SPRECHER_02
+Äh, gibt im Hintergrund ein bisschen Interferenz, aber, also, ich hoffe, das passt dann bei der Transkription. Ähm. Äh, okay, genau. Ähm, gut, genau, genau, wie, äh, unser Tools macht, ähm, also, für jede Evidenzpassage, die es aus dem Text zieht, ähm, äh, entscheidet das LLM, ob das jetzt zu einem Symptom oder zu einer Kompetenz passt. Ähm, und jeweils für Symptom und Kompetenz gibt es dann eben diese Klassenanstufung von 0, 1, 2, also, ähm, irrelevant, subklinisch oder klinisch.
+
+[00:17:52.860 - 00:18:03.380] SPRECHER_01
+Okay, und, aber die subklinischen Filter, der jetzt, also, das ist mir jetzt, glaube ich, noch unklar, weil du eben, glaube ich, gesagt hast, dass, also, ist es da einfach schlechter in Bezug auf die subklinischen Arten?
+
+[00:18:03.780 - 00:20:09.080] SPRECHER_02
+Ja, ja, ja, weil da die Formulierungen nicht so ganz genau sind und das LLM das noch ein bisschen schlecht, ähm, ähm, identifizieren kann. Ähm, genau, okay, äh, dann, genau, nochmal ganz kurz, äh, zurückgesprungen, ähm, zu dem Tool, ähm, wenn die Analyse abgeschlossen ist, ähm, haben wir hier unser, unser, ähm, unser, ähm, Überblick, unseren Überblick, ähm, wir haben hier einmal die Diagnose, was, ähm, das LLM denkt, also, was, ähm, welcher Verdacht besteht, eben den Integrated Index, der sich dann zusammensetzt aus, äh, Symptomscore und Kompetenzscore, ähm, Symptomscore ist eben der Score, der, ähm, die, ähm, die, den, den schwere Grad der Symptome quasi darstellt und bei Kompetenz genauso, ähm, die durchschnittliche, durchschnittliche Modellsicherheit, äh, von 77 Prozent und das wird eben ein bisschen runtergezogen von, von der subklinischen, äh, Klasse, ähm, genau, und dann haben wir hier schnelles Review, priorisiertes Review und vollständiges, äh, Review, das sind eben die drei Review-Modi, je nachdem, ähm, wie sicher Sicherheit das Modell ist, kann man, ähm, dann hier nochmal überprüfen, ob, äh, ob das Modell dann die richtige Entscheidung getroffen hat, in, in Bezug auf die, äh, Klassifikation. Ähm, ähm, genau, ich würde ganz kurz dann, ähm, ähm, okay, ich würde mal ganz kurz, ähm, das Ganze überspringen, und nämlich, ähm, genau, ich würde das erstmal nochmal neu starten, weil, äh, das war nur eine ganz, ganz, ganz, ganz schnelle Demo, äh, von, von einem Tool, ähm, und dann würde ich einmal den Praxitest, äh, äh, durchführen mit dir, also, ähm, kurz, ähm, dir ein paar Aufgaben geben und, ähm, genau, gucken, gucken, wie es sich für dich anfühlt. Ähm, ähm, genau, ich würde dann einfach mal anfangen, äh, ganz, ganz simple Aufgabe erstmal von Anfang an, ähm, beziehungsweise, äh, also, äh, das sage ich nicht dazu, also, also, ach.
+
+[00:20:11.080 - 00:20:20.500] SPRECHER_02
+Erste Aufgabe wäre erstmal, ähm, lade ein Zeugnis als PDF hoch und jetzt, ähm, einfach nur laut äußern, was würdest du machen, äh, wo führst du mein Cursor hin? Also.
+
+[00:20:22.480 - 00:20:51.820] SPRECHER_01
+Ja, ich würde wahrscheinlich jetzt auf Analyse starten klicken und dann, ja, würden ja, die Dateien ablegen, da müsste man draufklicken, so ich das jetzt zustande habe, und, ähm, dann müsste einem irgendwie angezeigt, ja, und dann müsste man wahrscheinlich unter, jetzt hier weitere Dateien, äh, wenn man was hochladen will, ich weiß nicht, wo man dann hinkommt, wenn man dann einfach an seinen Dateien, also, da gelenkt wird, aber, ähm, entsprechend das Zeugnis hochladen.
+
+[00:20:51.820 - 00:21:27.980] SPRECHER_02
+Genau, ähm, genau, ähm, genau, dann, genau, starten wir erstmal die Analyse, ähm, genau, das dauert, äh, das Ganze dauert, ähm, ein bisschen, ähm, eine Frage, ähm, hat, warst du schon mit, äh, mit dem Projekt, als der, ähm, also, vor uns gab's ja auch schon Gruppen, die sich damit beschäftigten, Ähm, ähm, hast du da, ähm, hast du da auch mit gewirkt, oder die Prototypen schon angetestet?
+
+[00:21:28.580 - 00:21:34.960] SPRECHER_01
+Nee, die habe ich nicht gesehen, also ich, okay, okay, okay, okay, ähm, weil
+
+[00:21:34.960 - 00:21:44.800] SPRECHER_02
+dann wäre es natürlich auch nochmal interessant gewesen, ähm, die, die, die Unterschiede, genau, genau.
+
+[00:21:44.800 - 00:21:51.300] SPRECHER_01
+Äh, ähm, wie lange dauert das mit vollständigen Daten? Also, wenn ich jetzt acht Zeugnisse eingebe, so ungefähr?
+
+[00:21:52.080 - 00:23:00.280] SPRECHER_02
+Boah, mit acht Zeugnisse, es kommt immer, ähm, darauf an, ähm, was für ein Format, ähm, in was für einem Format man das hochlädt, weil wir hatten nämlich zum vorherigen Prototypen, da hat das OCR nicht ganz funktioniert, äh, deswegen, das mussten wir auch nochmal implementieren und dadurch haben wir, ähm, erst die, ähm, PDF, ähm, Upload ermöglicht, weil davor war das immer entweder, ähm, TXT oder JSON. Mit TXT funktioniert das extrem schnell, muss man sagen, ähm, aber mit PDF und OCR dauert es eben natürlich leider ein bisschen, äh, weil die, also Zeugnisse müssen erstmal eingescannt werden, ähm, und dann das LLM erst, ähm, auf den Text zugreifen kann. Es ist auch leider, muss man sagen, äh, wegen dem OCR ist auch nochmal so eine kleine Anfälligkeit, ähm, also Fehleranfälligkeit, die mit, mit im Prozess ist, äh, weil das den Text nicht, nicht immer so präzise, ähm, äh, abbildet, es ist, es ist schon, es ist schon nicht schlecht, aber, äh, es gibt trotzdem noch Verbesserungsbedarf, vor allem in Hinsicht darauf, ähm, wie die Scanqualität einfach ist, ähm, von den, von den Zeugnissen. Aber...
+
+[00:23:00.280 - 00:23:09.920] SPRECHER_01
+Kann man sich das machen? Also, dass ich im Nachhinein irgendwie, also, wenn der jetzt ein großer Fehler drin ist, also, dass ich nachher auch den Zeugnistext eingescannt sehe und irgendwie das korrigieren könnte?
+
+[00:23:09.920 - 00:24:23.100] SPRECHER_02
+Ähm, den Zeugnistext, den eingescannten, der wird dann später noch, ähm, angezeigt, also, das wirst du auch später noch, äh, sehen, aber wir haben da auch schon, äh, auch schon vom Feedback von Johanna haben wir da, ähm, ähm, Funktionen genannt bekommen, Und, ähm, die wir da auf jeden Fall noch implementieren müssen, ähm, aber, genau, der, der Punkt mit dem, ähm, auch den Originaltext nochmal zu bearbeiten, wenn das OCR halt eben, ähm, Fehler gemacht hat, das ist auch nochmal ein guter zusätzlicher Punkt, den, ähm, wir auch nochmal auf jeden Fall mit reinbringen würden, ähm, dass wir, dass wir das Ähm, äh, verändern, ähm, aber genau, ähm, dann würde ich einfach mal, ähm, die, die nächste Aufgabe stellen, ähm, und zwar wähle den Quick-Review-Mode und durchlaufe die Analyse, man muss dazu hier sagen, es ist jetzt alles auf Deutsch, äh, haben wir hier alles implementiert, also, ähm, und die Fragen sind so ein bisschen angelehnt auch an, an, ähm, An, ans Englische, weil wir, die Benennung der, der Review-Mode haben wir, ähm, im Englischen, ähm, im Proposal haben wir das so vorgestellt, ähm, aber hier implementiert ist es auf Deutsch, aber, also, genau, auf jeden Fall, also Quick-Review-Mode, ähm, und ich laufe die Analyse.
+
+[00:24:24.500 - 00:24:29.900] SPRECHER_01
+Äh, ja, dann würde ich auf schnelles Review klicken, also, ich glaube, das kann man hier einfach draufklicken. Mhm.
+
+[00:24:32.780 - 00:24:43.420] SPRECHER_01
+Ach so, okay, und dann eröffnet sich direkt ein Report. Mhm. Und, ah, okay, der ist auch nach, ah, Klassenstufe und dann auch, okay. Was war noch der zweite Teil der Aufgabe?
+
+[00:24:44.000 - 00:25:02.140] SPRECHER_02
+Ähm, und ich laufe die Analyse, das ist jetzt hier natürlich ein bisschen, ähm, äh, also, ich sag mal ein bisschen, ähm, ähm, ähm, ähm, ähm, als, als Fangfrage einfach nur formuliert, ähm, weil der Report ist ja schon fertig und direkt, ähm, wiedergegeben, ähm, aber genau.
+
+[00:25:02.140 - 00:25:17.320] SPRECHER_01
+Ah, okay, da kenne ich die einzelnen Segmente, dass hier ein Name drinsteht. Ist das nur ein Platzhalter oder ist das, also würde sozusagen, wenn ich ein Originalzeugnis einbringe, würde dann auch in den erkannten Segmenten drinstehen, der Name der Person, dessen Zeugnis sich einge...
+
+[00:25:17.320 - 00:25:33.000] SPRECHER_02
+Da würde der Name der Person stehen, also wir haben jetzt nicht konkret irgendwie, ähm, auf Namen, dass da Namen, ähm, anonymisiert werden, ähm, haben wir nicht implementiert. Ähm, das wäre vielleicht...
+
+[00:25:33.000 - 00:25:58.060] SPRECHER_01
+Nee, ich glaube, es war mehr eine allgemeine Frage, also die Zeugnisse müssen sozusagen ja auch nicht anonymisiert, also sozusagen, dass man bestimmte Dinge irgendwie schwärzen müsste, bevor man, also weil ja schon auch nicht viele personenbezogene Informationen auf so Fragen drin sind, würde man aber so geplant einfach normal hochladen, also einfach das komplette Zeugnis scannen und dann hochladen.
+
+[00:25:58.060 - 00:25:58.320] SPRECHER_02
+Mhm.
+
+[00:25:59.040 - 00:25:59.300] SPRECHER_01
+Okay.
+
+[00:25:59.920 - 00:26:19.300] SPRECHER_02
+Also so, so, so, so, wie ich das jetzt, ähm, verstanden hatte. Ähm, okay. Genau, genau. Und dann haben wir hier eben die, aus den drei Klassen quasi, ähm, die Analysen. So, genau, ähm, dann die nächste Aufgabe, wähle den Prioritized Review Mode und durchlaufe die Analyse.
+
+[00:26:21.180 - 00:27:25.640] SPRECHER_01
+Ja, dann würde ich jetzt auf priorisiertes, äh, Review gehen. Ah, okay, und dann werden wir noch zu überprüfende, ah, okay, achso, das sind wahrscheinlich dann auch die subklinischen vor allem Marker, ähm, und würde dann ja jeden einzelnen durchgehen, ähm, ähm, ah, okay. Okay, ähm, ist ein aufgeschlossener Temperament für den Schüler und dann würde mir angezeigt werden, Typ, wo er es einordnen würde. Rein theoretisch, aber sich unsicher ist, okay. Und dann kann ich ändern, ist relevant und bestätigen. Okay, ähm, würde ich wahrscheinlich als ist relevant einschätzen, also das Temperament voll. Aber er zeigt sozusagen ja auch dann nicht an, welcher Teil des Satzes relevant ist, weil das irgendwie aufgeschlossen wird, diese Bewertung jetzt nicht als relevant ein. Okay, ja, also das würde ich jetzt, da würde ich jetzt auf, ich glaube, ist relevant, äh, draufklicken.
+
+[00:27:27.860 - 00:27:47.760] SPRECHER_01
+Oder, ne, bestätigen, ah, ist das, ich glaube ich, also bei mir ist das ein bisschen unscharf, ähm, da steht, also dann würde ich wahrscheinlich auf bestätigen klicken. Ah, ja, also wenn ich so haben will. Rasch ist er abgelenkt, ist ein klinischer Marker, Ablenkung, da würde ich mitgehen und auf bestätigen klicken.
+
+[00:27:50.580 - 00:28:29.980] SPRECHER_01
+Ich arbeite in allen Bereichen zu lang, sondern oft nur mit individueller Motivation und Zubenehmung. Ich glaube, das würde ich als, also das würde ich wahrscheinlich ändern, also weil ich es einerseits, ist es nicht subklinisch und andererseits, also er arbeitet in allen Bereichen zu langsam, würde ich vielleicht auch als anderes, anderen Subtyp einordnen. Hier wäre jetzt aber die Frage, weil das individueller, ja, Motivation und Zuwendung wäre aber vielleicht, ähm, was, was in Richtung Aufgaben, also da wäre nicht was vielleicht, aber was für mich in Richtung Aufgabenvermeidung kommen würde. Aber das kann ich nicht sozusagen trennen.
+
+[00:28:31.760 - 00:28:49.940] SPRECHER_02
+Ähm, okay, das sieht man leider in der Übertragung, glaube ich, nicht, sehe ich gerade. Ähm, also wenn ich den Subtyp, äh, Subtyp, ähm, auf, aufklappe quasi, also hätte ich dann nochmal die, ähm, unterschiedlichen Kategorien, also Flüchtigkeitsfehler, Unaufmerksamkeit, nicht zu hören, Aufgaben nicht fertig bekommen, Planungsaufgabenorganisation und so.
+
+[00:28:50.340 - 00:29:04.840] SPRECHER_01
+Ähm, das würde jetzt unter Aufgaben nicht fertig, also dieses erarbeitet in allen Bereichen zu langsam, würde ich darunter passen. Okay. Ähm, aber klinischer Marker, das würde ich, das kann ich dann auch.
+
+[00:29:07.700 - 00:29:08.180] SPRECHER_02
+Also.
+
+[00:29:08.380 - 00:29:08.980] SPRECHER_01
+Dann würde ich das.
+
+[00:29:13.480 - 00:29:19.780] SPRECHER_02
+Okay, ähm, und die Ausprägung würdest du auf klinisch aufwendig setzen? Ja. Okay.
+
+[00:29:20.340 - 00:29:37.060] SPRECHER_01
+Ähm, aber ich kann das jetzt sozusagen nicht trennen, also weil zum Beispiel den zweiten Teil des Satzes könnte man schon unter Aufgabenvermeidung fassen, aber sozusagen das kann das Teil aber nicht trennen, sozusagen, dass ich einen Teil des Satzes habe, dass sozusagen in eine Kategorie oder in einen, ah, okay.
+
+[00:29:37.300 - 00:29:55.160] SPRECHER_02
+Also, genau, das ist auch ein Punkt, den Johanna angesprochen hat, ähm, dass natürlich eben in einem Satz natürlich zwei unterschiedliche Kategorien oder vielleicht auch drei unterschiedliche Kategorien vertreten sein können, ähm, deswegen, das ist da leider, also da, das ist LLM. Ähm, ähm, halt eben nicht zureichend trainiert, eben auf den, auf den Fall jetzt, den wir hier haben.
+
+[00:29:57.700 - 00:30:19.600] SPRECHER_01
+Ja, ja. Okay. Ähm, äh, für das Bearbeiten veränderter Aufgabenformen und freier Planarbeit und Unterstützung, ähm, würde ich wahrscheinlich eher als subklinisch einordnen, also würde ich auch ändern, also würde ich auf ändern klicken und das als subklinisch einordnen und dann speichern. Okay.
+
+[00:30:21.760 - 00:30:51.040] SPRECHER_01
+Ah, jetzt, ach, für jedes, ach, das macht man dann für jedes Zeugnis einzeln, das heißt, arbeite konzentriert und aussahen, lässt sich jedoch manchmal von äußeren Reizen ablenken, ähm, würde ich so mitgehen, also auf bestätigen klicken. Und, ja, sie zeigt Interesse am Lernstoff, benötigt aber gelegentlich eine individuelle Aufforderung, um bei der Sache zu bleiben. Ähm, würde ich, glaube ich, ändern.
+
+[00:30:53.260 - 00:30:57.200] SPRECHER_01
+Ähm, und ich glaube, ich würde den Zugtyp wahrscheinlich ändern. Mhm.
+
+[00:30:58.840 - 00:31:09.540] SPRECHER_01
+Ähm, da gibt's ja, also das ist wieder dieses Aufgaben zu Ende bringen. Mhm. Ich kann's ja dann sehen, also das einmal ändern. Mhm. Und dann, äh, speichern. Mhm.
+
+[00:31:11.100 - 00:31:19.000] SPRECHER_01
+Okay. Ah, und jetzt kann ich mir das Ergebnis hier anzeigen lassen, wenn ich da unten hinklicke. Ah, und dann wird mir ein, der entgegen.
+
+[00:31:22.760 - 00:31:45.540] SPRECHER_01
+Symptomscore, ach, der ist jetzt ein bisschen gestiegen. Ah ja, weil wir wahrscheinlich manche Dinge als, äh, Symptom eingeschätzt haben und Kompetenzscore, okay. Aber die Modellsicherheit steigt sozusagen, mhm, ja, dann wird sich ja nicht verändern durch die individuellen Anpassungen, die ich mache. Ähm, nee. Nur, nur für mein Verständnis, okay, das hat ja damit, ja dann, also es ist nur das okay.
+
+[00:31:45.680 - 00:31:52.400] SPRECHER_02
+Okay, ähm, ich würde ganz kurz, ähm.
+
+[00:31:54.640 - 00:32:00.220] SPRECHER_01
+Abban zeigt ja sozusagen den Verdacht ADHS-Risiko an, also wenn ein Score, ähm, auffällig ist.
+
+[00:32:02.220 - 00:32:39.640] SPRECHER_02
+Ähm, das kann ich so, ähm. Ähm, äh, also genau, ähm, äh, also genau, bei den E's sieht man eben quasi immer was, ähm, äh, also was für Werte immer quasi die, die, die Cut-Offs sind. Ähm, das heißt immer durch die, die Methode, die wir angewendet haben, ähm, bei der Aggregierung von den Symptomscores, ähm, wenn das jetzt zum Beispiel ein Score von über 2, ähm, 9, 4 hat, gilt das eben dann als auffällig und, ähm, das, also ab dann denkt das Modell, dass ein ADHS, ähm.
+
+[00:32:39.640 - 00:32:47.720] SPRECHER_01
+Okay, ja, also war nur die Frage, ob das sozusagen ab einem Score ist oder sozusagen da, ja, aber das macht ja Sinn, ja.
+
+[00:32:48.060 - 00:33:07.390] SPRECHER_02
+Okay, okay. Ähm, genau, ich würde ganz, ganz kurz, äh, das parallel nochmal durchlaufen lassen, dann für gleich den Full-Review-Mode. Ähm, würde das, äh, ADS Zebra das dann auch anzeigen lassen, also jetzt stand
+
+[00:33:07.390 - 00:33:24.200] SPRECHER_01
+ja hier, glaube ich, die Modellsicherheit ist mit 79% bei Mittel, also, wenn jetzt meinetwegen die Modellsicherheit super niedrig ist, also, würde das einfach als niedrig dann da stehen und trotzdem ein Ergebnis rauskommen oder hat der auch irgendwann eine Funktion, wo er einfach sagt, es ist so unsicher?
+
+[00:33:25.780 - 00:34:24.880] SPRECHER_02
+Ähm, also, also genau, ähm, also, also wieder auch beim I, äh, wenn es, wenn es über 85% ist, dann ist es hoch, äh, 75% ist mittel und unter 70% ist niedrig, theoretisch könnte es einen, ähm, Wert von, also auch einen ganz, ganz niedrigen bekommen, sowas wie 30%, aber das ist sehr unwahrscheinlich, weil das Modell sich so schon, also, das Ganze wird ja, ähm, wird ja zusammengerechnet aus, ähm, aus der Klassifizierung von, ähm, Klasse 0, Klasse 1 und Klasse 2, wenn es, äh, also bei 0, und 2 sich, äh, sehr häufig sehr sicher ist, ähm, dann zieht es natürlich, äh, wiederum den ganzen, äh, die ganze Sicherheit nach oben, ähm, und nur halt die, die, ähm, die Klasse 1 ist die, die dann das Ganze doch mal ein bisschen, ein bisschen ausgleicht, deswegen, es ist theoretisch möglich, aber praktisch habe ich bisher, mit, also, mit den Zeugnissen, die wir getestet haben, haben wir das, glaube ich, nie erreichen können, ähm, dass die Sicherheit, ähm, dass die Sicherheit, ich glaube, einmal lag sie irgendwie bei 67%, aber das war dann auch das niedrigste.
+
+[00:34:25.740 - 00:34:48.520] SPRECHER_01
+Wird das irgendwie nochmal erklärt, also, sorry, dass ich so viele Fragen habe, aber diese Modell, weil ich habe, also, so von meinem Gefühl kann ich mir irgendwie vorstellen, was das sein soll, aber ich glaube, wenn ich sozusagen als jemand, der sozusagen das Modell dahinter nicht, also, oder wie im Endeffekt die Analyse durchgeführt wird, Ich glaube, wäre das interessant zu verstehen, was Modellsicherheit eigentlich meint, also, dass das irgendwo definiert ist.
+
+[00:34:49.380 - 00:35:32.060] SPRECHER_02
+Das, äh, das ist auch ein Punkt, den, den Johanna, ähm, ähm, angesprochen hat. Grundsätzlich, also, das, was da auch schon beim I steht, die durchschnittliche Erkennungssicherheit, äh, des KI-Modells, über alle Annotationen, das ist das, also, das ist die, ähm, also, schon, schon, so gut wie möglich zusammengefasst, ohne arg mathematisch zu werden. Ähm, wir, wir waren uns nicht sicher, wie wir das anders darstellen sollen, weil, weil es sonst zu, zu technisch wird, also, es kommt halt darauf an, wie gewillt die Person ist, die dann das Tool benutzt, ähm, sich da reinzulesen und es zu verstehen, weil, also, äh, ja.
+
+[00:35:33.760 - 00:36:09.000] SPRECHER_01
+Ja, also, ich glaube, also, so, von meinem Gefühl, die Nutzer, die das im Endeffekt nutzen werden, werden wenig, also, werden, zum Beispiel, mit mathematischen Erklärungen weniger anfangen können, von meinem Gefühl her, und vielleicht ja auch nicht richtig, also, ich hab nur gedacht, dass es ja auch vielleicht für ein bisschen Ablehnung sorgen könnte, wenn man irgendwie Modellsicherheit hat, man liest irgendwas total mathematisch. Ähm, also, irgendwie, ich glaube, ja, es hätte irgendwie einen Vorteil für das Instrument, wenn man, also, oder für das, den Prototypen, wenn man irgendwie versteht, was man eigentlich für Werte ausgespuckt kriegt.
+
+[00:36:09.340 - 00:36:50.240] SPRECHER_02
+Ja, ja, ja, ja, es ist auf jeden Fall absolut berechtigter und richtiger Punkt, ähm, also, Johanna meinte auch schon, dass sie das gerne irgendwie da drin hätte, ähm, aber, also, da, da müssen wir uns auf jeden Fall irgendwas, ähm, eventuell überlegen, wie wir das nicht allzu kompliziert, ähm, darstellen, ähm, aber, ja, also, müssen wir uns auf jeden Fall Gedanken machen, aber, also, den Punkt, den Punkt nehmen wir auf und, ähm, gucken dann mal. Ähm, genau, ähm, weil das jetzt hier zu Ende analysiert hat, ähm, würde ich einmal noch die, ähm, letzte Aufgabe von den Interaktionsmodis, ähm, stellen, und zwar wähle den Full Review Mode, äh, und durchlaufe die Analyse.
+
+[00:36:51.240 - 00:38:19.600] SPRECHER_01
+Okay, dann würde ich jetzt auf vollständiges Review gehen, ah, da würde ich jetzt alle, ah, und alle Sätze überprüfen, ähm, okay, ah, und dann zeigt er mir hier auch die, okay, äh, dann würde ich beim ersten Satz wieder auf, ähm, subklinisch auf bestätigen gehen, dem würde ich zustimmen. Ähm, äh, ist lernwillig, jedoch dennoch nur, äh, wird grenzt, ah, okay, aber er kann sozusagen Sätze gleichzeitig als Kompetenz, also Teile von Sätzen gleichzeitig als Kompetenz und Teile, ah, okay, das kann er, äh, dann den, ist lernwillig, würde ich, äh, dem würde ich zustimmen, ähm, also der Einschätzung, begrenzt, konzentrationsfähig, Unaufmerksamkeit, auch klinisch würde ich auch zustimmen, ähm, rasch ist er ab, auch dem würde ich zustimmen, äh, ist nicht in der Lage, dann lernst du mir jetzt um eine gewisse Zeit, würde ich auch zustimmen. Ja, und das würde ich wieder ändern, also da würde ich einmal den, äh, Subtyp verändern, in, äh, ja, auch das mit dem Aufgaben nicht fertig bekommen, ähm, und das würde ich als klinisch, äh, einschätzen wieder, für das Bearbeiten veränderter Aufgabenformen, äh, Schützung, ähm, ähm, ähm, äh, würde ich als subklinisch einordnen.
+
+[00:38:23.420 - 00:39:26.640] SPRECHER_01
+Okay, und dann komme ich zum nächsten Zeugnis, offen für neue, arbeitet gerne, dem würde ich auch zustimmen, dem ersten, dann arbeitet konzentriert und auslöslich. Also, ähm, dann würde ich auch zustimmen, also auf bestätigten klicken, äh, das würde ich als klinisches, klinisch markieren, also ändern und dann auch hier auf klinisch gehen, genau. Das zeigt Interesse, um, ähm, das würde ich auch, ähm, das ändern und auf den, den Sub, achso, ich würde noch den Subtyp ändern, äh, in Richtung Aufgaben nicht fertig bekommen und das als klinisch markieren. Die Aufgaben wären sorgfältig und genauer, weil das Arbeitstimpe noch gesteigert werden könnte, äh, als Kompetenz, okay, aber könnte ich denn theoretisch, weil das könnte man, das auf Arbeitstimpe noch gesteigert werden könnte, ähm, wurde ja, glaube ich, hier nicht markiert als potenziales Symptom.
+
+[00:39:28.240 - 00:39:30.560] SPRECHER_01
+Könnte ich das noch hinzufügen, an der Stelle?
+
+[00:39:31.660 - 00:39:36.320] SPRECHER_02
+Ähm, als, als Doppelung dann quasi, also das einmal als Kompetenz und einmal Symptom gilt?
+
+[00:39:37.100 - 00:39:44.520] SPRECHER_01
+Ja, ja, also, weil, so wie ich es jetzt sehe, wurde es ja nicht, also, kann ich das anpassen an der Stelle, oder? Äh, noch nicht leider.
+
+[00:39:45.020 - 00:39:49.180] SPRECHER_02
+Äh, genau, bestätigen, oder?
+
+[00:39:49.860 - 00:40:11.120] SPRECHER_01
+Ja, genau, bestätigen. Okay, ja, klar. Dritte Tasse, irgendwie lese ich durch neue, ja, dem würde ich zustimmen, also wieder auf bestätigen klicken, ähm, hohe Konzentrationsfähigkeit, Zielstärke und Ausdauer, genau, ist eine Kompetenz in dem Bereich, also da würde ich auch auf bestätigen klicken.
+
+[00:40:14.520 - 00:40:34.580] SPRECHER_01
+Ah, okay, aber bei den, ähm, Kompetenzen kann er das schon sozusagen, den gleichen Satz auf zwei Ebenen, ah, okay, also es geht nur bei den klinischen Markern, also bei den Symptomen nicht, den gleichen Satz sozusagen, Teil des gleichen Satzes, äh, in unterschiedliche Bereiche einzurden, oder habe ich das ebenfalls verstanden?
+
+[00:40:34.580 - 00:41:00.660] SPRECHER_02
+Ähm, also, also grundsätzlich der, ähm, also, also, das Modell guckt sich natürlich immer die Sätze an und je nachdem, ob es dann zu verschiedenen Kategorien passt, würde es dem auch zuordnen, ähm, aber halt, äh, bei Sätzen, wo es mit, also, wo der Sicherheits, ähm, der Sicherheitsgrad ein bisschen niedriger ist, wo sich das Modell unsicher ist, ähm, hat es natürlich Schwierigkeiten, auch da nochmal zwischen Kategorien, ähm, zu unterscheiden.
+
+[00:41:01.580 - 00:41:20.840] SPRECHER_01
+Ah, okay, also hier, weil es die hohe Sicherheit, ja, okay, aber dann würde ich bestätigen, äh, die Aufgaben wäre jetzt schon, sorry, für meine eigene Lösungsaufgaben würde ich auch zustimmen, und sorgfältiges Arbeiten würde ich auch bestätigen. Okay. Habe ich das gemacht, würde ich auch Ergebnisse anzeigen. Ah, genau.
+
+[00:41:21.280 - 00:41:37.200] SPRECHER_02
+Genau, super. Ähm, dann würde ich dich einfach mal ein paar, ähm, ein paar Fragen, dir ein paar Fragen stellen, äh, bezüglich des UIs, um, äh, den, den, ähm, also, die, die Experience ein bisschen abzudenken. Ähm. Wie hoch ist der Symptomscore?
+
+[00:41:39.860 - 00:41:42.400] SPRECHER_01
+Der liegt hier bei 4,0.
+
+[00:41:42.680 - 00:41:45.300] SPRECHER_02
+Mhm. Wie hoch ist der Integrated Index?
+
+[00:41:47.000 - 00:41:48.700] SPRECHER_01
+Der liegt hier bei 1,0.
+
+[00:41:48.900 - 00:41:57.540] SPRECHER_02
+Mhm. Wie hoch ist der Competenscore? Der liegt bei 3,0. Wie hoch ist die Modellsicherheit, und worauf bezieht sich dieser Wert?
+
+[00:41:59.080 - 00:42:17.540] SPRECHER_01
+Äh, also, hier sind es, äh, 77%, und so wie ich das verstanden habe, es stellt ja jetzt die Modellsicherheit, oh, ich glaube, ich weiß nicht mehr ganz, also, das könnte ich ja nachgucken, die durchschnittliche Erkenntnisicherheit des KI-Modells, ja, über die Annotation, also, ja.
+
+[00:42:18.040 - 00:42:32.300] SPRECHER_02
+Ja, genau, genau. Ja, also, ja, Entschuldigung, äh, ich wollte nicht unterbrechen, äh, es ist einfach nur, ähm, ähm, also, auf dieses I aufmerksam zu machen, also, dass es, dass man das da theoretisch nachgucken könnte. Ja. Genau, ähm, welcher Verdacht wird angezeigt?
+
+[00:42:33.760 - 00:42:35.920] SPRECHER_01
+Äh, hier ist ein Verdacht auf ADHS-Risiko.
+
+[00:42:36.400 - 00:42:44.560] SPRECHER_02
+Ähm, wie oft wurde planlose Aufgabenorganisationen erwähnt, also in wie vielen Dokumenten?
+
+[00:42:46.140 - 00:43:18.540] SPRECHER_01
+Ähm, würde ich wahrscheinlich nachgucken über entweder Statistiken, wenn man darauf geht. Ah, okay, ähm, das ist interessant, aber ich glaube, ich kann es... Äh, kann man das noch über, ähm, Details noch nachgucken? Also, ich weiß nicht, ob ich hier einen Wert rauskriege. Also, ablesen. Ah, okay, ich kann auch draufklicken. Und dann sind es 33 Prozent der Dokumente, ähm, und dann ist es eine, ähm, also wurde es einmal genannt. Also, ja.
+
+[00:43:18.540 - 00:43:22.940] SPRECHER_02
+Ähm, wie oft wurde Aufmerksamkeit erwähnt, in wie vielen Dokumenten?
+
+[00:43:22.940 - 00:43:37.620] SPRECHER_01
+Äh, dann würde ich auf Kompetenzen umstellen, ähm, und dann auf Aufmerksamkeit gehen. Ah, und es sind 67 Prozent der Dokumente, also sind es zwei Zeugnisse. Mhm.
+
+[00:43:38.780 - 00:43:44.360] SPRECHER_02
+Äh, sind die Symptome über die Zeit besser geworden? Also heißt es, dass sich der Symptomscore verringert hat?
+
+[00:43:44.360 - 00:43:49.080] SPRECHER_01
+Äh, würde ich wahrscheinlich auf Entwicklungsverlauf da oben klicken.
+
+[00:43:50.720 - 00:44:06.500] SPRECHER_01
+Ähm, und würde dem zustimmen, weil der Symptomverlauf, ja, also im Vergleich zur ersten bis zur zweiten Klasse niedriger geworden ist und im dritten, ja, gar keins mehr da war. Ja. Mhm. Wird hier die, ach so, Entschuldigung.
+
+[00:44:06.820 - 00:44:09.700] SPRECHER_02
+Äh, alles gut, also wenn du, wenn du Fragen zwischendurch hast, immer, immer gerne stellen.
+
+[00:44:10.760 - 00:44:19.540] SPRECHER_01
+Ähm, ich glaube, wir hatten ja hier kein Zeugnis der vierten Klasse, wird das hier angezeigt? Also, es wird trotzdem sozusagen angezeigt, als wäre es da gewesen?
+
+[00:44:20.380 - 00:44:43.660] SPRECHER_02
+Ähm, ja, also darüber wird es, also das ist etwas gehartcoded, also die Darstellungen, die sind immer, also vollständigkeitshalber zeigen die immer Klasse vier an. Also normalerweise würde man auch, denke ich, äh, ähm, Klasse vier dann auch hinzufügen. Ähm, aber genau, also das Diagramm ist jetzt nicht variabel.
+
+[00:44:43.660 - 00:44:51.940] SPRECHER_01
+Ähm, Entschuldigung, ich wollte mich nicht unterbrechen. Ich hatte mich nur gewundert, aber dass diese grüne Kurve zeigt die Referenz an, ja, dann macht Sinn, also.
+
+[00:44:52.380 - 00:45:01.900] SPRECHER_02
+Genau, ja, genau. Okay, ähm, genau, nächste Frage, ähm, wie hoch war der Symptomscore für Impulsivität in der zweiten Klasse?
+
+[00:45:02.000 - 00:45:24.400] SPRECHER_01
+Würde ich wahrscheinlich auf Kategorieverlauf gehen, ähm, für die Impulsivität in der zweiten Klasse und der liegt ja, also würde ich auf Impulsivität gehen und der liegt ja bei Null. Wenn ich das, also ich, ja, also es ist bei Null, also, ja.
+
+[00:45:24.720 - 00:45:29.580] SPRECHER_02
+Ja, ja, ja, ja. Ähm, wie hoch war der Symptomscore für Ablenkung in der dritten Klasse?
+
+[00:45:32.620 - 00:45:55.580] SPRECHER_01
+Äh, Symptomscore für Ablenkung in der dritten Klasse, ähm, glaube ich würde nochmal zurück auf Entwicklungsverlauf, ich muss gerade überlegen, ob, nee, stand nicht da. Ähm, dann wahrscheinlich über Details, aber nur für das Ablenken, also nur für sozusagen den Marker Ablenkung.
+
+[00:45:56.100 - 00:46:01.320] SPRECHER_02
+Also, ich, also als Tipp, ähm, es ist, es ist bei Statistiken.
+
+[00:46:03.440 - 00:46:33.420] SPRECHER_01
+Ah, okay, also, kann ich sozusagen über die, also wenn ich jetzt auf Unaufmerksamkeit gehe, kann ich da noch weiter draufklicken für die einzelnen, ah, ja, okay. Ähm, und dann würde ich auf Ablenkung gehen und in der zweiten Klasse war das, dann würde ich auf Ablenkung, also das Item gehen und da steht zwei, also, genau. Ah, okay, dann kann ich mir für die einzelnen mal angucken.
+
+[00:46:33.860 - 00:46:57.620] SPRECHER_02
+Ja, genau, aber das ist jetzt noch bei den anderen nicht, nicht implementiert, also das ist jetzt unter Unaufmerksamkeit, äh, drin als Subkriterium, ähm, deswegen, das ist noch, aber das ist auch ein Punkt, den Johanna angesprochen hat, aber, also, den müssen wir nochmal designtechnisch ein bisschen anpassen, Weil es sonst ein bisschen schwierig ist, äh, das, das zu finden. Ähm, genau. Ähm, welche Passagen im Zeugnis sind irrelevant oder zeigen Kompetenz?
+
+[00:47:00.500 - 00:47:03.020] SPRECHER_01
+Ähm, dann würde ich wahrscheinlich auf Details gehen.
+
+[00:47:05.300 - 00:47:35.420] SPRECHER_01
+Ähm, und dann kann ich ja hier auf, für das Zeugnis jeweils auf Kompetenz gehen, also, oder alles, was grün markiert ist, wäre das, was... Ähm, ja, was, ähm, Kompetenz anzeigt und alles, was irrelevant ist, ist sozusagen wahrscheinlich das, was nicht, äh, markiert ist, ähm, ja, kann ich mir so anzeigen lassen. Und ich kann wahrscheinlich, wenn ich die anderen auf, auf die anderen alle draufgehe, kann ich mir sozusagen immer nur eins an... Ähm, ja, okay, das ist, okay, genau.
+
+[00:47:36.720 - 00:47:46.820] SPRECHER_02
+Ja, genau. Ähm, auch, auch hier, also, achso, ähm, okay, genau, machen wir das mal weiter. Ähm, überarbeite Kategorie, Subtyp und Schweregrad einer Textpassage.
+
+[00:47:46.820 - 00:48:18.980] SPRECHER_01
+Ähm, kann ich das... Ähm, ich weiß, wahrscheinlich Annotationen überarbeiten und ich soll subklinisch, achso, dann würde ich hier draufklicken und das auf, das subklinisch wahrscheinlich ändern. Also da, je nachdem, ich weiß nicht, ob was, wie zufolge auch was es gestellt wird, aber darüber würde ich es ändern.
+
+[00:48:19.420 - 00:48:29.220] SPRECHER_02
+Mhm, genau, genau. Also, wir können hier einfach mal, äh, ganz, ganz willkürlich einfach irgendwas, irgendwas, äh, einstellen. Ähm, genau.
+
+[00:48:32.100 - 00:48:41.140] SPRECHER_02
+Ähm, okay, genau. Versuche, eine Aussage im Ergebnis oder Report bis zur zugrunde liegenden Zeugnispassage zurückzuverfolgen.
+
+[00:48:44.380 - 00:48:47.140] SPRECHER_01
+Okay, also, welchen...
+
+[00:48:49.000 - 00:48:54.960] SPRECHER_01
+Äh, also eine, kannst du, glaube ich, noch mal die Frage wiederholen, eine Aussage im Report?
+
+[00:48:55.720 - 00:49:01.980] SPRECHER_02
+Genau, eine Aussage im Ergebnis oder Report, also, gern im Report, äh, bis zur zugrunde liegenden Zeugnispassage zurückzuverfolgen.
+
+[00:49:01.980 - 00:49:09.140] SPRECHER_01
+Okay, also, würde ich wahrscheinlich auf Analyse-Details gehen.
+
+[00:49:13.380 - 00:49:31.120] SPRECHER_01
+Achso, achso, ich hätte jetzt in dem Report... Ja, also, ich hätte jetzt einfach darüber, über die erkannten Segmente, also haben wir hier das Segment und die zugehörige eingeschlossene Kategorie, also, dass es jetzt eine Kompetenz ist. Ja, da hat es darüber gemacht.
+
+[00:49:31.480 - 00:49:41.480] SPRECHER_02
+Mhm. Genau, also quasi werden wir jetzt, ähm, es lernen willig, dennoch sind wir grenzkonzentrationswillig. Äh, Kompetenz von 80 Prozent Kompetenz. Und dann...
+
+[00:49:42.540 - 00:49:45.440] SPRECHER_01
+Achso, ja, hier könnte ich's... Ah, kann ich's auch nachordnen können.
+
+[00:49:45.880 - 00:49:55.620] SPRECHER_02
+Genau, genau. Ähm, okay. Super, genau. Ähm, ich hab's schon ein bisschen vorweg genommen, aber genau. Ähm, export... Ich exportiere den Reports als PDF.
+
+[00:49:56.920 - 00:50:01.700] SPRECHER_01
+Und dann würde ich auf Export klicken und dann Reporter drunterladen.
+
+[00:50:03.060 - 00:50:13.640] SPRECHER_02
+Genau. Ähm, lass dir alle bisherigen Analysen anzeigen. Ähm, ja. Sorry. Äh, lass dir alle bisherigen Analysen anzeigen.
+
+[00:50:16.720 - 00:50:40.120] SPRECHER_01
+Ähm, dann würde ich wahrscheinlich... Also entweder, also über den Report kann ich ja sozusagen auch alles, was passiert ist, wenn ich das jetzt richtig verstehe, angucken. Ah, und auf, äh, ja, frühere Analysen kann ich auch klicken, um zu gucken, was ich gemacht habe. Ah, okay, und dann kann ich jeweils, ah, die Zeugnisse, die ich eingefügt habe,
+
+[00:50:40.120 - 00:50:59.960] SPRECHER_02
+öffnen. Ah. Genau, genau. Ähm, das ist jetzt aber nur, äh, in der Browsersitzung, ähm, die... Also in einer Browsersitzung, das ist noch nicht persistent gespeichert, äh, aber das war auch ein Punkt, ähm, den wir... Also den wir auch als Frage aufgenommen haben, aber genau, dazu, dazu kommen wir noch später. Ähm, genau. Starte eine neue Analyse.
+
+[00:51:02.420 - 00:51:09.100] SPRECHER_01
+Äh, dann würde ich auf neuer Upload gehen und dann neue Dateien da ablegen.
+
+[00:51:09.600 - 00:51:56.400] SPRECHER_02
+Genau, perfekt. Okay, genau, ähm, dann wäre das erstmal, ähm, dann, also, dann sind wir erstmal durch, äh, mit dem, mit dem Praxistest, äh, von dem Tool. Ähm, weil ich gerade sehe, dass der Anruf in acht Minuten endet, ähm, weil ich kein, kein Premium habe für, äh, sämtliche Meeting-Programme, ähm, würde ich gleich, äh, nochmal einen Link schicken für, für ein neues Meeting. Ähm, ähm, ähm, ähm, ähm, ich, äh, ich weiß gar nicht, wie wir das, äh, also ob, ähm, sollen wir jetzt schon rüberspringen, oder?
+
+[00:51:58.540 - 00:51:59.600] SPRECHER_02
+Können wir machen.
+
+[00:52:03.600 - 00:52:58.840] SPRECHER_01
+Ja, aber ich glaube, das könnte ich noch mal. Okay, dann, äh, sehen wir uns gleich wieder, ja? Ja, super.
+
+[00:52:59.100 - 00:52:59.880] SPRECHER_02
+Super, dann, bis gleich.
+
+[00:52:59.880 - 00:53:03.700] SPRECHER_01
+Super, dann, bis gleich.
+
+[00:53:03.700 - 00:53:04.280] SPRECHER_UNBEKANNT
+Super, dann, bis gleich.
+
+[00:53:04.280 - 00:53:34.260] SPRECHER_02
+Vielen Dank.
+
+[00:53:34.280 - 00:55:04.260] SPRECHER_UNBEKANNT
+Vielen Dank. Vielen Dank. Vielen Dank.
+
+[00:55:04.280 - 00:55:37.620] SPRECHER_02
+Vielen Dank. Genau. Hast du bisher irgendwelche Fragen?
+
+[00:55:40.960 - 00:56:10.100] SPRECHER_01
+Ich glaube, ich hatte nur gerade von der Kollegin die Anmerkung, was, glaube ich, nochmal ganz viel war bezüglich der Modellsicherheit. Sie nochmal sagte, dass man vielleicht ja auch gucken könnte, solche Konzepte, die wir haben, irgendwie mit Sensibilität, Spezifität, Konfidenzintervall, dass man das ja auch irgendwie nutzen könnte, eventuell, um das zu erklären. Und auch vielleicht ja auch nochmal Unterschiede oder irgendwie klar zu machen, weil ich glaube sonst, also, ja, ich glaube den Punkt, wie man irgendwie diese Modellsicherheit nochmal erklären könnte.
+
+[00:56:10.640 - 00:56:18.020] SPRECHER_02
+Okay, okay, okay, okay. Ja, das ist auf jeden Fall ein guter Punkt, den nehmen wir mit. Danke dafür für den Tipp auf jeden Fall.
+
+[00:56:19.640 - 00:56:44.720] SPRECHER_02
+Okay, genau. Okay, genau. Dann würde ich kurz nochmal von unserer Seite ein paar Kernfragen dir stellen bezüglich der persistenten Speicherung, die ich schon vorhin angesprochen habe. Reicht es aus, den Report in der elektronischen Patientenakte abzulegen oder sollten Dokumente und Analysen zusätzlich dauerhaft im Tool gespeichert werden und später erneut aufgerufen werden? Also, speichert ihr das irgendwie auf eurer Datenbank ab oder löscht ihr die sofort?
+
+[00:56:47.760 - 00:57:25.780] SPRECHER_01
+Ne, eigentlich wird es solche Dokumente, naja, es wird meistens zwischengespeichert, auch, also sozusagen eher auf dann dem PC dann direkt und dann in die Patientenakte gepackt. Ja, aber ich weiß nicht, inwiefern es notwendig ist, das nochmal über so ein Programm zwischenzuspeichern. Ich könnte mir vorstellen, dass das auch vielleicht eher ungerne, also gerade weil es ja dann auch wahrscheinlich Namen und wirklich drinstehen, was man ja bei anderen Programmen auch nicht unbedingt, also so in unseren Testauswertungsprogrammen auch nicht unbedingt machen würde, mit Klarnamen zu arbeiten. Weiß ich nicht, ob das notwendig wäre, das darüber zu speichern.
+
+[00:57:26.380 - 00:57:27.320] SPRECHER_02
+Okay, okay, alles klar.
+
+[00:57:28.980 - 00:57:42.980] SPRECHER_02
+Bezüglich eines Bike Uploads, sollte das Tool den gemeinsamen Upload und die automatische Verarbeitung mehrerer Zeugnisse ermöglichen, also von mehreren Personen, wäre dies vor allem für mehrere Zeugnisse derselben Person oder auch für Dokumente mehrerer Personen hilfreich?
+
+[00:57:45.760 - 00:58:17.200] SPRECHER_01
+Also Dokumente einer Person, ja, also wenn ich jetzt acht, wenn ich einen kompletten Datensatz habe, aber ich glaube, mehrerer Personen gleichzeitig ist, glaube ich, gar nicht unbedingt, also gleichzeitig nicht unbedingt nötig, weil, also die Arbeitsweise schon, also zumindest meine Arbeitsweise schon eher dann ist, ein Patient nacheinander. Also man selten Fälle hat, wo man jetzt am gleichen Tag fünf verschiedene Zeugnisse, glaube ich, auswertet, also ausgemacht, das rein, also würde ich jetzt sagen, wäre nicht unbedingt notwendig.
+
+[00:58:17.520 - 00:58:18.420] SPRECHER_02
+Okay, okay, okay, alles klar.
+
+[00:58:20.120 - 00:58:23.300] SPRECHER_02
+Genau, nochmal bezüglich der drei Review-Modi.
+
+[00:58:24.860 - 00:58:32.480] SPRECHER_02
+War klar, worin sich Quick, Prioritized und Full Review unterscheiden? Für welche Fälle würden Sie welchen Modus verwenden? Oder du, sorry.
+
+[00:58:34.980 - 00:58:59.620] SPRECHER_01
+Ich glaube, den, die zwei, also den Full Review und den Prioritized, also ich glaube, das habe ich schon verstanden, einmal so, dass er sozusagen das eine, das mit, die, glaube ich, mit 75-prozentiger Sicherheit schon festgelegten, schon vor, sozusagen bearbeitet und den Rest sozusagen, immer nur noch den Rest, sag ich jetzt mal, mithelfen müsste und der andere sozusagen, die voll, also dem Einzelnen nochmal zustimmen müsste.
+
+[00:59:01.320 - 00:59:29.400] SPRECHER_01
+Und sozusagen, ich glaube, ich habe jetzt aber noch nicht ganz im Kopf, was dann der Quick Review ist, also da würde ich ja nicht nochmal eine eigene Einschätzung geben und sehe halt direkt die Scores, aber die sind dann sozusagen aus dem, was das Modell über alle, auch je nach Sicht, also unabhängig davon, wie sicher sich das Modell ist, berechnet. Ah, okay, okay, ja. Und ich glaube, die Frage der Notwendigkeit der Scores war auch da drin.
+
+[00:59:31.320 - 00:59:48.540] SPRECHER_01
+Ich weiß nicht, inwiefern man den Quick Review unbedingt bräuchte. Also, ja, ich glaube, es kommt irgendwie auf das Zeugnis an, aber so würde ich sagen, ist vielleicht diese Analyse oder dieser priorisierte Review ja nicht viel langsamer.
+
+[00:59:55.100 - 01:00:10.780] SPRECHER_01
+Ja, ich glaube, jetzt, also aus meiner Perspektive ist es ganz gut, dass nochmal dieses Modell nochmal ein bisschen, weil man ja auch besser dann sieht, wie sozusagen das Modell selber arbeitet. Aber ich kann mir schon vorstellen, dass es auch Vorteile haben kann, den Quick Review zu haben.
+
+[01:00:12.400 - 01:00:51.360] SPRECHER_02
+Ja, also der Quick Review Mode ist einfach nur für die Fälle, falls sich das Modell irgendwie zu, keine Ahnung, 96 Prozent sicher ist und dass man da halt die Zeit einfach komplett einsparen möchte und dann das Zeugnis einfach nur durchwischt quasi. Aber ich kann es auf jeden Fall von den Ostperspektiven der Kliniker verstehen, dass man natürlich da immer nochmal drüber gucken möchte, wie sich das Modell dann tatsächlich entschieden hat. Deswegen, also natürlich ist der Fokus von dem ganzen Projekt ja, dass Zeit eingespart wird und das ganze Zeit effizienter gelöst wird. Aber mit dem Quick Review Mode, dafür müsste sich ja das Modell extrem, extrem sicher sein. Dementsprechend, ob der dann so oft verwendet wird, ist natürlich dann eben nochmal eine andere Frage.
+
+[01:00:53.240 - 01:01:03.060] SPRECHER_01
+Und es ist auch die Frage, wenn das Modell anzeigt, dass es 100 Prozent oder 99 Prozent sicher ist und ob der Kliniker sich auch 100 Prozent sicher ist, dass das Modell sicher ist. Ja, genau, genau, genau.
+
+[01:01:03.060 - 01:01:21.480] SPRECHER_02
+Bezüglich Auswahl des Modus, sollten Clinicians den Modus selbst auswählen oder sollte das System auf Grundlage der Modellunsicherheit einen Modus empfehlen? Müsste diese Empfehlung immer übersteuerbar sein?
+
+[01:01:23.120 - 01:01:49.020] SPRECHER_01
+Ich würde schon sagen, dass das übersteuerbar sein sollte. Also ich kann mir einfach vorstellen, dass das Vertrauen in diese App einfach erhöhen würde, wenn ich selber auswählen kann, was ich mache. Aber sowas wie eine Empfehlung macht, glaube ich, schon irgendwie Sinn, gerade wenn dann ja auch klar ist, was diese Modellsicherheit eigentlich ist und worauf das beruht. Genau, okay. Hilfreich sein könnte.
+
+[01:01:49.680 - 01:01:58.680] SPRECHER_02
+Okay, das heißt einfach nur so am Ende der Analyse irgendwie farblich hervorheben, das würde das LM oder das KE-Modell empfehlen.
+
+[01:02:00.800 - 01:02:12.340] SPRECHER_01
+Ja, in Bezug auf die, ja, könnte ich mir schon vorstellen, ja. Wäre wahrscheinlich gut, wenn man es begründen würde, also weil wir die Modellsicherheit von diesem, das, jens haben, ne, aber sonst kann ich mir vorstellen, dass es hier praktisch ist.
+
+[01:02:12.640 - 01:02:13.580] SPRECHER_02
+Okay, okay, alles klar.
+
+[01:02:15.900 - 01:02:30.120] SPRECHER_02
+Bezüglich der Qualität der Priorisierung hat der Prioritized Review tatsächlich die Stellen hervorgehoben, die sie, die du zuerst oder besonders gründlich prüfen würden. Wurden relevante Stellen nicht ausreichend priorisiert?
+
+[01:02:35.080 - 01:02:54.860] SPRECHER_01
+Jetzt dann ja auch im Vergleich zum Folie würde ich, glaube ich, sagen, nicht, weil ich darf die Stellen, die unklarer waren, hat ja schon erkannt. Aber ich habe jetzt natürlich auch das Zeugnis, das ich vorher sozusagen vorliegen habe, dass ich sozusagen vorher gucken könnte, wo irgendwie Unsicherheiten gewesen wären. Aber ich würde schon auch sagen, dass das die Punkte waren, ja, wo ich das erwarten würde.
+
+[01:02:57.020 - 01:03:21.180] SPRECHER_02
+Genau, weil das ein Punkt ist, den ich vorher noch ansprechen wollte. Also das Modell hatte tatsächlich auch noch Probleme, bestimmte Textpassagen zu erkennen, also zum Beispiel schwankende Aufmerksamkeit und sehr kurze Konzentrationsphasen lassen, ihn den Unterricht nur teilweise verfolgen, wäre ja theoretisch ein Symptom, aber das hat es halt wirklich überhaupt nicht, also als irrelevant abgestempelt.
+
+[01:03:21.680 - 01:03:29.360] SPRECHER_01
+War mir jetzt nicht klar, aber ja, das wäre ja relevant, wenn es vorher da gewesen wäre, ja, genau.
+
+[01:03:29.360 - 01:03:36.360] SPRECHER_02
+Ja, genau, genau, genau. Also das ist, da ist leider das KI-Modell auch noch ein bisschen schwächlich, aber ja, genau.
+
+[01:03:38.520 - 01:03:46.960] SPRECHER_02
+Zur Darstellung der Unsicherheit. Reicht eine Modellsicherheit für die gesamte Analyse oder benötigen die Unsicherheitswerte pro Dokument, Kategorie oder Textpassage?
+
+[01:03:49.860 - 01:04:33.040] SPRECHER_01
+Also jetzt war es ja schon bei diesem, wenn man es anklingt, ja schon für die einzelnen Items ja schon angegeben. Ich glaube, es ist schon sinnvoll, aber auch wieder bezüglich dessen, dass ja erstmal auch klar sein muss, was die Modellsicherheit irgendwie da ist. Aber ich glaube, es kann schon Sinn machen, das anzuzeigen, um auch selber zu sehen, wo sich das Modell irgendwie klarer ist und wo vielleicht unklarer ist. Also, ich könnte mir vorstellen, dass einfach das Verständnis des Ganzen irgendwie auch ganz hilfreich ist. Ob man das immer bräuchte, weiß ich jetzt nicht. Also wahrscheinlich in der Nutzung dann irgendwann, wenn man einfach die Zeugnisse eingibt, aber ich glaube, ich glaube, irgendwie Informationen, die man hat, die vielleicht jetzt auch nicht so viel Platz wegnehmen, können auch nicht schaden.
+
+[01:04:33.360 - 01:04:58.160] SPRECHER_02
+Ja, ja, okay, ja, ja, ja, guter Punkt. Genau, also hier ist, also genau für Textpassage und die gesamte Analyse haben wir ja schon die Anzeige. Nur was halt jetzt so konkret interessant wäre, wäre so pro Dokument, ob wir da nochmal vielleicht irgendwie in einer bestimmten Anzeige anzeigen sollten, wie sicher sich das Modell pro Dokument vielleicht wäre.
+
+[01:04:58.160 - 01:05:06.480] SPRECHER_01
+Ja, ja, ja, achso, ich wollte jetzt...
+
+[01:05:06.480 - 01:05:10.980] SPRECHER_02
+Entschuldigung, ja, also ich würde nur sagen, also wäre das hilfreich?
+
+[01:05:15.060 - 01:05:20.440] SPRECHER_01
+Ja, ja, man könnte sich ja irgendwie vorstellen, wenn jetzt zum Beispiel ein Zeugnis deutlich schlechter...
+
+[01:05:22.560 - 01:05:43.160] SPRECHER_01
+Also manchmal würde man es ja nicht rausnehmen, aber das könnte ich mir spannend vorstellen, weil man ja dann auch irgendwie nochmal die Möglichkeit hätte, sich das Zeugnis selber anzugucken, wenn es auch aufs Zeugnis bezogen ist. Ja, doch, also fände ich interessant. Ja, ich glaube, es ist nice to have, aber vielleicht ist es auch nicht, ja, super relevant. Aber ich glaube, es könnte sinnvoll sein, das zu haben.
+
+[01:05:43.560 - 01:05:55.980] SPRECHER_02
+Okay, okay. Ja, also nicht nur, dass wir dann alles plötzlich mit Modellsicherheitsprozentangaben alles voll klatschen und dann plötzlich nicht mehr ganz transparent ist, was was gemeint ist oder worauf sich was bezieht.
+
+[01:05:57.600 - 01:05:58.340] SPRECHER_02
+Aber okay, okay.
+
+[01:05:58.680 - 01:06:08.160] SPRECHER_01
+Vielleicht musst du das ja dann auch noch klar... Also ja, einmal mit Modellsicherheit, aber ich meine, worauf sich das jeweils dann bezieht. Also, das ist das, dass man es abrufen könnte, ja.
+
+[01:06:08.480 - 01:06:30.140] SPRECHER_02
+Ja, ja, dann irgendwie so parallel mit Informationen eben, worauf sich das bezieht, ja. Okay, genau. Notwendige Kontrolle. Welcher Fehler dürfen auch im Quick Review keinesfalls ungeprüft bleiben? Beispielsweise übersehende Symptome, falsche Evidenzzuordnungen, Doppelzählungen oder falsche Schweregrade?
+
+[01:06:32.820 - 01:06:43.020] SPRECHER_01
+Ja, wahrscheinlich alles davon. Also, ich glaube, das ist ja auch irgendwie das Problem, was dieser Quick Review irgendwie hat.
+
+[01:06:45.640 - 01:07:03.860] SPRECHER_01
+Aber ich weiß halt nicht, wenn man das nutzen würde, also ich meine, man hat ja immer auch die Option sozusagen in den vollständigen Review dann zu gehen, um das darüber zu klären. Aber ich glaube, es wäre schon irgendwie wichtig, dass der Quick Review sozusagen das Bestmögliche da rausholt.
+
+[01:07:05.780 - 01:07:13.440] SPRECHER_01
+Ich weiß nicht, kann man sich da auch nochmal an... also da konnte man auch sehen, was wo zugeordnet wurde dann in dem, was man exportiert hat, oder?
+
+[01:07:14.480 - 01:07:19.060] SPRECHER_02
+Ja, genau. Es macht ja die Tabellen quasi, die Betriebspassagen und genau.
+
+[01:07:20.520 - 01:07:30.480] SPRECHER_01
+Ja, okay. Also dann könnte man es ja schon auch nachvollziehen und im Endeffekt, wenn man sich da was anderes wünscht, ja nochmal einen anderen, also den priorisierten oder vollständigen Review gehen.
+
+[01:07:30.780 - 01:07:44.360] SPRECHER_02
+Ja, genau. Gut. Aufwand und Qualität. Welcher Modus bietet das beste Verhältnis zwischen Zeitaufwand und ausreichender Prüfqualität? Wie viel Zeit wäre für einen typischen Fall maximal vertretbar?
+
+[01:07:47.300 - 01:08:25.360] SPRECHER_01
+Na gut, also ich meine, jetzt machen es ja auch nur drei Zeugnisse, aber im Normalfall hat man ja dann wahrscheinlich irgendwie... also im Idealfall, wenn dann auch wirklich alle vorliegen, wahrscheinlich normalerweise irgendwie sechs bis zehn Zeugnisse, deswegen wird wahrscheinlich der Zeitaufwand nochmal höher. Ich könnte mir vorstellen, dass das Priorisierte eigentlich irgendwie das Angenehmste sein könnte, weil man halt irgendwie einen Teil noch selber machen kann und da auch das machen kann und sozusagen die Unsicherheit sieht. Aber die, wo sich das Modell relativ sicher ist, nicht mehr ändern müsste. Also ich glaube, maximaler Zeitaufwand...
+
+[01:08:27.480 - 01:08:56.040] SPRECHER_01
+Na gut, das Modell, also diese Durchführung ist deutlich schneller, als wenn man das Ganze händisch durchführen würde mit dem Bogen. Aber ich glaube, im Vergleich zu dem, wie Zeugnisse normalerweise genutzt werden, das einmal quer gelesen wird, also sozusagen in der Praxis häufig einfach quer gelesen wird und dann mal geguckt wird, was da ist, wären, glaube ich, schon in zehn Minuten eigentlich mit das Maximale, also in Bezug auf so eine breite Masse, die das vielleicht nicht so ausführlich macht.
+
+[01:08:57.300 - 01:08:58.480] SPRECHER_02
+Okay, okay, alles klar.
+
+[01:09:01.740 - 01:09:11.820] SPRECHER_02
+Dann noch bezüglich weiterer Reduktion des Aufwands. Welche Prüfschritte könnte das System noch stärker automatisieren oder weglassen, ohne dass die Ergebnisqualität aus deiner Sicht zu stark sinkt?
+
+[01:09:17.840 - 01:09:25.160] SPRECHER_01
+Ich weiß gar nicht, ob man unbedingt was weglassen. Also ich glaube, mir würde gerade nichts einfallen, was man potenziell weglassen könnte.
+
+[01:09:26.720 - 01:09:41.000] SPRECHER_02
+Ja, okay. Achso, es ist eine schwierige Frage in dem Sinne, weil es ja... Ja, also, ja, okay. Ja, also, genau. Okay.
+
+[01:09:45.260 - 01:10:08.520] SPRECHER_02
+Genau, dann noch ein paar Fragen zum Vertrauen in das Modell. Kannst du dir vorstellen, ähm, oder erstmal, erstmal, ein hypothetisches Szenario. Stell dir vor, der Quick Review zeigt eine hohe Modellsicherheit und keine besonders unsicheren Passagen. Würdest du den Report nach einer kurzen Plausibilitätsprüfung übernehmen? Warum oder warum nicht?
+
+[01:10:15.780 - 01:11:00.380] SPRECHER_01
+Nee, könnte mir schon vorstellen, ja. Also, ja, ich glaube, wahrscheinlich irgendwie auch aus Zeitgründen könnte man sich das schon vorstellen. Also, also, um einfach die einfachen Nutzung, wenn das sozusagen mir das Modell irgendwie bekannt ist und auch was es fußt. Also, grundsätzlich und würde ich es wahrscheinlich schon machen. Aber ich glaube, das ist auch ein bisschen davon abhängig, was ich vorher für Erfahrungen mit der Zuordnung gemacht habe. Also, ich glaube, ich würde es jetzt nicht beim ersten Mal machen, einfach aus dem Grund, dass ich erst verstehen wollen würde, wie das funktioniert und wie gut es dann funktioniert. Und wenn ja Anzeige, 100% Modellsicherheit. Also, ich glaube, irgendwie eher aus meinem so das zu verstehen zu wollen. Aber dann könnte ich mir schon vorstellen, das zu übernehmen.
+
+[01:11:00.900 - 01:11:28.440] SPRECHER_02
+Ja, okay, okay, okay, okay. Also, gibt es da irgendeine bestimmte Prozentanzahl von der Modellsicherheit, die du, ab der du es irgendwie machen würdest? Weil, also, wenn ich mir jetzt vorstellen würde, das Modell zeigt irgendwie 99% an, da würde mich tatsächlich immer noch diese eine Prozent jucken. Und ich würde trotzdem gerne sehen wollen, wo sich das Modell unsicher ist. Aber, also, wie stehst du dazu?
+
+[01:11:29.460 - 01:12:10.180] SPRECHER_01
+Nee, ich glaube nicht, dass es da was geben. Also, ich glaube, weil ich einfach diesen Prozentsatz, also, ich glaube, dieses Thema, also, die Modellsicherheit einfach nicht einschätzen kann. Und, also, ja, genau, dieser Selbstums-Ein-Prozent ist nicht einschätzen könnte, was die Sicherheit ist. Und ja auch, ich glaube, von meinem Gefühl etwas, wenn das Modell sagt, es ist 100%, dann kann ich dem ja immer noch nicht zustimmen. Also ich glaube, dass ich dann mit einem Zahlenwert, also ich jetzt nicht sagen könnte, ab 90% würde ich es wie immer machen, aber ab 80% würde ich es keinen Fall machen. Also ich glaube, dass ich dafür mit diesen Prozentzahlen dann einfach zu wenig anfangen kann.
+
+[01:12:10.440 - 01:12:23.560] SPRECHER_02
+Okay, okay, okay. Ja, okay, okay. Verstehe ich, verstehe ich. In welchen Fällen würdest du unabhängig von der angezeigten Sicherheit immer ein Full Review durchführen? Also das ein bisschen so an die Frage angeht.
+
+[01:12:29.820 - 01:13:24.680] SPRECHER_01
+Ja, ich glaube, der ist ja wieder, ich glaube, es gar nicht unbedingt von der Modellsicherheit unbedingt abhängig machen würde, aber ich glaube, vielleicht ja auch an Fällen, also ich könnte mir ja schon vorstellen, dass man vorher das Zeugnis nochmal querliest, also bevor man es auch dann ja einfügt und ich glaube, vielleicht auch Fällen, wo es einem selber unsicher ist. Also ich glaube, es ist dann vom Fall tatsächlich abhängig, wo vielleicht gar nicht so klar ist, ob das Ganze jetzt unbedingt in die ADHS-Richtung ist oder vielleicht noch was anderes. Und ja, vielleicht vom Zeitaufwand ein bisschen abhängig, ja. Und vielleicht ja auch irgendwie in Fällen, wo, also von den Scores auch jeweils, also wenn ich eine hohe Symptomscore habe, aber gleichzeitig auch super hohen Kompetenzscore habe, dann ja wahrscheinlich einen unabhängigen Integrated Index, aber irgendwie so, wo das Gesamtbild irgendwie ein bisschen unschlüssig ist. Also abhängig der Scores irgendwo.
+
+[01:13:25.520 - 01:13:26.660] SPRECHER_02
+Ja, ja, guter Punkt.
+
+[01:13:28.720 - 01:13:48.060] SPRECHER_02
+Genau, welche Nachweise bräuchtest du, damit die angezeigte Modellsicherheit für dich handlungsrelevant wird? Also bräuchtest du irgendwie die konkrete mathematische Berechnung, wie das Modell das Ganze berechnet hat oder irgendeine wörtliche Erklärung oder?
+
+[01:13:50.060 - 01:13:55.920] SPRECHER_01
+Ja, ich glaube schon eine wörtliche Erklärung, also ich glaube eine mathematische Formel könnte ich hier nicht mit anfangen.
+
+[01:13:56.560 - 01:13:56.980] SPRECHER_02
+Ja, okay.
+
+[01:13:57.860 - 01:14:14.940] SPRECHER_01
+Also würde vielleicht auch eher, also ich kann mir vorstellen, bei mir eher so ein bisschen auf Ablehnung der Modellsicherheit, also weißt du, ich verstehe es nicht und dann denke ich, ach, weiß ich nicht, kann ich irgendwie nicht nachvollziehen. Also vielleicht eine eher wörtliche Beschreibung würde, wäre es vielleicht, ja.
+
+[01:14:15.300 - 01:14:16.240] SPRECHER_02
+Okay, okay, okay, okay.
+
+[01:14:17.880 - 01:14:24.720] SPRECHER_02
+Ist ausreichend klar, dass das Ergebnis ein Baustein der Diagnose und keine anständige ADHS-Diagnose ist?
+
+[01:14:26.660 - 01:14:52.400] SPRECHER_01
+Ja, also ich glaube, weil die Zeugnisse jetzt, also irgendwo ein Baustein sind, aber jetzt auch nicht den riesengroßen, also Wert in der Diagnostik haben, also als ein Teil, aber mir wäre klar, dass das jetzt nicht so ist. Und ich glaube, ich finde auch die Anzeige gut, dass das ein ADHS-Risiko ist und nicht ADHS-V an ADHS nicht. Also, ja, ich glaube, das macht es nochmal ein bisschen besser, ja.
+
+[01:14:52.680 - 01:14:54.080] SPRECHER_02
+Okay, okay, okay, okay, sehr gut.
+
+[01:14:55.840 - 01:15:32.800] SPRECHER_02
+Achso, genau, nur weil Johanna hatte, glaube ich, nicht nur, glaube ich, Johanna hatte auch erwähnt, dass natürlich in solchen Textpassagen auch Hinweise auf andere Diagnosen schließen könnten. Dementsprechend war sie da so ein bisschen auch Team, könnte man irgendwie einbauen, dass das Tool dann auch auf andere Diagnosen hinweist. Aber genau, also das ist auch nochmal so ein großer Punkt, aber das Tool ist ja primär für jetzt ADHS-Diagnose. Und da ist halt so ein bisschen die Frage, ob man...
+
+[01:15:32.800 - 01:16:09.680] SPRECHER_01
+Ja, also ich glaube, irgendwo wäre das vielleicht irgendwas, aber ich glaube, ich kann mir nur gerade nicht vorstellen, dass man, also man findet schon Hinweise auf andere Störungen auch ganz gut in Zeugnissen, aber ich weiß nicht, also ich finde es in Bezug auf die Aufmerksamkeit deutlich leichter oder deutlich näher dran, als das bei anderen Störungen ist. Also ich glaube, das wäre vielleicht irgendwie ein wertvoller Hinweis, aber ja, ich glaube, Zeugnisse werden bisher auch bei anderen Störungen nicht in dem Ausmaß genutzt. Also deswegen weiß ich nicht, ja, welchen unschüssig, welchen großen Wert das hätte. Also, ja.
+
+[01:16:11.780 - 01:16:19.520] SPRECHER_02
+Dann noch ganz kurz zum Feedback zu unseren Prototypen. Was war der größte praktische Mehrwert des Tools?
+
+[01:16:19.960 - 01:16:48.420] SPRECHER_01
+Na ja, gut, dass ich das Ganze, die ich selber hätte auswerten müssen und auch wie das so dargestellt bekommen. Also ich glaube, nicht nur die Scores alleine selbst sind relevant, sondern irgendwie, dass ich dann, also auch Textpassagen markiert bekomme, die Auswertung fand ich relativ gut und auch schauen kann, ja, was wo eingeordnet wird. Und ja, ich weiß gar nicht, so Verläufe über die Zeit sind zwar, also kann ich mir auch vorstellen, dass das relevant ist, gerade auch so für eine Verlaufsdiagnostik.
+
+[01:16:49.960 - 01:16:58.180] SPRECHER_01
+Und ja, aber ich glaube vor allem so, ja, dass mir ja irgendwie Aufwand erspart bleibt und ich relativ einfach die Sources in der Zeit bekomme.
+
+[01:16:58.780 - 01:17:05.160] SPRECHER_02
+Okay, okay. Was wäre im Arbeitsalltag das größte Hindernis für die Nutzung?
+
+[01:17:09.200 - 01:18:02.100] SPRECHER_01
+Ja, also ich glaube allgemein Abläufe, dass ich ja sozusagen die Zeugnisse schon dann in dem Moment einscannen müsste. Also ich glaube, das passiert halt teilweise, weil wir zum Beispiel noch, also in der Ambulanz, in der ich arbeite, noch Papierakten führen, die dann nachträglich erst eingescannt wurden, nachdem eigentlich so die Diagnostik und Auswertung gelaufen ist. Das müsste man natürlich dann irgendwie anpassen. Also, ja, ich glaube, das wäre ein Hindernis, ja, und vielleicht ja auch allgemeine Fragen, wie dann auch wieder auf diese personenbezogenen Daten abspielen. Also, ich meine, das wären vielleicht eher auch grundlegende Fragen und irgendwie, ja, wo lade ich irgendwie, also darf ich das eigentlich hochladen oder, aber ich meine, das wäre ja, was man vorher geklärt hätte, bevor man es nutzen würde, deswegen, ja. Also, ich glaube eher so ein bisschen dieses, dass die Daten halt eingescannt vorliegen müssen.
+
+[01:18:02.720 - 01:18:03.400] SPRECHER_02
+Okay, okay.
+
+[01:18:05.400 - 01:18:10.440] SPRECHER_02
+Wenn vor der nächsten Version eine Sache geändert werden könnte, welche sollte das sein?
+
+[01:18:16.920 - 01:18:26.140] SPRECHER_01
+Ich glaube vielleicht, dass man noch Dinge selber anmerken kann, also sozusagen weitere Auffälligkeiten selber hinzufügen kann, fände ich noch richtig.
+
+[01:18:26.620 - 01:18:27.340] SPRECHER_02
+Ja, ja, ja.
+
+[01:18:29.200 - 01:18:31.740] SPRECHER_02
+Gab es etwas, das unbedingt unverändert bleiben sollte?
+
+[01:18:35.400 - 01:18:55.440] SPRECHER_01
+Wüsste ich jetzt, glaube ich, also nicht, weil es irgendwie irgendwas nicht, also schlecht war, aber ich glaube, ich hätte jetzt nicht den einen Punkt, den ich sagen könnte, der unbedingt bleiben müsste. Okay, okay. Also, die Auswahl zwischen den verschiedenen Auswertungsmodi würde ich jetzt frei behalten, also aus meinem persönlichen, aber.
+
+[01:18:55.820 - 01:19:11.900] SPRECHER_02
+Mhm, mhm, mhm, okay, okay, ähm, genau, ähm, noch eine letzte Frage, glaube ich. Ähm, gibt es einen wichtigen Fall, äh, eine Fehlerquelle oder eine Anforderung, die im Interview jetzt noch nicht angesprochen wurde?
+
+[01:19:14.720 - 01:19:18.440] SPRECHER_01
+Hm, ähm, ich überlege gerade.
+
+[01:19:23.300 - 01:20:01.240] SPRECHER_01
+Würde eigentlich sagen, nicht. Okay. Also, ich glaube, das mit denen auch, was ich dann am Anfang gesagt habe, mit denen, der Anzahl der Zeugnisse, die anzugeben und vielleicht auch nochmal anzugeben, also es gibt ja auch Bildungsempfehlungen sozusagen, die manchmal anstelle, sozusagen in der dritten Klasse für die weiterführenden Schule anstelle von einem Zeugnis oder zusätzlichen Zeugnis gegeben hat, dass man da auch vielleicht noch anmerkt, was man eigentlich eingeben könnte. Also sozusagen Anmerkzeugnisse und ob sowas wie eine Bildungsempfehlung, weil manchmal ist dann zum Beispiel in der dritten Klasse kein Text im Zeugnis, das dann aber auf einem zusätzlichen Dokument dann, ob ich das überhaupt angeben könnte.
+
+[01:20:01.620 - 01:20:03.260] SPRECHER_02
+Ah, okay, okay.
+
+[01:20:03.620 - 01:20:11.020] SPRECHER_01
+Also, das vielleicht auch mal als Info auch zu geben, irgendwie, was ich potenziell einfügen könnte und womit das System arbeiten kann.
+
+[01:20:11.340 - 01:20:20.180] SPRECHER_02
+Ja, okay, okay, okay. Aber also grundsätzlich das Tool deckt trotzdem grundsätzlich alles Nötige ab.
+
+[01:20:21.000 - 01:20:45.640] SPRECHER_01
+Ja, doch, ein Punkt fällt mir noch ein, das ist ein kleiner Punkt, dass ja sozusagen diese Cut-Off-Werte, die bestimmt wurden, sind ja, glaube ich, die, die wir vorher berechnet hatten und die sind ja auf Basis von rein sächsischen Grundschulzeugnissen. Es gibt ja schon auch Unterschiede, wenn auch gering, zwischen den verschiedenen Bundesländern, dass man das als Anmerkung nochmal irgendwie transparent macht.
+
+[01:20:45.840 - 01:21:00.140] SPRECHER_02
+Ja, okay, okay, okay, okay. Gibt es da von eurer Seite aus irgendwie Ansätze, ob das irgendwie generalisiert wird irgendwann oder?
+
+[01:21:01.040 - 01:21:14.360] SPRECHER_01
+Ja, also ich glaube, es ist in Arbeit, aber das ist, also ich glaube, gerade ist es auch noch irgendwie so die Phase, wie man verschiedene Zeugnisse aus verschiedenen Bundesländern nochmal zusammensucht, schon, aber ich glaube, das ist jetzt zeitlich vielleicht nicht in ganz allzu großer Nähe.
+
+[01:21:14.540 - 01:21:25.680] SPRECHER_02
+Okay, okay, okay, okay, alles klar. Ähm, sehr gut. Ähm, genau, dann hast du von deiner Seite aus noch irgendwelche Fragen?
+
+[01:21:27.060 - 01:21:29.900] SPRECHER_01
+Äh, ich glaube gerade nicht, danke.
+
+[01:21:30.300 - 01:22:36.240] SPRECHER_02
+Okay, ähm, genau, dann, ähm, achso, genau, äh, entschuldige übrigens, dass es, äh, dass es jetzt so lange gedauert hat, ich hab, ich hab, äh, in der Mail keine, keine Zeitangabe genannt, ähm, wie lange ich, äh, das Interview vorgestellt hab. Ähm, ähm, aber, ähm, genau, ähm, vielleicht, also für dich, äh, für, also zur Information, äh, unsere Gruppe ist da jetzt noch, äh, an einem Seminar bis zum, äh, bis Ende September dran, ähm, ähm. Deswegen, wir werden noch, also wir hatten auch noch eine, äh, Präsentation, in der wir, äh, auch Feedback bekommen haben von, ähm, äh, von unseren Professoren, ähm, und genau, da, da werden wir dann, ähm, ähm, äh, uns dransetzen, die, ähm, erst mal die Funktionen umzusetzen und auch natürlich das, was ihr jetzt, äh, uns, ähm, gegeben habt. Ähm, wir würden auf jeden Fall dann noch, auf jeden Fall noch ein zweites Interview führen, irgendwann später im, im September dann, ähm, ähm, als Evaluation nochmal zu den Änderungen, die wir dann implementiert haben, ähm. Also grundsätzlich für dich, äh, du wärst im September auch bereit, nochmal in ein Interview zu gehen?
+
+[01:22:36.920 - 01:22:38.080] SPRECHER_01
+Ja, das könnte ich machen, ja.
+
+[01:22:38.260 - 01:23:46.780] SPRECHER_02
+Okay, superperfekt, das, das, das freut uns, ähm, aber genau, äh, also auf jeden Fall so manche Aspekte wie Modellsicherheit irgendwie signifikant, äh, zu verbessern ist, also liegt leider nicht in unserer Macht, ähm, dadurch, dass unser, ähm, unsere Architektur nur durch, äh, API-Call, ähm, funktioniert. Wir haben ja keine eigenen lokalen Ressourcen, ähm, auf denen wir, ähm, ähm, äh, ein KI-Modell trainieren oder laufen lassen könnten. Ähm, dementsprechend, äh, da sind wir, da sind uns ein bisschen die Hände gebunden, aber vielleicht, äh, die Gruppe, die danach das Ganze übernimmt, ähm, äh, genau, kann sich da, also hat da vielleicht, äh, irgendwie freiere Hand, ähm, aber genau, also nur für dich zur Information, dass, ähm, dass wir dann auch bis, äh, Ende September dran arbeiten, ähm, und, genau, versuchen, die Sachen umzusetzen. Aber wir haben ja jetzt auch Klausurenphase, äh, okay, ja, ja, äh, ist da auch ein bisschen zeitlich, ähm, sind wir da begrenzt. Ähm, genau, ähm, ich weiß nicht, ähm, hättest du gerne noch irgendwie den Link zum Prototypen, falls du das irgendwie nochmal selber durchgehen möchtest, oder?
+
+[01:23:48.840 - 01:23:50.680] SPRECHER_01
+Wäre nicht ganz spannend, wenn das gehen würde.
+
+[01:23:50.840 - 01:24:07.380] SPRECHER_02
+Okay, ja, ja, klar, klar, klar, also die, das Tool ist Deployed, äh, auf der BW-Cloud und dann, ähm, dann schicke ich dir auf jeden Fall dann den Link, ähm, dazu. Und, genau, dann möchte ich mich ganz, ganz herzlich bedanken für deine Zeit und für dein, für dein Feedback, ist sehr, sehr wertvoll für uns. Ähm, ja, genau.
+
+[01:24:09.040 - 01:24:12.800] SPRECHER_01
+Okay, super, ja, danke, dass ich, äh, das Ganze mal sehen konnte und reden konnte.
+
+[01:24:13.040 - 01:24:20.160] SPRECHER_02
+Mhm. Okay. Gut, dann würde ich sagen, ähm, sehen wir uns bei, oder, oder hören wir uns beim, äh, beim nächsten Interview.
+
+[01:24:20.900 - 01:24:21.700] SPRECHER_01
+Genau, super.
+
+[01:24:22.100 - 01:24:23.940] SPRECHER_02
+Alles klar, vielen Dank dir und schönen Tag auch.
+
+[01:24:24.400 - 01:24:25.120] SPRECHER_01
+Tschüss, dir auch.
+
+[01:24:25.120 - 01:24:25.900] SPRECHER_02
+Tschüss, danke.
+
+[01:24:27.040 - 01:24:34.580] SPRECHER_01
+Tschüss, dir auch.
